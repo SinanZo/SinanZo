@@ -6,7 +6,7 @@
 <text x="27" y="77" fill="#172033" font-size="32" font-weight="bold">8</text>
 <text x="27" y="99" fill="#475569" font-size="13">Public non-fork repositories</text>
 <text x="310" y="77" fill="#172033" font-size="32" font-weight="bold">3</text>
-<text x="310" y="99" fill="#475569" font-size="13">Languages shown (top 3)</text>
+<text x="310" y="99" fill="#475569" font-size="13">Reported primary languages</text>
 <text x="26" y="133" fill="#475569" font-size="16">Primary languages by repository: JavaScript: 3  ·  TypeScript: 3  ·  Python: 1</text>
 <text x="26" y="159" fill="#57606A" font-size="12">Source: GitHub public REST API · Snapshot 2026-12-10 UTC</text>
 </g></svg>
