@@ -5,9 +5,7 @@
     <img src="./assets/banners/header-dark.svg" alt="Sinan Zuaiter — Founder, CEO and Technology Entrepreneur. Amman, Jordan." width="100%">
   </picture>
 
-  [![Jawareer](https://img.shields.io/badge/JAWAREER-Website-C81D32?style=for-the-badge)](https://jawareer.info)
-  [![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/sinan-zuaiter/)
-  [![GitHub](https://img.shields.io/badge/GitHub-SinanZo-24292F?style=for-the-badge&logo=github&logoColor=white)](https://github.com/SinanZo)
+  <p><a href="https://jawareer.info"><strong>JAWAREER</strong></a> · <a href="https://www.linkedin.com/in/sinan-zuaiter/"><strong>LINKEDIN</strong></a> · <a href="https://github.com/SinanZo?tab=repositories"><strong>REPOSITORIES</strong></a></p>
 </div>
 
 ## 01 — Executive profile
@@ -18,7 +16,7 @@ Based in Amman, Jordan, with a focus on MENA and international markets.
 
 **Founder since 2016** · **MENA & global markets** · **Arabic / English digital products**
 
-[View engineering contributions ↓](#05--engineering-activity)
+[View engineering activity](#05--engineering-activity)
 
 ## 02 — Areas of expertise
 

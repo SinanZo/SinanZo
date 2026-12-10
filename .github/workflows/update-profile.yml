@@ -25,8 +25,12 @@ jobs:
         uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
         with:
           ref: main
+      - name: Test statistics generator offline
+        run: python3 -m unittest discover -s tests -v
       - name: Generate public statistics
         run: python3 scripts/update_public_stats.py
+      - name: Validate generated assets
+        run: python3 scripts/validate_profile.py
       - name: Commit refreshed card
         run: |
           git config user.name "github-actions[bot]"

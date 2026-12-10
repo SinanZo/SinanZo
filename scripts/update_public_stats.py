@@ -16,7 +16,7 @@ for page in range(1, 101):
                                     "X-GitHub-Api-Version": "2022-11-28"})
     with urlopen(request, timeout=30) as response:
         batch = json.load(response)
-    if not isinstance(batch, list):
+    if not isinstance(batch, list) or any(not isinstance(r, dict) for r in batch):
         raise RuntimeError("Expected a repository list")
     repos.extend(r for r in batch if r.get("private") is False and not r.get("fork")
                  and r.get("owner", {}).get("login", "").lower() == OWNER.lower())

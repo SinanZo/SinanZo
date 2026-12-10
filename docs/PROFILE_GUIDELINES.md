@@ -1,4 +1,4 @@
-# Profile guidelines — v3.0
+# Profile guidelines — v3.1
 
 - Edit the public profile in README.md. Keep project details public and owner-approved.
 - Header, venture and activity assets have separate dark/light palettes, with descriptive alt text.
@@ -8,4 +8,6 @@
 - To refresh locally: run `python3 scripts/update_public_stats.py` and review the generated SVG.
 - No private repository names, client information, credentials, visitor counters, or invented accomplishments should be added.
 - Review links and rendering in both GitHub themes and on a narrow viewport after edits.
-- Installation: extract this archive into a checkout of SinanZo/SinanZo, preserving paths (including .github), review and commit. Do not upload the ZIP itself as the profile README.
+- Quality checks: run `python3 scripts/validate_profile.py` and `python3 -m unittest discover -s tests -v`. The read-only quality workflow validates each push and pull request. The weekly refresh runs the offline tests and validates SVGs before committing.
+- External project and social links require periodic manual verification; GitHub-native rendering, mobile layout, account security and other repositories are outside the automated profile checks.
+- Keep the public portfolio free of confidential audit findings and unverified credentials.
