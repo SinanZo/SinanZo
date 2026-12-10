@@ -14,7 +14,11 @@
 
 I'm **Sinan Zuaiter**, Founder & CEO of **Jawareer — IT & Marketing Solutions**. I connect full-stack engineering, AI-enabled automation, digital transformation and commercial strategy to build practical, scalable digital products.
 
-Based in Amman, Jordan, with a focus on MENA and international markets. Jawareer was founded in 2016.
+Based in Amman, Jordan, with a focus on MENA and international markets.
+
+**Founder since 2016** · **MENA & global markets** · **Arabic / English digital products**
+
+[View engineering contributions ↓](#05--engineering-activity)
 
 ## 02 — Areas of expertise
 
@@ -39,21 +43,23 @@ Based in Amman, Jordan, with a focus on MENA and international markets. Jawareer
 
 ## 04 — Featured ventures
 
-[![Jawareer — IT & Marketing Solutions](./assets/projects/jawareer.svg)](https://jawareer.info)
+<a href="https://jawareer.info"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/projects/jawareer.svg"><source media="(prefers-color-scheme: light)" srcset="./assets/projects/jawareer-light.svg"><img src="./assets/projects/jawareer.svg" alt="Jawareer — IT &amp; Marketing Solutions" width="100%"></picture></a>
 
 [Services](https://jawareer.info) · [Platform](https://jawareer.com)
 
-[![SooqTafahom — Digital marketplace initiative](./assets/projects/sooqtafahom.svg)](https://sooqtafahom.com)
+<a href="https://sooqtafahom.com"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/projects/sooqtafahom.svg"><source media="(prefers-color-scheme: light)" srcset="./assets/projects/sooqtafahom-light.svg"><img src="./assets/projects/sooqtafahom.svg" alt="SooqTafahom — Digital marketplace initiative" width="100%"></picture></a>
 
 [Visit SooqTafahom](https://sooqtafahom.com)
 
 ## 05 — Engineering activity
 
-[![Public repository statistics](./assets/activity/public-stats.svg)](https://github.com/SinanZo?tab=repositories)
+**[View my GitHub contribution graph](https://github.com/SinanZo#contribution-activity)** — the live activity record is maintained by GitHub and appears below this portfolio.
 
-[Public repositories](https://github.com/SinanZo?tab=repositories) · [Contribution activity](https://github.com/SinanZo#contribution-activity)
+<a href="https://github.com/SinanZo?tab=repositories"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/activity/public-stats.svg"><source media="(prefers-color-scheme: light)" srcset="./assets/activity/public-stats-light.svg"><img src="./assets/activity/public-stats.svg" alt="Public repository statistics" width="100%"></picture></a>
 
-*Statistics cover public, owned, non-fork repositories only. Primary-language counts represent repositories, not lines of code. GitHub's native contribution graph appears on the profile.*
+[Explore public repositories](https://github.com/SinanZo?tab=repositories)
+
+*Statistics cover public, owned, non-fork repositories only. Primary-language counts represent repositories, not lines of code. The repository summary is refreshed weekly; contribution totals are not inferred from repository counts.*
 
 ## 06 — Build together
 
