@@ -27,3 +27,16 @@ Dependencies: T02 before acceptance of T01; T03/T04 before profile redesign; own
 | T15 | ISS-01 | P01 | Append public-safe discovery records to existing draft PR; revalidate exact scope, arithmetic and latest CI | G1–G4 | Candidate |
 
 T03 and T04 partially executed; T07 inventory stage executed, pins and technical acceptance remain incomplete. No destructive, visibility, account, production or unrelated repository changes.
+
+## Phase 02 — 2026-12-13
+| Task | Issue | P02 status / action |
+|---|---|---|
+| T05 | ISS-02 | Done on candidate; bilingual profile and offline checks |
+| T06,T14 | ISS-07 | Proposal prepared in profile guidelines; metadata changes not authorized in P02 |
+| T11 | ISS-03 | Blocked; actual GitHub screenshots in both themes at wide/narrow widths and photo/pins needed |
+| T12 | ISS-04,ISS-08 | Partially done: qualified venture descriptions and removed unresolved year labels; direct external verification and chronology still open |
+| T13 | ISS-06,ISS-09 | Open; P03 owner-approved showcase evidence and publication rights |
+| T16 | ISS-01,ISS-02,ISS-04 | P02 source checks and six offline regression tests added; existing five tests preserved |
+| T17 | ISS-01 | Dedicated stacked PR #2 and exact diff/read-back/CI validation; no merge |
+
+Next: P03 read-only selection and evidence review within approved scope; P04 restricted assurance, P05 independent acceptance. No account settings, external hosting, production branches or unrelated repositories changed.

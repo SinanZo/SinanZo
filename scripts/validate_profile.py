@@ -1,5 +1,6 @@
 """Validate README local references, theme parity and safe SVG structure."""
 import re
+from html.parser import HTMLParser
 import xml.etree.ElementTree as ET
 from pathlib import Path
 
@@ -35,4 +36,51 @@ for dark, light in pairs:
 assert "img.shields.io" not in readme, "Unnecessary external image dependency"
 assert readme.count("prefers-color-scheme: light") == 4, "Missing light theme"
 assert "stars" not in (ROOT / "assets/activity/public-stats.svg").read_text().lower()
-print(f"PASS: {len(refs)} local references, {len(pairs)} theme pairs, all SVG structure checks")
+class ProfileHTML(HTMLParser):
+    """Check source-level accessibility without claiming browser rendering."""
+
+    def __init__(self):
+        super().__init__()
+        self.images = []
+        self.sources = []
+        self.arabic_blocks = 0
+
+    def handle_starttag(self, tag, attrs):
+        attrs = dict(attrs)
+        if tag == "img":
+            self.images.append(attrs)
+        elif tag == "source":
+            self.sources.append(attrs)
+        elif tag == "div" and attrs.get("dir") == "rtl" and attrs.get("lang") == "ar":
+            self.arabic_blocks += 1
+
+parser = ProfileHTML()
+parser.feed(readme)
+assert len(parser.images) == len(pairs), "Expected four profile image fallbacks"
+assert all(img.get("alt", "").strip() for img in parser.images), "Missing descriptive image alt text"
+assert len(parser.sources) == len(pairs) * 2, "Missing theme image source"
+for (dark, light), img, dark_source, light_source in zip(
+    pairs, parser.images, parser.sources[::2], parser.sources[1::2]
+):
+    assert img.get("src") == f"./assets/{dark}", "Incorrect image fallback"
+    assert dark_source.get("media") == "(prefers-color-scheme: dark)"
+    assert light_source.get("media") == "(prefers-color-scheme: light)"
+    assert dark_source.get("srcset") == f"./assets/{dark}", "Incorrect dark image"
+    assert light_source.get("srcset") == f"./assets/{light}", "Incorrect light image"
+
+headings = re.findall(r"^#{1,6} (.+)$", readme, flags=re.M)
+assert sum(line.startswith("# ") for line in readme.splitlines()) == 1, "Expected one text H1"
+anchors = {re.sub(r"[^\w\- ]", "", heading.lower()).replace(" ", "-") for heading in headings}
+for anchor in re.findall(r"\]\(#([^\s)]+)\)", readme):
+    assert anchor in anchors, f"Missing local heading anchor: {anchor}"
+assert parser.arabic_blocks == 1, "Missing Arabic RTL source block"
+arabic = readme.split('<div dir="rtl" lang="ar">', 1)[1].split("</div>", 1)[0]
+assert len(re.findall(r"[\u0621-\u064a]+", arabic)) >= 80, "Arabic profile content is too brief"
+for required in ("جوارير", "الذكاء الاصطناعي", "التحول الرقمي", "سوق تفاهم"):
+    assert required in arabic, f"Missing Arabic positioning: {required}"
+for asset in (ROOT / "assets/banners").glob("*.svg"):
+    assert "EST. 2016" not in asset.read_text(encoding="utf-8"), "Unreconciled founding-year claim"
+for asset in (ROOT / "assets/projects").glob("jawareer*.svg"):
+    assert "FOUNDED 2016" not in asset.read_text(encoding="utf-8"), "Unreconciled founding-year claim"
+assert "Founder since 2016" not in readme, "Unreconciled founding-year claim"
+print(f"PASS: {len(refs)} local references, {len(pairs)} theme pairs, SVG structure, image alternatives, heading anchors and Arabic source checks")

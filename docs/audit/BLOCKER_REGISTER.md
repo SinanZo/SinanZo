@@ -24,3 +24,14 @@ An open blocker does not earn points for the unverified portion. Restricted evid
 | B05 | OPEN — public inventory checked; actual pins, owner-approved project selection, publication rights and technical evidence unavailable. |
 
 No blocker closed solely because an endpoint or field was inspected. See E11–E16.
+
+## Phase 02 — 2026-12-13
+| ID | P02 disposition |
+|---|---|
+| B01 | OPEN — RTL/theme and source accessibility implemented/tested, but actual profile photo, mobile/desktop browser rendering and GitHub markup sanitization not observed. |
+| B02 | OPEN — descriptions now qualified (E4 satisfied), all original URLs preserved, disputed year labels removed. Direct external URL checks and chronology reconciliation remain unverified (D2). |
+| B03 | OPEN — restricted account and branch security assurance; no settings changes. |
+| B04 | OPEN — external deployment mapping; no external setting changes or production merge. |
+| B05 | OPEN — pins and owner-approved selected-project evidence; no unrelated repository writes. |
+
+D1 metadata proposal is not an applied settings change. No points awarded for inaccessible controls.

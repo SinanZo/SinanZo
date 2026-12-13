@@ -37,3 +37,13 @@ PASS=4, PARTIAL=2 only for the documented subcheck, FAIL/BLOCKED=0. NOT APPLICAB
 
 ## Phase 01 — 2026-12-13
 P01 revalidation: previous candidate **64/100**; current candidate **64/100**; main **50/100**. The 25 original controls and weights are preserved. Status counts: PASS 14, PARTIAL 4, BLOCKED 6, FAIL 1, NOT APPLICABLE 0. No new points earned. P00 CI is now confirmed (E11); current public inventory corroborates E3 (E12); account identity metadata and source-only theme evidence do not satisfy I4/V3 (E13); external evidence only partially satisfies E4 and leaves D2 blocked (E14,E15); public metadata findings confirm D1 partial and D3 fail, while Q3 remains blocked pending selected scope (E12,E16). S2–S4 unchanged; restricted evidence not obtained. No mandatory control removed.
+
+## Phase 02 — 2026-12-13
+P02 current score supersedes the historical P00/P01 candidate column for this stacked branch only. Previous candidate 64/100; verified current candidate **68/100**; main **50/100**. Original 25 controls and weights unchanged.
+
+| Control | Prior status/points | P02 status/points | Evidence |
+|---|---|---|---|
+| I3 | PARTIAL / 2 | PASS / 4 | E17,E19: substantive Arabic and English content, RTL source and validation |
+| E4 | PARTIAL / 2 | PASS / 4 | E14,E17,E18: existing venture links retained, descriptions appropriately qualified; no unverified commercial or deployment claims |
+
+All other 23 controls unchanged. Current counts: PASS 16 (64 points), PARTIAL 2 (4 points), BLOCKED 6 (0), FAIL 1 (0), NOT APPLICABLE 0. Total 68/100. E4 acceptance concerns qualified descriptions, not live URL availability or resolved chronology; D2 remains BLOCKED. D1 remains PARTIAL because proposed homepage/topics are not applied. I4/V3 remain BLOCKED. G4 remains satisfied by original P00 isolated nine-doc PR and separate P02 scoped draft. No final acceptance or merge.
