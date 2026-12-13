@@ -87,3 +87,12 @@ Other issue dispositions unchanged. Final acceptance withheld. No restricted obs
 | ISS-01 | G1–G4 | Existing contribution PR #6 reconciled; separate stacked PR #7 preserves prior heads |
 
 Other issues unchanged. No restricted security details published.
+
+## V4.1 — B04-R01 — 2026-12-13
+| ID | Controls | V4.1 B04 disposition |
+|---|---|---|
+| ISS-05 | S2,S3,S4 | S2 and S4 PASS; S3 remains open pending approved release and effective protection evidence |
+| ISS-13 | S1,S3,Q2 | Protected-refresh candidate preserved; hosted operation remains unverified |
+| ISS-01 | G1–G4 | PRs #1–#7 preserved; dedicated B04 closure branch and controlled release plan |
+
+B04 closure is scoped to owner-confirmed relevant hosting accounts. Other issues unchanged. No sensitive deployment details published.

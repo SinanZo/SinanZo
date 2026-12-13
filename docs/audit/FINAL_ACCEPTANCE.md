@@ -77,3 +77,38 @@ See [authoritative ledger](MASTER_SCORECARD.md), [blockers](BLOCKER_REGISTER.md)
 | D3 | 4 | B05 | Owner / engineering reviewer | Approve showcase metadata and pins; confirm selected projects have descriptions, topics, public-safe evidence and actual intended pin presentation. |
 
 Remaining **28** points. Before release: verify external project mappings, review the complete stacked chain #1–#7, obtain explicit production-release authorization and arrange an approved transition without broad bypass. Keep the ruleset inactive until the existing direct-main workflow has been replaced on main (or a separately authorized safe transition is in place). Once released, verify scheduled/manual artifact generation, explicit owner-triggered review-branch publication, owner-opened PR and required CI; then verify active protection and normal reviewed publication. Never test enforcement by attempting unauthorized production updates. No automatic PR permission change needed. All other original acceptance gates remain applicable.
+
+## V4.1 — B04-R01 — 2026-12-13
+**V4.1-B04-R01 candidate: 74/100 — final acceptance WITHHELD.** S4 PASS on authorized deployment mapping evidence and owner-confirmed relevant scopes. Historical main baseline not rescored. All seven preceding PRs preserved; no production or settings action performed. S3 remains FAIL. Original rubric retained.
+
+### Current closure matrix
+
+| Control | Remaining | Blocker | Responsible role | Closure evidence |
+|---|---:|---|---|---|
+| I4 | 4 | B01 | Owner | Actual profile photograph and public account identity verified against current profile; no replacement needed. |
+| V3 | 4 | B01 | Owner / reviewer | Inspect actual rendered candidate and post-release profile at desktop and mobile widths, in light and dark themes; capture dated evidence. |
+| S3 | 4 | B03 | Owner / security reviewer | Owner explicitly approves a controlled release transition and ruleset activation; verify effective default-branch protections and a successful owner-reviewed hosted refresh PR, with no broad bypass. Deployment mapping verified within confirmed scope; recheck before release. |
+| Q3 | 4 | B05 | Owner / engineering reviewer | Approve showcase scope and rights, then verify reproducible technical evidence and applicable security review for selected projects. |
+| D1 | 2 | B06 | Owner | Apply approved relevant homepage and curated topics to profile repository; independently verify resulting metadata. |
+| D2 | 4 | B02 | Owner / reviewer | Verify every external destination in a normal browser and reconcile establishment/leadership chronology without unsupported assertions. |
+| D3 | 4 | B05 | Owner / engineering reviewer | Approve showcase metadata and pins; confirm selected projects have descriptions, topics, public-safe evidence and actual intended pin presentation. |
+
+Remaining **26** points.
+
+### Controlled release plan — proposal only
+
+**Current decision: HOLD.** B04/S4 passes for the confirmed hosting scope. B03/S3 remains failed until effective protection and safe hosted publication are demonstrated. No production release, settings change, workflow dispatch or ruleset activation is authorized by this record.
+
+| Gate | Owner/reviewer action | Acceptance evidence |
+|---|---|---|
+| R0 | Confirm exact current main SHA, stacked heads and base refs, latest checks, deployment scope and no unexpected changes. Review actual production workflow and candidate refresh. | Current ref comparison, revision-matched checks, owner-confirmed hosting scope. Stop on drift. |
+| R1 | Obtain separate explicit approval for a release sequence and any temporary workflow pause or ruleset change; agree on rollback and owner availability. | Recorded approval, approved transition and rollback plan. No broad bypass. |
+| R2 | Before any merge, verify no old direct-main refresh job is queued or running. With separate approval, temporarily disable that workflow and keep it disabled through the transition, if required to prevent competing writes. Check merge method and disabled ruleset configuration (default branch, no bypass, validate check, no force/deletion, PR requirement). | No in-flight refresh, approved pause if needed, ruleset readiness and exact required check. Do not assume disabling a workflow cancels in-flight runs. |
+| R3 | With explicit release authorization only, review PRs #1 through #8 in dependency order; use ancestry-preserving merge commits. After each approved merge, inspect actual main, confirm or retarget the next PR and revalidate its exact diff and required CI against the updated base. Stop for unrelated changes, unexpected deployment or failed CI. | Actual main revision, review record, current CI, comparison and clean scope for each step. No branch deletion until dependents are safely retargeted. |
+| R4 | Confirm the protected-refresh implementation is on main before activating the full ruleset. With separate settings authorization, apply effective protection with no broad bypass, required PRs and validate check, deletion/force-push restrictions and agreed merge method. Re-enable the refresh workflow only after its safe implementation and settings are verified, if previously paused. | Read-back of active effective protection, workflow source and configuration; no direct-main publication path. |
+| R5 | With explicit runtime authorization, run read-only generation on main and inspect the two validated artifact cards. If publication is needed, invoke the optional manual branch mode, inspect only the two intended SVG changes, manually open a PR to main, verify required CI, and obtain owner approval before merging. If no changes exist, record no-op and wait for a legitimate update; no artificial modification to claim success. | Hosted job evidence and actual protected review-branch publication when a legitimate update exists. No unauthorized production-write enforcement test. |
+| R6 | Reassess S3 only from effective protection and approved exception handling, verify post-release profile and CI, and continue other outstanding controls. | Current sanitized evidence and updated ledger. No final acceptance until all mandatory controls pass. |
+
+Rollback: stop the sequence on a failed gate; retain earlier approved revisions and draft branches; if a release regression requires reversal, prepare an approved revert PR with passing checks. Do not force-push, silently disable protection, or restore direct-main automation under active mandatory PR protection. If a revert would reintroduce the old direct-push workflow, keep it disabled pending an explicitly approved compatible correction.
+
+An inactive ruleset does not earn S3 credit. Local temporary Git tests are not hosted enforcement evidence. Reconfirm deployment mapping if integrations or account scopes change.
