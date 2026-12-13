@@ -11,3 +11,6 @@ V4.0 | 2026-12-13 | Phase 00 | Public-safe record
 - Next: complete P00 delivery verification; P01 read-only rendering, external links, identity and evidence checks.
 
 Append dated entries for later phases; do not rewrite prior evidence or disclose restricted findings.
+
+## Phase 00 — Candidate verification
+Draft [PR #1](https://github.com/SinanZo/SinanZo/pull/1) confirmed open, unmerged; nine added Markdown files, zero deletions, all nine read back. Scorecard arithmetic and audit-local Markdown reference checks passed. Candidate score 64/100; main 50/100. ISS-01 verified on branch, pending merge; ISS-02–07 remain open. Push quality run 49066691082 passed on preceding candidate revision; PR run 49066709325 was in progress. This documentation-only evidence update requires a fresh CI check. No account or unrelated repository changes.

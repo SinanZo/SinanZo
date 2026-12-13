@@ -17,3 +17,6 @@ Public-safe evidence only. Baseline inspected on 2026-12-13. Historical CI is ev
 | E09 | Public repository description, homepage/topics and public candidate metadata reviewed; pins and full showcase audit pending | D1,D3 |
 
 Candidate evidence: branch `audit/v4-governance-2026-12-13`; verify exact PR and file comparison before awarding candidate governance points. No private inventory is recorded.
+
+## E10 — Candidate verification
+[Draft PR #1](https://github.com/SinanZo/SinanZo/pull/1) opened against main; nine expected added paths confirmed in compare and PR file list, zero deletions; all nine files read back. Rubric: 25 rows, max 100, baseline 50, candidate 64; audit-local Markdown references resolve. [Push quality run](https://github.com/SinanZo/SinanZo/actions/runs/49066691082) succeeded on the preceding candidate revision; its PR run was in progress when inspected. Final-revision CI must be rechecked. G1–G4 verified on branch, not merged.

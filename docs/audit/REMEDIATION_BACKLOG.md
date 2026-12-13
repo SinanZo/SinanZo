@@ -4,8 +4,8 @@ V4.0 | 2026-12-13 | Phase 00 | Public-safe record
 
 | Task | Issue | Phase | Action | Acceptance gate | Status |
 |---|---|---|---|---|---|
-| T01 | ISS-01 | P00 | Establish nine governance documents | G1–G3 | Candidate |
-| T02 | ISS-01 | P00 | Dedicated branch, PR, read-back and exact diff verification | G4 | Pending verification |
+| T01 | ISS-01 | P00 | Establish nine governance documents | G1–G3 | Verified on branch |
+| T02 | ISS-01 | P00 | Dedicated branch, PR, read-back and exact diff verification | G4 | Verified on branch |
 | T03 | ISS-03 | P01 | Read-only review of account identity and both themes on wide/narrow viewport | I4,V3 | Open |
 | T04 | ISS-04 | P01 | Verify public links and qualify venture claims | E4,D2 | Open |
 | T05 | ISS-02 | P02 | Add owner-safe bilingual profile content without replacing existing features | I3 | Open |

@@ -2,9 +2,9 @@
 
 V4.0 | 2026-12-13 | Phase 00 | Public-safe record
 
-Baseline verified at the inspected main snapshot: **50/100**. Prior provisional 76/100 is historical only. Candidate **64/100** is a conditional target, not a claim of completion. Candidate governance points require confirmed branch/PR and independent read-back. Main remains at baseline until a reviewed merge and revalidation.
+Baseline verified at the inspected main snapshot: **50/100**. Prior provisional 76/100 is historical only. Candidate **64/100** verified by nine-file read-back, rubric arithmetic and draft PR #1 scope comparison; this is not a final acceptance. Main remains at baseline until a reviewed merge and revalidation.
 
-| ID | Area | Control | Max | Baseline status | Earned | Evidence | Candidate target status | Target points |
+| ID | Area | Control | Max | Baseline status | Earned | Evidence | Candidate verified status | Earned candidate points |
 |---|---|---|---:|---|---:|---|---|---:|
 | G1 | Governance | Scope and change policy | 4 | PARTIAL | 2 | E01 | PASS | 4 |
 | G2 | Governance | Nine required governance files | 4 | FAIL | 0 | E02 | PASS | 4 |

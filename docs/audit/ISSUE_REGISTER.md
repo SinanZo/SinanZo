@@ -6,7 +6,7 @@ Public-safe observations only; detailed security or confidential evidence is not
 
 | ID | Controls | Priority | Observation | Status | Closure evidence |
 |---|---|---|---|---|---|
-| ISS-01 | G1–G4 | P0 | V4 governance and traceability not established on baseline | CANDIDATE | Nine docs, 100-point arithmetic, isolated PR diff |
+| ISS-01 | G1–G4 | P0 | V4 governance and traceability not established on baseline | VERIFIED ON BRANCH | Nine docs, 100-point arithmetic, isolated PR diff |
 | ISS-02 | I3 | P1 | Bilingual focus stated; substantive bilingual content not established | OPEN | Verified Arabic/English content |
 | ISS-03 | I4,V3 | P1 | Public visual/profile validation incomplete | OPEN | Theme/viewport and photo review |
 | ISS-04 | E4,D2 | P1 | External links and public venture evidence not fully verified | OPEN | Link and claim evidence |

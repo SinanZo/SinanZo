@@ -4,15 +4,15 @@ V4.0 | 2026-12-13 | Phase 00 | Public-safe record
 
 **Portfolio status: NOT ACCEPTED — Phase 00 candidate.**
 
-Baseline 50/100; candidate target 64/100 after governance validation. Neither is a final acceptance. The live main branch score remains the verified baseline until reviewed merge and revalidation.
+Baseline 50/100; candidate verified 64/100 after governance validation. Neither is a final acceptance. The live main branch score remains the verified baseline until reviewed merge and revalidation.
 
 | Gate | Status at drafting |
 |---|---|
 | Scope and baseline evidence | Verified |
 | 100-point rubric arithmetic | Verified |
-| Nine governance files on candidate branch | Pending read-back |
-| PR and exact docs-only diff | Pending verification |
-| New CI result on candidate revision | Not run/observed at drafting |
+| Nine governance files on candidate branch | Verified by read-back |
+| PR and exact docs-only diff | Verified: draft PR #1, nine additions only |
+| New CI result on candidate revision | Preceding revision push passed; recheck evidence-update revision |
 | Account/visual/link/portfolio/deployment assurance | Incomplete |
 | All 25 mandatory controls pass | No |
 | Final sign-off | Withheld |
