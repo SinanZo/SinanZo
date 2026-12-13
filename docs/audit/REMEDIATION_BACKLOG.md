@@ -51,3 +51,15 @@ Next: P03 read-only selection and evidence review within approved scope; P04 res
 | T21 | ISS-01 | Verify stacked draft PR #3, exact change scope, earlier PR integrity, read-back and final-revision CI |
 
 P03 selection order: primary profile demonstration first; then documented full-stack candidates; then specialized web/frontend/mobile candidates; empty repository not showcase-ready. No names of unrelated projects included here. Actual pins/settings unchanged. Next P04 assurance review under existing restrictions; P03 remaining selection gates stay open.
+
+## Phase 04 — 2026-12-13
+| Task | Issue | P04 disposition |
+|---|---|---|
+| T08 | ISS-05 | Available security/DevOps source and public metadata reviewed; restricted platform/account and effective protection evidence pending |
+| T19 | ISS-10 | Additional project hygiene/rights follow-up remains restricted; no unrelated repositories modified |
+| T22 | ISS-11 | Add security policy, credential-filename ignore rules, strict static SVG guard and public-statistics safeguards |
+| T23 | ISS-11 | Add main-ref refresh job guard without modifying existing permission declarations; production execution not performed |
+| T24 | ISS-01,ISS-11 | Verify ten new offline tests, stacked draft PR #4, exact compare, governance read-back and final CI |
+| T25 | ISS-05 | Obtain owner-side sanitized platform scanning, account protections, branch/ruleset/exception and deployment mapping evidence; changes only with explicit authorization |
+
+Do not enable settings or run production refresh as part of P04. No sensitive findings published. Next P05 independent acceptance with all remaining mandatory gates explicitly held open.

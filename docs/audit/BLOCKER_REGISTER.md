@@ -46,3 +46,14 @@ D1 metadata proposal is not an applied settings change. No points awarded for in
 | B05 | OPEN — provisional engineering selection and profile demonstration prepared; owner-approved showcase selection, publication rights, security review, reproducible selected-project evidence and actual pins incomplete |
 
 No external project is certified safe or approved for showcase merely because source, a license or a successful historical workflow exists. Do not publish project-specific sensitive findings.
+
+## Phase 04 — 2026-12-13
+| ID | P04 disposition |
+|---|---|
+| B01 | OPEN — actual photo, rendered profile and viewport evidence |
+| B02 | OPEN — outstanding direct links and chronology verification |
+| B03 | OPEN — source hardening and path-only hygiene tested; platform scanning, account protections, effective repository policy and approved exceptions remain unverified. Restricted findings excluded. |
+| B04 | OPEN — external deployment mapping unavailable; refresh main-ref guard is source-level only; no production execution or settings changes |
+| B05 | OPEN — additional approved showcase scope, publication rights, selected-project assurance and pins |
+
+Owner-side verification should use sanitized status evidence only, never expose credentials or sensitive findings. No blocker closed merely because a source check passed.
