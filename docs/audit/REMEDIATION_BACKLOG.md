@@ -63,3 +63,13 @@ P03 selection order: primary profile demonstration first; then documented full-s
 | T25 | ISS-05 | Obtain owner-side sanitized platform scanning, account protections, branch/ruleset/exception and deployment mapping evidence; changes only with explicit authorization |
 
 Do not enable settings or run production refresh as part of P04. No sensitive findings published. Next P05 independent acceptance with all remaining mandatory gates explicitly held open.
+
+## Phase 05 — 2026-12-13
+| Task | Issue | P05 disposition |
+|---|---|---|
+| T26 | ISS-12 | Consolidate current scorecard, closure mapping and consistency checks |
+| T27 | ISS-07 | Owner applies approved homepage and curated topics; reverify D1 (B06) |
+| T28 | ISS-03,ISS-04,ISS-05,ISS-06,ISS-07 | Execute remaining owner-side evidence gates using the final acceptance closure matrix |
+| T29 | ISS-01 | Review and release stacked PRs in dependency order only after explicit authorization and integration/protection review; revalidate actual main after each approved merge |
+
+All earlier open tasks remain applicable. No permission changes or release action authorized by P05.

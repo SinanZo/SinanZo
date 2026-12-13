@@ -57,3 +57,15 @@ No external project is certified safe or approved for showcase merely because so
 | B05 | OPEN — additional approved showcase scope, publication rights, selected-project assurance and pins |
 
 Owner-side verification should use sanitized status evidence only, never expose credentials or sensitive findings. No blocker closed merely because a source check passed.
+
+## Phase 05 — 2026-12-13
+| ID | Controls | P05 status |
+|---|---|---|
+| B01 | I4,V3 | OPEN — actual photo and rendered desktop/mobile themes |
+| B02 | D2 | OPEN — direct destinations and chronology; E4 already PASS |
+| B03 | S2,S3 | OPEN — sanitized platform/account assurance and effective protection/exception review |
+| B04 | S4 | OPEN — external integration mapping and release safety |
+| B05 | Q3,D3 | OPEN — approved project scope, rights, reproducible evidence, metadata and pins |
+| B06 | D1 | OPEN — relevant homepage and curated topics not applied; owner approval and fresh verification required |
+
+All nine nonpassing controls are mapped, totaling 32 remaining points. See [final closure matrix](FINAL_ACCEPTANCE.md).

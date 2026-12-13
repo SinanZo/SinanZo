@@ -30,3 +30,32 @@ Final acceptance requires verified 100/100, zero unresolved mandatory issues/blo
 
 ## Phase 04 — 2026-12-13
 **P04 candidate: 68/100; final acceptance withheld.** Prior phases and PRs preserved. Nine safe implementation files and eight append-only governance updates; P04 implementation push/PR logs confirm 25/25 tests. Existing workflow permission declarations retained and no production refresh executed. S2/S3 blocked, S4 partial; source hardening does not substitute for account/platform or external integration assurance. All other unresolved controls remain in force. Final revision compare, read-back and CI to be verified after governance append. No merge, permission/settings changes or unrelated repository writes. P05 independent final assessment must not award points without mandatory evidence.
+
+## Phase 05 — 2026-12-13
+**P05 independent verdict: NOT ACCEPTED — 68/100 candidate, 50/100 unchanged main.** Prior candidate 68/100. Sixteen controls pass, two partial, six blocked and one fails. All original 25 mandatory criteria retained. P04 final CI passed; P05 final CI is a separate revision gate. No release or settings action performed. No claim of full security, rights, visual or production assurance.
+
+### Closure matrix
+
+| Control | Remaining | Blocker | Responsible role | Closure evidence |
+|---|---:|---|---|---|
+| I4 | 4 | B01 | Owner | Actual profile photograph and public account identity verified against current profile; no replacement needed. |
+| V3 | 4 | B01 | Owner / reviewer | Inspect actual rendered candidate and post-release profile at desktop and mobile widths, in light and dark themes; capture dated evidence. |
+| S2 | 4 | B03 | Owner / security reviewer | Sanitized platform secret/dependency scanning status, applicable alerts disposition and account protection evidence; no secret values. |
+| S3 | 4 | B03 | Owner / security reviewer | Effective main-branch/ruleset protection and documented, approved automation exception or safer alternative; verify enforcement. |
+| S4 | 2 | B04 | Owner / deployment reviewer | Confirm all installed deployment integrations and branch mappings or documented absence; review production refresh behavior before release. |
+| Q3 | 4 | B05 | Owner / engineering reviewer | Approve showcase scope and rights, then verify reproducible technical evidence and applicable security review for selected projects. |
+| D1 | 2 | B06 | Owner | Apply approved relevant homepage and curated topics to profile repository; independently verify resulting metadata. |
+| D2 | 4 | B02 | Owner / reviewer | Verify every external destination in a normal browser and reconcile establishment/leadership chronology without unsupported assertions. |
+| D3 | 4 | B05 | Owner / engineering reviewer | Approve showcase metadata and pins; confirm selected projects have descriptions, topics, public-safe evidence and actual intended pin presentation. |
+
+Remaining points: **32**. These are conditional, not awarded. All must be independently verified against original criteria.
+
+### Release sequence (proposal only)
+
+1. Resolve restricted security and deployment mapping gates with the owner before approving a production-linked change. Confirm how the existing refresh write behavior will coexist with effective protection; do not silently bypass it.
+2. Complete owner-approved metadata, external links/chronology and portfolio rights/selection evidence; review the rendered candidate in both themes and viewport sizes.
+3. Review stacked PRs #1 → #2 → #3 → #4 → P05 in dependency order. Use ancestry-preserving merges if approved, then confirm/retarget each next PR to main as appropriate. If squash or rebase is chosen, reconstruct the stack and revalidate each exact diff; never assume automatic retargeting or merge safety. Recheck CI, scope and production integration behavior before each merge.
+4. After authorized release, verify actual main revision, profile rendering, refreshed stats and live links; observe refresh only under approved controls. If a regression occurs, use an approved revert PR, not a force push.
+5. Reassess all 25 criteria against final evidence. Sign off only at verified 100/100 with no mandatory open gates.
+
+See [authoritative ledger](MASTER_SCORECARD.md), [blockers](BLOCKER_REGISTER.md), and [evidence](EVIDENCE_REGISTER.md).

@@ -53,3 +53,36 @@ P03 revalidation: previous **68/100**, current verified candidate **68/100**, ma
 
 ## Phase 04 — 2026-12-13
 P04 revalidation: prior **68/100**, current verified candidate **68/100**, main **50/100**. Preserve original 25 controls, weights and P02 I3/E4 PASS. Counts: PASS 16, PARTIAL 2, BLOCKED 6, FAIL 1, NOT APPLICABLE 0. S1 remains PASS; defensive workflow/source improvements strengthen existing full-credit controls. S2 remains BLOCKED because platform secret/dependency scanning and applicable account protections are not independently verified; path-only checks do not substitute. S3 remains BLOCKED because effective protection and approved exception evidence are incomplete; no acceptance claimed from partial metadata. S4 remains PARTIAL because external mappings are unverified. No score credit for a policy file, unexecuted production refresh or inaccessible platform settings. E26–E30.
+
+## Phase 05 — 2026-12-13
+### Authoritative current control ledger
+
+| Control | Maximum | Status | Earned | Evidence | Blocker |
+|---|---:|---|---:|---|---|
+| G1 | 4 | PASS | 4 | E01,E31 | - |
+| G2 | 4 | PASS | 4 | E31 | - |
+| G3 | 4 | PASS | 4 | E31,E35 | - |
+| G4 | 4 | PASS | 4 | E10,E31 | - |
+| I1 | 4 | PASS | 4 | E03,E17,E32 | - |
+| I2 | 4 | PASS | 4 | E17,E32 | - |
+| I3 | 4 | PASS | 4 | E17,E19,E32 | - |
+| I4 | 4 | BLOCKED | 0 | E13,E32 | B01 |
+| V1 | 4 | PASS | 4 | E29,E32 | - |
+| V2 | 4 | PASS | 4 | E29,E32 | - |
+| V3 | 4 | BLOCKED | 0 | E13,E33 | B01 |
+| E1 | 4 | PASS | 4 | E05,E28,E32 | - |
+| E2 | 4 | PASS | 4 | E29,E32 | - |
+| E3 | 4 | PASS | 4 | E07,E33 | - |
+| E4 | 4 | PASS | 4 | E18,E33 | - |
+| S1 | 4 | PASS | 4 | E27,E28,E34 | - |
+| S2 | 4 | BLOCKED | 0 | E27,E34 | B03 |
+| S3 | 4 | BLOCKED | 0 | E27,E34 | B03 |
+| S4 | 4 | PARTIAL | 2 | E08,E34 | B04 |
+| Q1 | 4 | PASS | 4 | E06,E32 | - |
+| Q2 | 4 | PASS | 4 | E24,E29,E32 | - |
+| Q3 | 4 | BLOCKED | 0 | E22,E23,E24 | B05 |
+| D1 | 4 | PARTIAL | 2 | E16,E33 | B06 |
+| D2 | 4 | BLOCKED | 0 | E15,E33 | B02 |
+| D3 | 4 | FAIL | 0 | E22,E33 | B05 |
+
+Total maximum **100**; earned **68**; remaining **32**. PASS 16, PARTIAL 2, BLOCKED 6, FAIL 1, NOT APPLICABLE 0. This ledger supersedes earlier candidate summaries for P05 only; original criteria and historical tables are preserved. Previous candidate 68/100; main 50/100. See the [closure plan](FINAL_ACCEPTANCE.md#phase-05--2026-12-13).
