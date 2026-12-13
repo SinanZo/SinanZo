@@ -41,3 +41,9 @@
 - Open a PR from that branch to main manually, inspect that only the intended two SVG files changed, confirm the validate check succeeds and merge only after review and applicable release approval. Alternatively download the artifact and commit the two validated cards on an owner-created review branch, or regenerate locally from current main.
 - GitHub Actions-generated pushes do not themselves guarantee push-triggered CI. The owner-created PR must run normal pull request CI; do not rely on the generation job as the required status check.
 - The manual job retains existing repository contents-write capability at job scope; this is not a branch-scoped token. Do not add bypasses, personal tokens or automated PR creation permissions. Actual protected-branch operation remains unverified until an authorized release and owner-run trial.
+
+## P04 — Executive branding maintenance
+
+- Use the approved [account field specification](portfolio/EXECUTIVE_PROFILE.md); actual personal profile settings require owner application and verification. Preserve username and existing photo.
+- The owner identifies 2016 as the start of the entrepreneurial journey. Use that exact distinction in both language blocks, not a company founding or registration date. Existing SVGs remain unchanged.
+- Contact priority: Jawareer services, verified LinkedIn destination, then reproducible GitHub engineering evidence. Do not add private contact details or unapproved projects. Direct link checks and actual visitor rendering remain separate acceptance gates.

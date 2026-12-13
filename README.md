@@ -10,7 +10,7 @@
 
 # Sinan Zuaiter | Founder, CEO & Full-Stack Engineering
 
-**Technology entrepreneurship · AI & automation · SaaS · Digital transformation**
+**Technology entrepreneur · Full-stack engineering · AI & automation · SaaS · Digital transformation**
 
 [English profile](#01--executive-profile) · [العربية](#07--arabic-profile) · [Featured ventures](#04--featured-ventures) · [Engineering evidence](#05--engineering-activity)
 
@@ -18,7 +18,7 @@
 
 I'm **Sinan Zuaiter**, Founder & CEO of **Jawareer — IT & Marketing Solutions**. I connect full-stack engineering, AI-enabled automation, digital transformation and commercial strategy to build practical, scalable digital products.
 
-Based in Amman, Jordan, with a focus on MENA and international markets.
+Based in Amman, Jordan, with a focus on MENA and international markets. My entrepreneurial journey began in 2016.
 
 **Founder & CEO of Jawareer** · **MENA & global markets** · **Arabic / English digital products**
 
@@ -84,16 +84,16 @@ The profile repository itself provides reproducible examples of public-only data
 
 ## 06 — Build together
 
-Open to technology partnerships, software and SaaS development, AI automation, digital transformation and strategic growth collaborations.
+Open to technology partnerships, software and SaaS development, AI automation, digital transformation and strategic growth collaborations. For business inquiries, use Jawareer's services website; for professional networking, use LinkedIn. Explore the GitHub engineering case study for reproducible technical evidence.
 
-**[Connect on LinkedIn](https://www.linkedin.com/in/sinan-zuaiter/)** · **[Explore Jawareer](https://jawareer.info)**
+**[Contact Jawareer](https://jawareer.info)** · **[Connect on LinkedIn](https://www.linkedin.com/in/sinan-zuaiter/)** · **[Engineering portfolio](./docs/ENGINEERING_PORTFOLIO.md)**
 
 ## 07 — Arabic profile
 
 <div dir="rtl" lang="ar">
 
 <h3>سنان زعيتر | مؤسس ورئيس تنفيذي ورائد أعمال تقني</h3>
-<p>أنا مؤسس ورئيس تنفيذي لشركة جوارير لحلول تكنولوجيا المعلومات والتسويق. أعمل على الجمع بين هندسة البرمجيات وتطوير المنتجات الرقمية والذكاء الاصطناعي والأتمتة والتحول الرقمي واستراتيجية نمو الأعمال، انطلاقاً من عمّان، الأردن، وبتركيز على أسواق الشرق الأوسط وشمال إفريقيا والأسواق الدولية.</p>
+<p>أنا مؤسس ورئيس تنفيذي لشركة جوارير لحلول تكنولوجيا المعلومات والتسويق. أعمل على الجمع بين هندسة البرمجيات وتطوير المنتجات الرقمية والذكاء الاصطناعي والأتمتة والتحول الرقمي واستراتيجية نمو الأعمال، انطلاقاً من عمّان، الأردن، وبتركيز على أسواق الشرق الأوسط وشمال إفريقيا والأسواق الدولية. بدأت رحلتي في ريادة الأعمال عام 2016.</p>
 
 <h3>مجالات العمل والخبرة</h3>
 <ul>
