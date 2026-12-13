@@ -188,3 +188,36 @@ Main **52/100**, candidate **70/100**; historical records retained. Q3 and D3 ar
 
 ## P04 — Executive profile and branding revalidation — 2026-12-13
 Current live 52/100 and candidate 70/100 retained under original 25-control rubric. I1/I2/I3 already accepted on candidate; no duplicate credit. I4 remains BLOCKED (actual public photograph and metadata rendering unavailable); D1 PARTIAL (repository homepage/topics not applied); D2 BLOCKED (exact direct LinkedIn and marketplace-initiative links unavailable); E3 remains FAIL pending statistics reconciliation. User-supplied 2016 entrepreneurial milestone is not company founding evidence. P03 ledger remains authoritative for unchanged statuses. BR01–BR05.
+
+## P05 — Executive engineering README revalidation — 2026-12-13
+### Current P05 ledger — original weights unchanged
+
+| ID | Area | Control | Max | Main status | Main points | Candidate status | Candidate points | Evidence |
+|---|---|---|---:|---|---:|---|---:|---|
+| G1 | Governance | Scope and change policy | 4 | PARTIAL | 2 | PASS | 4 | RB01,RB02,PV01–PV07 |
+| G2 | Governance | Nine required governance files | 4 | FAIL | 0 | PASS | 4 | RB01 |
+| G3 | Governance | Traceability | 4 | FAIL | 0 | PASS | 4 | RB01,PV01–PV07 |
+| G4 | Governance | Controlled delivery | 4 | FAIL | 0 | PASS | 4 | RB01,PV01–PV07 |
+| I1 | Identity | Executive positioning | 4 | PASS | 4 | PASS | 4 | RB02,RB08,RD01,RD03 |
+| I2 | Identity | Capability coverage | 4 | PASS | 4 | PASS | 4 | RB02,RD01,RD03 |
+| I3 | Identity | Bilingual positioning | 4 | PARTIAL | 2 | PASS | 4 | RB02,RD01,RD03 |
+| I4 | Identity | Profile photograph and metadata | 4 | BLOCKED | 0 | BLOCKED | 0 | RB03 |
+| V1 | Visual | Local assets and accessibility basics | 4 | PASS | 4 | PASS | 4 | RB04,RB06,RD01,RD03 |
+| V2 | Visual | Theme parity | 4 | PASS | 4 | PASS | 4 | RB04,RB06,RD01,RD03 |
+| V3 | Visual | Rendered usability | 4 | BLOCKED | 0 | BLOCKED | 0 | RB03 |
+| E1 | Evidence | Honest metrics design | 4 | PASS | 4 | PASS | 4 | RB02,RB05 |
+| E2 | Evidence | Statistics test coverage | 4 | PASS | 4 | PASS | 4 | RB06 |
+| E3 | Evidence | Statistics reconciliation | 4 | FAIL | 0 | PASS | 4 | RB05,RB07,RD02 |
+| E4 | Evidence | Venture claims | 4 | PARTIAL | 2 | PASS | 4 | RB02,RB08,PV01–PV07,RD01,RD03 |
+| S1 | Security | Workflow baseline hygiene | 4 | PASS | 4 | PASS | 4 | RB09 |
+| S2 | Security | Security assurance | 4 | PASS | 4 | PASS | 4 | RB10,PV01–PV07 |
+| S3 | Security | Change protection assurance | 4 | FAIL | 0 | FAIL | 0 | RB11 |
+| S4 | Security | Deployment safety | 4 | PASS | 4 | PASS | 4 | RB09,RB12 |
+| Q1 | Engineering | CI evidence | 4 | PASS | 4 | PASS | 4 | RB06 |
+| Q2 | Engineering | Reproducible maintenance | 4 | PASS | 4 | PASS | 4 | RB06,RB09 |
+| Q3 | Engineering | Portfolio engineering evidence | 4 | BLOCKED | 0 | BLOCKED | 0 | RB07,RB13,PV01–PV07 |
+| D1 | Discoverability | Profile repository metadata | 4 | PARTIAL | 2 | PARTIAL | 2 | RB07 |
+| D2 | Discoverability | External links | 4 | BLOCKED | 0 | BLOCKED | 0 | RB08 |
+| D3 | Discoverability | Curated public repositories | 4 | FAIL | 0 | FAIL | 0 | RB03,RB07,RB13,PV01–PV07 |
+
+Live **52/100**, candidate **74/100** (+4 E3 on independently reconciled dated candidate cards). Remaining 26; 18 PASS, 1 PARTIAL, 4 BLOCKED, 2 FAIL on candidate. E3 remains failed on live main until release and fresh verification. No new points for layout source alone; V3, I4 and D2 remain blocked. Q3/D3 require approved showcase scope and reproducible evidence. Existing accepted controls not double-counted.

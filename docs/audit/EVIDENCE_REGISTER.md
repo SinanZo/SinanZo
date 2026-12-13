@@ -120,3 +120,11 @@ Detailed private findings should be held in an owner-controlled record; no raw s
 | BR05 | Direct connector | Primary repository description present; homepage and topics absent. Public repository count remains nine. | Metadata unchanged; E3 unresolved. |
 
 Sources and exact field values in [executive profile specification](../portfolio/EXECUTIVE_PROFILE.md).
+
+## P05 — Executive engineering README revalidation — 2026-12-13
+| ID | Evidence class | Observation | Limitation |
+|---|---|---|---|
+| RD01 | Candidate source | Eight numbered sections, ventures before technology, selected profile automation case study with local source/test links, two venture cards and bilingual content, compact header preserving red/dark/neutral palette. | Source does not establish visitor rendering or third-party availability. |
+| RD02 | Direct public repository search + individual REST metadata | Nine eligible owned public non-fork records verified 2026-12-13 UTC; JS 3, TS 3, Python 2, unreported 1. Both theme cards updated using existing generator format and matching metadata; no contribution totals inferred. | Connector-derived snapshot, not a new hosted refresh run; live main unchanged. Revalidate before release. |
+| RD03 | Offline regression source | Existing navigation/contact tests adapted to new headings without reducing coverage; five new structure, anchor, compact header, approved showcase and activity checks. | Exact-revision CI and final read-back to be verified on PR. |
+| RD04 | Rendering gate | GitHub-compatible Markdown and existing picture/RTL source retained; actual GitHub browser view and viewport verification remain separate. | No rendered visual acceptance claimed from source tests. |

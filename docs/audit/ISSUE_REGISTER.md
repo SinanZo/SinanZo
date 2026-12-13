@@ -117,3 +117,12 @@ PVI IDs supplement prior RBA/PSI/ISS records without duplicate score deductions.
 | BRI-03 | Medium | D1 | BR05 | Primary repository homepage/topics not applied | Approved metadata read-back | OPEN |
 
 No duplicate deductions; earlier B01/B02/B06 remain applicable.
+
+## P05 — Executive engineering README revalidation — 2026-12-13
+| ID | Severity | Controls | Evidence | Finding / action | Status |
+|---|---|---|---|---|---|
+| RDI-01 | Medium | I1,I2,V1,V2 | RD01,RD03 | Reordered README and compact matched header; case study precedes technical inventory | Implemented candidate |
+| RDI-02 | High | E3 | RD02 | RBA-05 candidate inventory reconciled from current public metadata; live remains stale | Candidate resolved; live open |
+| RDI-03 | High | V3 | RD03,RD04 | Actual visitor rendering at mobile/tablet/desktop and both themes remains separate from offline checks | BLOCKED pending browser evidence |
+
+Existing rights, metadata, link and release blockers remain; no unapproved projects promoted.

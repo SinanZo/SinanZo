@@ -22,7 +22,7 @@ class ExecutiveBrandingTests(unittest.TestCase):
 
     def test_contact_priority_and_identity_preserved(self):
         source = (ROOT / "README.md").read_text(encoding="utf-8")
-        contact = source.split("## 06 — Build together", 1)[1].split("## 07", 1)[0]
+        contact = source.split("## 08 — Collaboration & Contact", 1)[1].split("### Arabic profile", 1)[0]
         links = ("[Contact Jawareer](https://jawareer.info)",
                  "[Connect on LinkedIn](https://www.linkedin.com/in/sinan-zuaiter/)",
                  "[Engineering portfolio](./docs/ENGINEERING_PORTFOLIO.md)")

@@ -118,3 +118,6 @@ An inactive ruleset does not earn S3 credit. Local temporary Git tests are not h
 
 ## P04 — Executive profile and branding revalidation — 2026-12-13
 **P04 candidate 70/100; live 52/100; final acceptance WITHHELD.** Recommended account fields are prepared but not applied. Existing profile photo and username preserved. The owner-approved personal milestone is represented in both language blocks, not as corporate founding evidence. I4 and D2 cannot pass without required direct owner/browser verification. No new score credit. Original criteria preserved.
+
+## P05 — Executive engineering README revalidation — 2026-12-13
+**P05 candidate 74/100; live 52/100; final acceptance WITHHELD.** E3 candidate reconciliation passes on current verified dated inventory and matching cards; revalidate before release. Seven nonpassing candidate controls remain: I4 4, V3 4, S3 4, Q3 4, D1 2, D2 4, D3 4. No live change, no actual browser viewport assurance, no new project promotion or publication-rights claim. Original criteria retained.

@@ -4,116 +4,121 @@
     <source media="(prefers-color-scheme: light)" srcset="./assets/banners/header-light.svg">
     <img src="./assets/banners/header-dark.svg" alt="Sinan Zuaiter — Founder, CEO and Technology Entrepreneur. Amman, Jordan." width="100%">
   </picture>
-
-  <p><a href="https://jawareer.info"><strong>JAWAREER</strong></a> · <a href="https://www.linkedin.com/in/sinan-zuaiter/"><strong>LINKEDIN</strong></a> · <a href="https://github.com/SinanZo?tab=repositories"><strong>REPOSITORIES</strong></a></p>
 </div>
 
-# Sinan Zuaiter | Founder, CEO & Full-Stack Engineering
+# Sinan Zuaiter | Executive Engineering Portfolio
 
-**Technology entrepreneur · Full-stack engineering · AI & automation · SaaS · Digital transformation**
+**Founder & CEO of Jawareer · Technology entrepreneur · Full-stack engineering, AI, SaaS & digital transformation**
 
-[English profile](#01--executive-profile) · [العربية](#07--arabic-profile) · [Featured ventures](#04--featured-ventures) · [Engineering evidence](#05--engineering-activity)
+[Identity](#01--executive-identity) · [Ventures](#02--featured-products--ventures) · [Case studies](#03--engineering-case-studies) · [Capabilities](#04--core-capabilities)
 
-## 01 — Executive profile
+[Technology](#05--technology-ecosystem) · [Activity](#06--engineering-activity) · [Open source](#07--open-source--knowledge) · [Contact](#08--collaboration--contact) · [العربية](#arabic-profile)
 
-I'm **Sinan Zuaiter**, Founder & CEO of **Jawareer — IT & Marketing Solutions**. I connect full-stack engineering, AI-enabled automation, digital transformation and commercial strategy to build practical, scalable digital products.
+## 01 — Executive Identity
 
-Based in Amman, Jordan, with a focus on MENA and international markets. My entrepreneurial journey began in 2016.
+I'm **Sinan Zuaiter**, Founder & CEO of **Jawareer — IT & Marketing Solutions**. I bring together software engineering, digital product development, AI-enabled automation and business strategy.
 
-**Founder & CEO of Jawareer** · **MENA & global markets** · **Arabic / English digital products**
+Based in Amman, Jordan, with a focus on MENA and international markets. My entrepreneurial journey began in 2016. I prioritize maintainable products, bilingual experiences and measurable engineering evidence.
 
-[View engineering activity](#05--engineering-activity)
+[Visit Jawareer](https://jawareer.info) · [Connect on LinkedIn](https://www.linkedin.com/in/sinan-zuaiter/) · [Explore the engineering portfolio](./docs/ENGINEERING_PORTFOLIO.md)
 
-## 02 — Areas of expertise
-
-### Engineering and product
-
-- Full-stack development, software architecture and maintainability.
-- AI integration, business automation, SaaS, digital marketplaces and e-commerce.
-- UI/UX and bilingual Arabic/English experiences (RTL/LTR).
-
-### Strategy and growth
-
-- Digital transformation, business strategy and product positioning.
-- Performance marketing, analytics and customer acquisition.
-- Search engine optimization (SEO), search marketing (SEM), generative engine optimization (GEO) and answer engine optimization (AEO).
-
-## 03 — Technology ecosystem
-
-**Frontend:** React · Next.js · TypeScript · JavaScript · Tailwind CSS
-
-**Backend & data:** Node.js · Express · PHP · Laravel · MongoDB · PostgreSQL · MySQL
-
-**Delivery & infrastructure:** Git · GitHub · CI/CD · Docker · Vercel · Cloudflare
-
-**AI & business systems:** LLM integration · AI agents · WordPress · WooCommerce · Odoo
-
-**Growth & measurement:** Google Analytics · Google Tag Manager · Google Ads · Meta Ads
-
-## 04 — Featured ventures
-
-The links below identify public ventures and initiatives, not verified revenue, client outcomes, adoption figures or production-readiness certifications.
+## 02 — Featured Products & Ventures
 
 ### Jawareer — IT & Marketing Solutions
 
 <a href="https://jawareer.info"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/projects/jawareer.svg"><source media="(prefers-color-scheme: light)" srcset="./assets/projects/jawareer-light.svg"><img src="./assets/projects/jawareer.svg" alt="Jawareer — IT &amp; Marketing Solutions" width="100%"></picture></a>
 
-Jawareer (جوارير) focuses on software development, digital marketing, automation and digital transformation. Its public services website and marketplace website provide entry points to these offerings.
+Jawareer (جوارير) focuses on software development, digital marketing, automation and digital transformation. Its public services and marketplace websites provide entry points to these offerings.
 
-[Explore Jawareer services](https://jawareer.info) · [Explore the Jawareer platform](https://jawareer.com)
+[Services website](https://jawareer.info) · [Marketplace](https://jawareer.com)
 
 ### SooqTafahom — Digital marketplace initiative
 
 <a href="https://sooqtafahom.com"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/projects/sooqtafahom.svg"><source media="(prefers-color-scheme: light)" srcset="./assets/projects/sooqtafahom-light.svg"><img src="./assets/projects/sooqtafahom.svg" alt="SooqTafahom — Digital marketplace initiative" width="100%"></picture></a>
 
-SooqTafahom is a digital marketplace initiative focused on connecting business opportunities through technology. This is a statement of product direction; availability, deployment status and commercial outcomes are not asserted here.
+A digital marketplace initiative focused on connecting business opportunities through technology. This describes the product direction, not verified launch readiness, adoption, revenue or commercial outcomes.
 
-[Visit the SooqTafahom website](https://sooqtafahom.com)
+[Visit the initiative](https://sooqtafahom.com)
 
-## 05 — Engineering activity
+## 03 — Engineering Case Studies
 
-**[View my GitHub contribution graph](https://github.com/SinanZo#contribution-activity)** — the live activity record is maintained by GitHub and appears below this portfolio.
+### Public profile automation and bilingual portfolio
 
-<a href="https://github.com/SinanZo?tab=repositories"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/activity/public-stats.svg"><source media="(prefers-color-scheme: light)" srcset="./assets/activity/public-stats-light.svg"><img src="./assets/activity/public-stats.svg" alt="Public repository statistics" width="100%"></picture></a>
+**Problem:** maintain a trustworthy, bilingual engineering portfolio with dated public repository data and accessible local visuals.
 
-[Explore public repositories](https://github.com/SinanZo?tab=repositories) · [Profile maintenance and validation](./docs/PROFILE_GUIDELINES.md) · [Engineering case study and reproducible checks](./docs/ENGINEERING_PORTFOLIO.md)
+**Implementation:** Python standard-library data filtering and SVG generation, paired light/dark assets, offline fixture tests and GitHub Actions quality checks. The proposed refresh design separates read-only generation from reviewed publication.
 
-The profile repository itself provides reproducible examples of public-only data collection, SVG generation and offline quality checks. See the [statistics generator](./scripts/update_public_stats.py), [profile validator](./scripts/validate_profile.py) and [statistics tests](./tests/test_public_stats.py).
+**Evidence:** source code, reproducible tests and revision-specific CI are available in this repository.
 
-*Statistics cover public, owned, non-fork repositories only. Primary-language counts represent repositories, not lines of code. New summaries are generated weekly and published after review; contribution totals are not inferred from repository counts.*
+- [Case study and architecture](./docs/ENGINEERING_PORTFOLIO.md)
+- [Statistics generator](./scripts/update_public_stats.py) · [Profile validator](./scripts/validate_profile.py)
+- [Offline regression tests](./tests/test_public_stats.py) · [GitHub Actions history](https://github.com/SinanZo/SinanZo/actions)
 
-## 06 — Build together
+Run from a checkout of the reviewed revision:
 
-Open to technology partnerships, software and SaaS development, AI automation, digital transformation and strategic growth collaborations. For business inquiries, use Jawareer's services website; for professional networking, use LinkedIn. Explore the GitHub engineering case study for reproducible technical evidence.
+```bash
+python3 scripts/validate_profile.py
+python3 -m unittest discover -s tests -v
+```
+
+The profile repository is the selected public demonstration. Further case studies require ownership, disclosure and technical evidence review. Proposed automation is not a claim of completed production deployment.
+
+## 04 — Core Capabilities
+
+- **Engineering:** full-stack development, software architecture, API integration and maintainability.
+- **Products:** SaaS, marketplaces, e-commerce and bilingual Arabic/English UI/UX (RTL/LTR).
+- **AI & automation:** AI integration, LLM-enabled workflows and business process automation.
+- **Transformation & growth:** digital strategy, analytics, SEO, SEM, GEO and AEO.
+
+## 05 — Technology Ecosystem
+
+Areas of technical focus; individual project experience is documented through approved evidence rather than inferred from this list.
+
+**Frontend:** React · Next.js · TypeScript · JavaScript · Tailwind CSS
+
+**Backend & data:** Node.js · Express · PHP · Laravel · Python · MongoDB · PostgreSQL · MySQL
+
+**Delivery:** Git · GitHub · CI/CD · Docker · Vercel · Cloudflare
+
+**AI & business systems:** LLM integration · AI agents · WordPress · WooCommerce · Odoo
+
+**Measurement:** Google Analytics · Google Tag Manager · Google Ads · Meta Ads
+
+## 06 — Engineering Activity
+
+[View my GitHub contribution graph](https://github.com/SinanZo#contribution-activity) — GitHub maintains the live contribution record.
+
+<a href="https://github.com/SinanZo?tab=repositories"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/activity/public-stats.svg"><source media="(prefers-color-scheme: light)" srcset="./assets/activity/public-stats-light.svg"><img src="./assets/activity/public-stats.svg" alt="Dated public repository statistics, excluding private repositories and forks" width="100%"></picture></a>
+
+*The card shows a dated public repository inventory, not contribution totals, lines of code or proficiency. The native GitHub graph is the authoritative contribution display. Proposed weekly updates are subject to reviewed publication.*
+
+[Explore public repositories](https://github.com/SinanZo?tab=repositories) · [Profile maintenance](./docs/PROFILE_GUIDELINES.md)
+
+## 07 — Open Source & Knowledge
+
+This profile repository documents its automation, validation and maintenance approach. Contributions should follow the repository guidance; publication rights and licensing must be confirmed before reuse or promotion of other work.
+
+[Profile repository](https://github.com/SinanZo/SinanZo) · [Contribution guidelines](./CONTRIBUTING.md) · [Security policy](./SECURITY.md)
+
+[Disclosure policy](./docs/portfolio/DISCLOSURE_POLICY.md) · [Sanitized case-study template](./docs/portfolio/SANITIZED_CASE_STUDY_TEMPLATE.md)
+
+## 08 — Collaboration & Contact
+
+Open to technology partnerships, software and SaaS development, AI automation, digital transformation and strategic growth collaborations.
 
 **[Contact Jawareer](https://jawareer.info)** · **[Connect on LinkedIn](https://www.linkedin.com/in/sinan-zuaiter/)** · **[Engineering portfolio](./docs/ENGINEERING_PORTFOLIO.md)**
 
-## 07 — Arabic profile
+### Arabic profile
 
 <div dir="rtl" lang="ar">
 
 <h3>سنان زعيتر | مؤسس ورئيس تنفيذي ورائد أعمال تقني</h3>
 <p>أنا مؤسس ورئيس تنفيذي لشركة جوارير لحلول تكنولوجيا المعلومات والتسويق. أعمل على الجمع بين هندسة البرمجيات وتطوير المنتجات الرقمية والذكاء الاصطناعي والأتمتة والتحول الرقمي واستراتيجية نمو الأعمال، انطلاقاً من عمّان، الأردن، وبتركيز على أسواق الشرق الأوسط وشمال إفريقيا والأسواق الدولية. بدأت رحلتي في ريادة الأعمال عام 2016.</p>
-
-<h3>مجالات العمل والخبرة</h3>
-<ul>
-<li>تطوير تطبيقات الويب المتكاملة، وهندسة البرمجيات، ومنصات البرمجيات كخدمة (SaaS)، والأسواق الرقمية والتجارة الإلكترونية.</li>
-<li>دمج تقنيات الذكاء الاصطناعي وأتمتة العمليات، وتصميم تجارب استخدام تدعم العربية والإنجليزية والاتجاهين من اليمين إلى اليسار ومن اليسار إلى اليمين.</li>
-<li>استراتيجيات التحول الرقمي ونمو الأعمال والتسويق الرقمي وتحليل الأداء وتحسين الظهور في محركات البحث.</li>
-</ul>
-
-<h3>المشاريع والتعاون</h3>
+<p>تشمل مجالات عملي تطوير تطبيقات الويب المتكاملة، وهندسة البرمجيات، ومنصات البرمجيات كخدمة، والأسواق الرقمية والتجارة الإلكترونية، وتصميم تجارب استخدام تدعم العربية والإنجليزية. أركز على قابلية الصيانة والاختبارات والأدلة الهندسية القابلة للتحقق.</p>
 <p>جوارير: حلول البرمجيات والتسويق الرقمي والأتمتة والتحول الرقمي. سوق تفاهم: مبادرة لسوق رقمي تهدف إلى ربط الفرص التجارية بالتكنولوجيا؛ لا يتضمن هذا الوصف ادعاءات حول جاهزية الإطلاق أو النتائج التجارية.</p>
-<p>أرحب بالتعاون في تطوير البرمجيات والمنتجات الرقمية والذكاء الاصطناعي والأتمتة والتحول الرقمي والشراكات التقنية.</p>
+<p>أرحب بالتعاون في تطوير البرمجيات والمنتجات الرقمية والذكاء الاصطناعي والأتمتة والشراكات التقنية.</p>
 <p><a href="https://jawareer.info">خدمات جوارير</a> · <a href="https://jawareer.com">منصة جوارير</a> · <a href="https://sooqtafahom.com">سوق تفاهم</a> · <a href="https://www.linkedin.com/in/sinan-zuaiter/">لينكدإن</a></p>
 
 </div>
 
-[Back to English profile](#01--executive-profile)
-
----
-
-<div align="center">
-  <strong>ENGINEERING × STRATEGY × GROWTH</strong><br>
-  <sub>Technology with purpose. Products with impact.</sub>
-</div>
+[Back to executive identity](#01--executive-identity)
