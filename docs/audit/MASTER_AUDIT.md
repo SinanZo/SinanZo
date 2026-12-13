@@ -14,3 +14,6 @@ Existing README, asset structure, both workflow definitions, historical successf
 
 ## Gates
 P00 governance and baseline; P01 read-only discovery and claim/link/visual validation; P02 authorized profile improvements; P03 curated public engineering evidence (owner-approved scope); P04 security and delivery assurance (approval for settings); P05 independent final acceptance. Each phase records previous/current score, issues, files, refs, tests, evidence, blockers and next phase.
+
+## Phase 01 — 2026-12-13
+Read-only discovery executed using the authenticated GitHub connector and public web retrieval. P00 final push and PR CI both passed (E11). Eight public owned non-forks individually checked; seven have nonempty roots and one is confirmed empty. Public identity and venture evidence partially corroborated, but actual rendered GitHub profile, avatar pixels, pins, some external URLs and founding-date consistency remain unverified. No unrelated repository content or settings changed. P01 candidate score remains **64/100**, main **50/100**. No rubric changes. P01 is completed for accessible evidence; unavailable checks remain explicitly open. See E11–E16, ISS-08 and ISS-09.

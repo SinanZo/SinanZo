@@ -18,3 +18,6 @@ Baseline 50/100; candidate verified 64/100 after governance validation. Neither 
 | Final sign-off | Withheld |
 
 Final acceptance requires verified 100/100, zero unresolved mandatory issues/blockers, valid scope approvals, no confidential disclosures, no regressions, actual final revision CI evidence and public-safe evidence reconciliation. Record candidate verification and eventual main revision in later change log/scorecard updates. Never equate a draft PR with production acceptance.
+
+## Phase 01 — 2026-12-13
+**P01 disposition: discovery executed for accessible evidence; full portfolio acceptance withheld.** Previous/current candidate 64/100, main 50/100. P00 candidate CI now confirmed successful (E11); the P01 evidence-update revision requires fresh CI confirmation. Public inventory, available identity and link evidence recorded. Actual rendered profile/photo/pins, remaining links, chronology, restricted assurance, deployment mapping and curated project evidence remain open. No merge; no production changes; no criteria or weights altered. The original acceptance conditions continue to apply.

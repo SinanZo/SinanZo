@@ -20,3 +20,15 @@ Candidate evidence: branch `audit/v4-governance-2026-12-13`; verify exact PR and
 
 ## E10 — Candidate verification
 [Draft PR #1](https://github.com/SinanZo/SinanZo/pull/1) opened against main; nine expected added paths confirmed in compare and PR file list, zero deletions; all nine files read back. Rubric: 25 rows, max 100, baseline 50, candidate 64; audit-local Markdown references resolve. [Push quality run](https://github.com/SinanZo/SinanZo/actions/runs/49066691082) succeeded on the preceding candidate revision; its PR run was in progress when inspected. Final-revision CI must be rechecked. G1–G4 verified on branch, not merged.
+
+## Phase 01 — 2026-12-13
+| Evidence | Public-safe source and verified observation | Controls |
+|---|---|---|
+| E11 | P00 [push](https://github.com/SinanZo/SinanZo/actions/runs/49066744197) and [PR](https://github.com/SinanZo/SinanZo/actions/runs/49066747497) runs on preceding governance head both completed successfully; job steps show validator and offline unit-test success. PR #1 was open, draft, unmerged. | G4,Q1,V1,V2,E2 |
+| E12 | [Public repository search](https://github.com/search?q=user%3ASinanZo+is%3Apublic&type=repositories), individual metadata and root checks: 8 public owned non-forks, 0 archived, 7 nonempty, 1 confirmed empty; 7 README roots, 5 descriptions, 4 homepage values, 2 identified licenses, 0 with topics. Primary languages JS 3, TS 3, Python 1, unreported 1. No project names or restricted details recorded. | E3,D1,D3 |
+| E13 | Authenticated profile metadata name Sinan Zuaiter, handle SinanZo, picture field present. Public GitHub page retrieval was unavailable and no actual rendering, avatar pixels, account bio or pins were observed. Source-level theme parity is not visual acceptance. | I1,I4,V3,D3 |
+| E14 | Public [services](https://jawareer.info/) and [marketplace](https://jawareer.com/) destinations retrieved; descriptions consistent with current portfolio positioning. SooqTafahom and direct LinkedIn profile retrieval unsuccessful; this is inconclusive, not evidence of outage. | E4,D2 |
+| E15 | Indexed public [professional profile](https://jo.linkedin.com/in/sinan-zuaiter) corroborates founder/CEO identity; indexed [company page](https://www.linkedin.com/company/jawareer) reports 2012 establishment while GitHub README states founder since 2016. Different milestones may explain; owner confirmation needed, no correction inferred. | I1,E4,D2 |
+| E16 | Profile repository description present, homepage unset, topics empty. Aggregate public inventory is not a curated selection; pins and selected-project technical evidence not verified. No external deployment mapping or sensitive account settings accessed. | D1,D3,Q3,S4 |
+
+External web retrieval and search-index evidence checked 2026-12-13; indexed LinkedIn evidence is not a live direct-access check. No claims about HTTP status, transaction success, visual rendering or ownership rights inferred.

@@ -34,3 +34,6 @@ Baseline verified at the inspected main snapshot: **50/100**. Prior provisional 
 | **Total** | | | **100** | | **50** | | | **64** |
 
 PASS=4, PARTIAL=2 only for the documented subcheck, FAIL/BLOCKED=0. NOT APPLICABLE=0 pending documented approval and an explicit revised 100-point rubric; never silently normalize or award points. A blocked mandatory control prevents final acceptance. See [criteria](ACCEPTANCE_CRITERIA.md).
+
+## Phase 01 — 2026-12-13
+P01 revalidation: previous candidate **64/100**; current candidate **64/100**; main **50/100**. The 25 original controls and weights are preserved. Status counts: PASS 14, PARTIAL 4, BLOCKED 6, FAIL 1, NOT APPLICABLE 0. No new points earned. P00 CI is now confirmed (E11); current public inventory corroborates E3 (E12); account identity metadata and source-only theme evidence do not satisfy I4/V3 (E13); external evidence only partially satisfies E4 and leaves D2 blocked (E14,E15); public metadata findings confirm D1 partial and D3 fail, while Q3 remains blocked pending selected scope (E12,E16). S2–S4 unchanged; restricted evidence not obtained. No mandatory control removed.
