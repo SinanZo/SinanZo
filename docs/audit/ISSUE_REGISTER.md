@@ -69,3 +69,12 @@ No duplicate score deductions; public records intentionally omit project-specifi
 | ISS-11 | S1,S2,Q2 | MITIGATED ON CANDIDATE — static asset guard, public-data input checks, filename hygiene, private-reporting policy and main-ref refresh guard added and tested |
 
 All earlier non-security issues retain their prior dispositions. No sensitive security findings, secret material or restricted settings details are published; no external repository remediation performed. ISS-11 strengthens already-passing source controls without creating extra points.
+
+## Phase 05 — 2026-12-13
+| ID | Controls | P05 disposition |
+|---|---|---|
+| ISS-01 | G1–G4 | Prior phase history and PRs preserved; authoritative ledger and consistency tests added on P05 candidate |
+| ISS-07 | D1 | OPEN — fresh metadata confirms description exists; homepage/topics proposal not applied; explicit blocker B06 now tracks this dependency |
+| ISS-12 | G3 | MITIGATED ON CANDIDATE — historical delta tables were not a single current ledger; all 25 statuses and closure mappings now consolidated without changing the rubric |
+
+Other issue dispositions unchanged. Final acceptance withheld. No restricted observations disclosed.
