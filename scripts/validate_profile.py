@@ -27,6 +27,7 @@ pairs = [
     ("banners/header-dark.svg", "banners/header-light.svg"),
     ("projects/jawareer.svg", "projects/jawareer-light.svg"),
     ("projects/sooqtafahom.svg", "projects/sooqtafahom-light.svg"),
+    ("projects/profile-automation.svg", "projects/profile-automation-light.svg"),
     ("activity/public-stats.svg", "activity/public-stats-light.svg"),
 ]
 for dark, light in pairs:
@@ -35,7 +36,7 @@ for dark, light in pairs:
     assert list(a.itertext()) == list(b.itertext()), dark
     assert f"assets/{dark}" in refs and f"assets/{light}" in refs, dark
 assert "img.shields.io" not in readme, "Unnecessary external image dependency"
-assert readme.count("prefers-color-scheme: light") == 4, "Missing light theme"
+assert readme.count("prefers-color-scheme: light") == len(pairs), "Missing light theme"
 assert "stars" not in (ROOT / "assets/activity/public-stats.svg").read_text().lower()
 class ProfileHTML(HTMLParser):
     """Check source-level accessibility without claiming browser rendering."""
@@ -57,7 +58,7 @@ class ProfileHTML(HTMLParser):
 
 parser = ProfileHTML()
 parser.feed(readme)
-assert len(parser.images) == len(pairs), "Expected four profile image fallbacks"
+assert len(parser.images) == len(pairs), "Expected one fallback per theme pair"
 assert all(img.get("alt", "").strip() for img in parser.images), "Missing descriptive image alt text"
 assert len(parser.sources) == len(pairs) * 2, "Missing theme image source"
 for (dark, light), img, dark_source, light_source in zip(

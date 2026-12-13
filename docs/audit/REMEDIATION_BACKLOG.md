@@ -122,3 +122,6 @@ No account, settings or metadata mutation in this phase.
 | P1 | Review selected project rights and direct links | Owner-approved scope, verified destinations |
 
 No duplicate score deductions or unapproved production actions.
+
+## P06 — Premium visual system — 2026-12-14
+P1: inspect actual GitHub candidate at mobile/tablet/desktop in both themes and check signed-out/in profile after approved release; review clipping, scaling, focus and screen-reader behavior. P1: verify approved protected hosted refresh after release; preserve token layout. No release or settings authorization in P06.

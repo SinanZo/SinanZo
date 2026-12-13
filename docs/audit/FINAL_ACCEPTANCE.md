@@ -121,3 +121,6 @@ An inactive ruleset does not earn S3 credit. Local temporary Git tests are not h
 
 ## P05 — Executive engineering README revalidation — 2026-12-13
 **P05 candidate 74/100; live 52/100; final acceptance WITHHELD.** E3 candidate reconciliation passes on current verified dated inventory and matching cards; revalidate before release. Seven nonpassing candidate controls remain: I4 4, V3 4, S3 4, Q3 4, D1 2, D2 4, D3 4. No live change, no actual browser viewport assurance, no new project promotion or publication-rights claim. Original criteria retained.
+
+## P06 — Premium visual system — 2026-12-14
+**P06 live 52/100, candidate 74/100; final acceptance WITHHELD.** Source design and contrast checks do not establish actual GitHub rendering or assistive technology usability. No new score credit or production release. Original rubric retained.

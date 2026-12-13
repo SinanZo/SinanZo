@@ -22,6 +22,8 @@ class PublicStatsTests(unittest.TestCase):
             (root / "scripts").mkdir()
             script = root / "scripts" / "update_public_stats.py"
             shutil.copyfile(ROOT / "scripts" / script.name, script)
+            (root / "assets").mkdir()
+            shutil.copyfile(ROOT / "assets/design-tokens.json", root / "assets/design-tokens.json")
             responses = [io.BytesIO(json.dumps(page).encode()) for page in pages]
             with patch("urllib.request.urlopen", side_effect=responses) as request:
                 runpy.run_path(str(script), run_name="__main__")
@@ -80,6 +82,15 @@ class PublicStatsTests(unittest.TestCase):
     def test_xml_escaping(self):
         dark, _ = self.generate([[repository("A&B < C")]])
         self.assertIn("A&amp;B &lt; C", dark)
+
+    def test_long_language_label_preserves_full_description(self):
+        name = "A" * 80
+        dark, light = self.generate([[repository(name)]])
+        for card in (dark, light):
+            root = ET.fromstring(card)
+            ns = "{http://www.w3.org/2000/svg}"
+            self.assertIn(name, root.find(ns + "desc").text)
+            self.assertTrue(any("…" in node.text for node in root.iter(ns + "text")))
 
     def test_invalid_response_does_not_write(self):
         with tempfile.TemporaryDirectory() as temp:

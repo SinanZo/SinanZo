@@ -126,3 +126,12 @@ No duplicate deductions; earlier B01/B02/B06 remain applicable.
 | RDI-03 | High | V3 | RD03,RD04 | Actual visitor rendering at mobile/tablet/desktop and both themes remains separate from offline checks | BLOCKED pending browser evidence |
 
 Existing rights, metadata, link and release blockers remain; no unapproved projects promoted.
+
+## P06 — Premium visual system — 2026-12-14
+| ID | Severity | Controls | Finding | Status |
+|---|---|---|---|---|
+| VDI-01 | Medium | V1,V2 | Inconsistent palette and small text; unify tokens, hierarchy and five theme pairs | Candidate implemented |
+| VDI-02 | Medium | E1,E2,E3 | Future stats refresh must maintain visual layout and safe dynamic labels | Candidate implemented |
+| VDI-03 | High | V3 | Actual GitHub viewport, zoom and assistive technology verification not established | BLOCKED |
+
+No duplicate score deductions. Existing B01 and other blockers remain.

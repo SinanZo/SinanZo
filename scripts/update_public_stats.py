@@ -38,30 +38,48 @@ else:
 
 languages = Counter(r["language"] for r in repos if r.get("language"))
 top = sorted(languages.items(), key=lambda item: (-item[1], item[0]))[:3]
-lang_text = escape("  ·  ".join(f"{name}: {count}" for name, count in top) or "Not reported")
+lang_text = "  ·  ".join(f"{name}: {count}" for name, count in top) or "Not reported"
 updated = datetime.now(timezone.utc).strftime("%Y-%m-%d")
-svg = f"""<svg xmlns="http://www.w3.org/2000/svg" width="920" height="180" viewBox="0 0 920 180" role="img" aria-labelledby="title desc">
-<title id="title">Public GitHub repository statistics</title><desc id="desc">{len(repos)} public non-fork repositories. Primary languages: {lang_text}.</desc>
-<rect x="1" y="1" width="918" height="178" rx="14" fill="#111827" stroke="#344256"/>
-<g font-family="Arial, Helvetica, sans-serif">
-<text x="26" y="30" fill="#FF5261" font-size="13" font-weight="bold" letter-spacing="1.8">PUBLIC GITHUB ACTIVITY</text>
-<text x="27" y="77" fill="#F8FAFC" font-size="32" font-weight="bold">{len(repos)}</text>
-<text x="27" y="99" fill="#CBD5E1" font-size="13">Public non-fork repositories</text>
-<text x="310" y="77" fill="#F8FAFC" font-size="32" font-weight="bold">{len(languages)}</text>
-<text x="310" y="99" fill="#CBD5E1" font-size="13">Reported primary languages</text>
-<text x="26" y="133" fill="#CBD5E1" font-size="16">Primary languages by repository: {lang_text}</text>
-<text x="26" y="159" fill="#94A3B8" font-size="12">Source: GitHub public REST API · Snapshot {updated} UTC</text>
+tokens = json.loads((ROOT / "assets/design-tokens.json").read_text(encoding="utf-8"))
+unreported = sum(not r.get("language") for r in repos)
+description = f"{len(repos)} public non-fork repositories. Primary languages: {lang_text}. Top reported languages; {unreported} unreported."
+
+
+def short_label(name, count):
+    # Limit visual labels, preserving full names/counts in the accessible description.
+    suffix = f": {count}"
+    limit = max(1, 23 - len(suffix))
+    return (name if len(name) <= limit else name[:limit - 1] + "…") + suffix
+
+
+def render(theme):
+    c = tokens["themes"][theme]
+    height = tokens["dimensions"]["activity"]
+    width = tokens["canvasWidth"]
+    lines = [(28, 32, 18, "accent", True, "PUBLIC REPOSITORIES"),
+             (28, 78, 38, "primary", True, str(len(repos))),
+             (28, 108, 22, "secondary", False, "Public repos"),
+             (330, 78, 38, "primary", True, str(len(languages))),
+             (330, 108, 22, "secondary", False, "Languages")]
+    labels = [short_label(name, count) for name, count in top] or ["Not reported"]
+    lines.extend((28, 147 + i * 28, 24, "secondary", False, label)
+                 for i, label in enumerate(labels))
+    lines.append((28, 237, 17, "muted", False, f"GitHub REST API · {updated} UTC"))
+    texts = []
+    for x, y, size, role, bold, label in lines:
+        weight = ' font-weight="bold"' if bold else ""
+        texts.append(f'<text x="{x}" y="{y}" font-size="{size}"{weight} fill="{c[role]}">{escape(label, quote=False)}</text>')
+    body = "\n".join(texts)
+    return f"""<svg xmlns="http://www.w3.org/2000/svg" width="{width}" height="{height}" viewBox="0 0 {width} {height}" role="img" aria-labelledby="title desc">
+<title id="title">Public GitHub repository statistics</title><desc id="desc">{escape(description, quote=False)}</desc>
+<rect x="1" y="1" width="{width-2}" height="{height-2}" rx="12" fill="{c['background']}" stroke="{c['border']}"/><rect x="12" y="14" width="5" height="{height-28}" rx="2" fill="{c['accent']}"/>
+<g font-family="{tokens['fontFamily']}">
+{body}
 </g></svg>
 """
+
+
 target = ROOT / "assets" / "activity" / "public-stats.svg"
 target.parent.mkdir(parents=True, exist_ok=True)
-target.write_text(svg, encoding="utf-8")
-palette = {"#111827": "#F6F8FA", "#344256": "#D0D7DE",
-           "#F8FAFC": "#172033", "#CBD5E1": "#475569",
-           "#94A3B8": "#57606A", "#FF5261": "#C81D32"}
-light = svg
-for dark, color in palette.items():
-    for attribute in ("fill", "stroke"):
-        light = light.replace(f'{attribute}="{dark}"', f'{attribute}="{color}"')
-target.with_name("public-stats-light.svg").write_text(light, encoding="utf-8")
-
+target.write_text(render("dark"), encoding="utf-8")
+target.with_name("public-stats-light.svg").write_text(render("light"), encoding="utf-8")

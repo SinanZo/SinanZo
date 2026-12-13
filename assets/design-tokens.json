@@ -1,0 +1,46 @@
+{
+  "version": "1.0.0",
+  "fontFamily": "Arial, Helvetica, sans-serif",
+  "canvasWidth": 640,
+  "dimensions": {
+    "hero": 120,
+    "venture": 144,
+    "caseStudy": 144,
+    "activity": 256
+  },
+  "spacing": {
+    "inset": 28,
+    "radius": 12,
+    "accentWidth": 5
+  },
+  "typography": {
+    "eyebrow": 18,
+    "title": 38,
+    "body": 23,
+    "metric": 38,
+    "metadata": 17
+  },
+  "limits": {
+    "minTextContrast": 4.5,
+    "maxSvgBytes": 4096,
+    "minInset": 6
+  },
+  "themes": {
+    "dark": {
+      "background": "#111827",
+      "border": "#344256",
+      "primary": "#F8FAFC",
+      "secondary": "#CBD5E1",
+      "muted": "#94A3B8",
+      "accent": "#FF5261"
+    },
+    "light": {
+      "background": "#F6F8FA",
+      "border": "#D0D7DE",
+      "primary": "#172033",
+      "secondary": "#475569",
+      "muted": "#57606A",
+      "accent": "#C81D32"
+    }
+  }
+}
