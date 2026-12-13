@@ -1,0 +1,39 @@
+# Master scorecard
+
+V4.0 | 2026-12-13 | Phase 00 | Public-safe record
+
+Baseline verified at the inspected main snapshot: **50/100**. Prior provisional 76/100 is historical only. Candidate **64/100** verified by nine-file read-back, rubric arithmetic and draft PR #1 scope comparison; this is not a final acceptance. Main remains at baseline until a reviewed merge and revalidation.
+
+| ID | Area | Control | Max | Baseline status | Earned | Evidence | Candidate verified status | Earned candidate points |
+|---|---|---|---:|---|---:|---|---|---:|
+| G1 | Governance | Scope and change policy | 4 | PARTIAL | 2 | E01 | PASS | 4 |
+| G2 | Governance | Nine required governance files | 4 | FAIL | 0 | E02 | PASS | 4 |
+| G3 | Governance | Traceability | 4 | FAIL | 0 | E02 | PASS | 4 |
+| G4 | Governance | Controlled delivery | 4 | FAIL | 0 | E02 | PASS | 4 |
+| I1 | Identity | Executive positioning | 4 | PASS | 4 | E03 | PASS | 4 |
+| I2 | Identity | Capability coverage | 4 | PASS | 4 | E03 | PASS | 4 |
+| I3 | Identity | Bilingual positioning | 4 | PARTIAL | 2 | E03 | PARTIAL | 2 |
+| I4 | Identity | Profile photograph and metadata | 4 | BLOCKED | 0 | B01 | BLOCKED | 0 |
+| V1 | Visual | Local assets and accessibility basics | 4 | PASS | 4 | E03,E04 | PASS | 4 |
+| V2 | Visual | Theme parity | 4 | PASS | 4 | E04 | PASS | 4 |
+| V3 | Visual | Rendered usability | 4 | BLOCKED | 0 | B01 | BLOCKED | 0 |
+| E1 | Evidence | Honest metrics design | 4 | PASS | 4 | E03,E05 | PASS | 4 |
+| E2 | Evidence | Statistics test coverage | 4 | PASS | 4 | E05,E06 | PASS | 4 |
+| E3 | Evidence | Statistics reconciliation | 4 | PASS | 4 | E07 | PASS | 4 |
+| E4 | Evidence | Venture claims | 4 | PARTIAL | 2 | E03,B02 | PARTIAL | 2 |
+| S1 | Security | Workflow baseline hygiene | 4 | PASS | 4 | E08 | PASS | 4 |
+| S2 | Security | Security assurance | 4 | BLOCKED | 0 | B03 | BLOCKED | 0 |
+| S3 | Security | Change protection assurance | 4 | BLOCKED | 0 | B03 | BLOCKED | 0 |
+| S4 | Security | Deployment safety | 4 | PARTIAL | 2 | E08,B04 | PARTIAL | 2 |
+| Q1 | Engineering | CI evidence | 4 | PASS | 4 | E06 | PASS | 4 |
+| Q2 | Engineering | Reproducible maintenance | 4 | PASS | 4 | E05,E08 | PASS | 4 |
+| Q3 | Engineering | Portfolio engineering evidence | 4 | BLOCKED | 0 | B05 | BLOCKED | 0 |
+| D1 | Discoverability | Profile repository metadata | 4 | PARTIAL | 2 | E09 | PARTIAL | 2 |
+| D2 | Discoverability | External links | 4 | BLOCKED | 0 | B02 | BLOCKED | 0 |
+| D3 | Discoverability | Curated public repositories | 4 | FAIL | 0 | E09,B05 | FAIL | 0 |
+| **Total** | | | **100** | | **50** | | | **64** |
+
+PASS=4, PARTIAL=2 only for the documented subcheck, FAIL/BLOCKED=0. NOT APPLICABLE=0 pending documented approval and an explicit revised 100-point rubric; never silently normalize or award points. A blocked mandatory control prevents final acceptance. See [criteria](ACCEPTANCE_CRITERIA.md).
+
+## Phase 01 — 2026-12-13
+P01 revalidation: previous candidate **64/100**; current candidate **64/100**; main **50/100**. The 25 original controls and weights are preserved. Status counts: PASS 14, PARTIAL 4, BLOCKED 6, FAIL 1, NOT APPLICABLE 0. No new points earned. P00 CI is now confirmed (E11); current public inventory corroborates E3 (E12); account identity metadata and source-only theme evidence do not satisfy I4/V3 (E13); external evidence only partially satisfies E4 and leaves D2 blocked (E14,E15); public metadata findings confirm D1 partial and D3 fail, while Q3 remains blocked pending selected scope (E12,E16). S2–S4 unchanged; restricted evidence not obtained. No mandatory control removed.

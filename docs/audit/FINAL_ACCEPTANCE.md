@@ -1,0 +1,23 @@
+# Final acceptance
+
+V4.0 | 2026-12-13 | Phase 00 | Public-safe record
+
+**Portfolio status: NOT ACCEPTED — Phase 00 candidate.**
+
+Baseline 50/100; candidate verified 64/100 after governance validation. Neither is a final acceptance. The live main branch score remains the verified baseline until reviewed merge and revalidation.
+
+| Gate | Status at drafting |
+|---|---|
+| Scope and baseline evidence | Verified |
+| 100-point rubric arithmetic | Verified |
+| Nine governance files on candidate branch | Verified by read-back |
+| PR and exact docs-only diff | Verified: draft PR #1, nine additions only |
+| New CI result on candidate revision | Preceding revision push passed; recheck evidence-update revision |
+| Account/visual/link/portfolio/deployment assurance | Incomplete |
+| All 25 mandatory controls pass | No |
+| Final sign-off | Withheld |
+
+Final acceptance requires verified 100/100, zero unresolved mandatory issues/blockers, valid scope approvals, no confidential disclosures, no regressions, actual final revision CI evidence and public-safe evidence reconciliation. Record candidate verification and eventual main revision in later change log/scorecard updates. Never equate a draft PR with production acceptance.
+
+## Phase 01 — 2026-12-13
+**P01 disposition: discovery executed for accessible evidence; full portfolio acceptance withheld.** Previous/current candidate 64/100, main 50/100. P00 candidate CI now confirmed successful (E11); the P01 evidence-update revision requires fresh CI confirmation. Public inventory, available identity and link evidence recorded. Actual rendered profile/photo/pins, remaining links, chronology, restricted assurance, deployment mapping and curated project evidence remain open. No merge; no production changes; no criteria or weights altered. The original acceptance conditions continue to apply.
