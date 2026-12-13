@@ -11,3 +11,12 @@
 - Quality checks: run `python3 scripts/validate_profile.py` and `python3 -m unittest discover -s tests -v`. The read-only quality workflow validates each push and pull request. The weekly refresh runs the offline tests and validates SVGs before committing.
 - External project and social links require periodic manual verification; GitHub-native rendering, mobile layout, account security and other repositories are outside the automated profile checks.
 - Keep the public portfolio free of confidential audit findings and unverified credentials.
+
+## V4.0 — P02 maintenance
+
+- Maintain one descriptive text H1, stable section navigation, descriptive link labels, four theme image pairs and image alternatives. Use vertically stacked text rather than wide expertise tables.
+- Maintain substantive Arabic content within the RTL/language-marked block; keep English and Arabic descriptions aligned when changing positioning. GitHub may sanitize markup: inspect actual GitHub rendering in both themes and on narrow/wide screens before visual acceptance.
+- Keep venture descriptions limited to public offerings and stated initiative goals; avoid unsupported deployment, outcome or founding-year claims. Retain the founding chronology in audit records until reconciled.
+- Run both existing quality commands. The validator now checks image source pairing, text H1, internal anchors, Arabic content and disputed-year regressions. Offline tests do not prove live rendering or external link availability.
+- Proposed profile repository homepage: https://jawareer.info. Proposed topics: portfolio, full-stack-development, ai-automation, digital-transformation, bilingual, saas. These are recommendations only; no metadata settings changed in P02.
+- Keep all existing venture links and public statistics behavior; do not infer popularity or publication rights. See governance evidence and blockers under docs/audit/.
