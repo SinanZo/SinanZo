@@ -26,3 +26,10 @@
 - Keep [engineering portfolio evidence](ENGINEERING_PORTFOLIO.md) grounded in actual repository source and revision-specific CI. Re-run the offline checks after edits; never treat historical success as a new test execution.
 - The profile automation is the only selected public demonstration for now. Other projects require explicit selection/publication-rights confirmation and appropriate technical and security review before showcasing. Do not publish sensitive audit findings or associate them with project names.
 - Preserve existing profile links, theme assets, automation and evidence boundaries. No external projects, pin settings, hosting settings or account permissions are modified by this evidence document.
+
+## V4.0 — P04 defensive maintenance
+
+- See the [security policy](../SECURITY.md). Static SVG validation now uses a narrow element/attribute allowlist; new asset capabilities require deliberate review and tests.
+- The public statistics generator excludes records without explicit public/non-fork flags and a matching owner. Invalid included language metadata fails before card writes. Theme conversion changes paint attributes rather than arbitrary text.
+- The scheduled/manual refresh job has a main-ref guard; existing workflow token permission declarations are unchanged. Do not run or merge production-linked automation without the applicable review.
+- Offline security tests include tracked-filename hygiene (Git checkout required), static SVG restrictions and workflow source boundaries. No secret contents are read by the filename check. These checks are not platform secret/dependency scanning, account security or deployment assurance.
