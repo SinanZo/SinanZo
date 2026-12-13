@@ -3,7 +3,7 @@
 V4.0 | 2026-12-13 | Phase 00 | Public-safe record
 
 ## Purpose and authorized scope
-Establish an evidence-led executive and engineering portfolio for Sinan Zo / SinanZuaiter (GitHub: SinanZo), founder and CEO of Jawareer. Phase 00 is documentation-only in this repository; other repositories are read-only and no employer, client or organization repository is modified.
+Establish an evidence-led executive and engineering portfolio for Sinan Zuaiter (GitHub: SinanZo), founder and CEO of Jawareer. Phase 00 is documentation-only in this repository; other repositories are read-only and no employer, client or organization repository is modified.
 
 Existing profile content, photograph, functionality, visibility and history must be preserved. No external hosting, DNS or deployment setting changes, destructive operations, access changes, or production-impacting actions without explicit authorization. Use dedicated branches, PRs, evidence and reversible changes. No fabricated metrics or popularity targets. Review deployment integrations before any production-linked branch change. Public records must omit private repositories, identifiers, secrets, confidential business information and sensitive security findings; keep restricted evidence outside this repository.
 
