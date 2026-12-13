@@ -104,3 +104,12 @@ No merge, workflow dispatch, account/settings action or hosting change authorize
 | P2 | Adopt disclosure policy and synthetic template | PVI-06 | Profile maintainer | Approved draft review; no new portfolio publication until cleared |
 
 Do not alter any other repository or visibility. No remediation of protected third-party material without approval.
+
+## P04 — Executive profile and branding revalidation — 2026-12-13
+| Priority | Task | Issue | Owner | Completion evidence |
+|---|---|---|---|---|
+| P1 | Apply approved public account field specification, preserve username/photo | BRI-01 | Owner | Public field read-back and visual verification |
+| P1 | Verify exact LinkedIn and SooqTafahom links in normal browser | BRI-02 | Owner/reviewer | Direct destination and identity match |
+| P2 | Apply approved repository homepage and curated topics separately | BRI-03 | Owner | Repository metadata read-back |
+
+No account, settings or metadata mutation in this phase.

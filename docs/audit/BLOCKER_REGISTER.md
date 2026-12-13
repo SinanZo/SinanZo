@@ -106,3 +106,6 @@ Seven nonpassing controls account for 26 remaining points across five open block
 | E3 freshness | OPEN — P01 current statistics reconciliation failure remains unresolved |
 
 No new weighted deductions for overlapping privacy findings. Supplemental account/history/asset assurance remains incomplete and publication holds apply.
+
+## P04 — Executive profile and branding revalidation — 2026-12-13
+B01 remains OPEN — actual profile photograph, public account fields and rendered visitor views. B02 remains OPEN — exact external URLs and identity consistency; personal entrepreneurial milestone owner-stated, not company founding date. B06 remains OPEN — repository homepage and topics. Other P03 blockers unchanged.

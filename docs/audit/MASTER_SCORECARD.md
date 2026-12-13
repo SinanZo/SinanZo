@@ -185,3 +185,6 @@ Maximum 100; earned **74**; remaining **26**. PASS 18, PARTIAL 1, BLOCKED 4, FAI
 | D3 | Discoverability | Curated public repositories | 4 | FAIL | 0 | FAIL | 0 | RB03,RB07,RB13,PV01–PV07 |
 
 Main **52/100**, candidate **70/100**; historical records retained. Q3 and D3 are not accepted until owner-approved showcase rights, technical evidence and pins are verified. Supplemental privacy controls remain open; no extra points for policy documents or public visibility. S2 retains prior bounded evidence, not an exhaustive confidentiality certification.
+
+## P04 — Executive profile and branding revalidation — 2026-12-13
+Current live 52/100 and candidate 70/100 retained under original 25-control rubric. I1/I2/I3 already accepted on candidate; no duplicate credit. I4 remains BLOCKED (actual public photograph and metadata rendering unavailable); D1 PARTIAL (repository homepage/topics not applied); D2 BLOCKED (exact direct LinkedIn and marketplace-initiative links unavailable); E3 remains FAIL pending statistics reconciliation. User-supplied 2016 entrepreneurial milestone is not company founding evidence. P03 ledger remains authoritative for unchanged statuses. BR01–BR05.

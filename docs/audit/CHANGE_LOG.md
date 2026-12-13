@@ -38,3 +38,6 @@ V4.1-B04-R01 prior candidate 72/100; current 74/100 (+2 S4). Owner-confirmed sco
 
 ## P03 — Privacy, confidentiality and IP revalidation — 2026-12-13
 P03 privacy/IP revalidation: prior/current live 52, candidate 70. Eight nonempty public trees inspected; sampled general docs, commit metadata and discussions. PVI-01–06 recorded. Eight master governance files appended, original acceptance criteria unchanged; two public-safe portfolio documents added. Prior ten PRs preserved. No functional automation, private repository, history, visibility, credential, account or production changes.
+
+## P04 — Executive profile and branding revalidation — 2026-12-13
+P04 revalidation staged approved positioning and contact priority, added account field specification and three offline branding tests; eight master governance files appended. No account fields, photo, username, repository metadata, workflows, hosting or production changes. Prior eleven PRs preserved; score unchanged.

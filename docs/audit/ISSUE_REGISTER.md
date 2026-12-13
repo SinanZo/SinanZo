@@ -108,3 +108,12 @@ B04 closure is scoped to owner-confirmed relevant hosting accounts. Other issues
 | PVI-06 | Medium | G1,G3,Q3,D3 | PV07 | Need explicit classification and release gate for future material. | Existing public guidelines lack standalone classification workflow. | Add disclosure policy and synthetic case-study template; review before publishing. | Four classes, approval gates and safe template present and readable. | CANDIDATE IMPLEMENTED |
 
 PVI IDs supplement prior RBA/PSI/ISS records without duplicate score deductions. Public records contain only safe categories, not sensitive findings, names, values or file paths. No claim of confirmed compromise or infringement.
+
+## P04 — Executive profile and branding revalidation — 2026-12-13
+| ID | Severity | Controls | Evidence | Finding / limitation | Acceptance | Status |
+|---|---|---|---|---|---|---|
+| BRI-01 | Medium | I4 | BR01,BR03 | Personal profile fields and public photo rendering not accessible for full verification | Owner applies approved fields and provides public rendering | BLOCKED |
+| BRI-02 | High | D2 | BR02,BR04 | Direct external destinations partly inaccessible; chronology distinction owner-approved | Verify exact links and identity consistency without company founding claims | BLOCKED |
+| BRI-03 | Medium | D1 | BR05 | Primary repository homepage/topics not applied | Approved metadata read-back | OPEN |
+
+No duplicate deductions; earlier B01/B02/B06 remain applicable.

@@ -109,3 +109,14 @@ No deployment triggered, no account/hosting changes. Owner confirmation bounds t
 | PV07 | Candidate documentation | Four-class disclosure policy and sanitized case-study template added; prior acceptance criteria unchanged. | No claim of rights clearance or runtime assurance. Final CI checked separately. |
 
 Detailed private findings should be held in an owner-controlled record; no raw sensitive evidence is committed.
+
+## P04 — Executive profile and branding revalidation — 2026-12-13
+| ID | Evidence class | Observation | Limit |
+|---|---|---|---|
+| BR01 | Authenticated connector | Display name and username match; profile image presence confirmed. | Full account fields and photo pixels unavailable; no edit capability. |
+| BR02 | External retrieval | Jawareer services and marketplace websites returned content. LinkedIn indexed profile corroborates identity; exact LinkedIn and SooqTafahom direct retrieval unavailable. | No outage or full link acceptance claim. |
+| BR03 | Candidate source | Final field specification with 111-character biography, approved contact priority, existing photo/username preservation. GitHub documentation confirms 160-character bio limit. | Owner application required. |
+| BR04 | Owner authorization + source | 2016 explicitly personal entrepreneurial journey; both language blocks updated; no company founding claim. | Owner-stated milestone, not external incorporation evidence. |
+| BR05 | Direct connector | Primary repository description present; homepage and topics absent. Public repository count remains nine. | Metadata unchanged; E3 unresolved. |
+
+Sources and exact field values in [executive profile specification](../portfolio/EXECUTIVE_PROFILE.md).
