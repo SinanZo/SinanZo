@@ -93,3 +93,16 @@ Eight nonpassing controls account for 28 remaining points. No sensitive configur
 | B06 | D1 | OPEN — owner-approved metadata and verification |
 
 Seven nonpassing controls account for 26 remaining points across five open blocker groups.
+
+## P03 — Privacy, confidentiality and IP revalidation — 2026-12-13
+| Blocker | P03 disposition |
+|---|---|
+| B01 | OPEN — actual professional identity and rendered signed-in/out visitor experience |
+| B02 | OPEN — external destinations and chronology |
+| B03 | OPEN — effective branch protection; prior security assurance does not certify complete confidentiality |
+| B04 | CLOSED within previously confirmed deployment scope; recheck before release |
+| B05 | OPEN — project-specific rights, licenses, asset provenance, confidential content review, reproducible evidence and pins |
+| B06 | OPEN — approved repository metadata |
+| E3 freshness | OPEN — P01 current statistics reconciliation failure remains unresolved |
+
+No new weighted deductions for overlapping privacy findings. Supplemental account/history/asset assurance remains incomplete and publication holds apply.

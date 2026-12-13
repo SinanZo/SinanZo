@@ -96,3 +96,15 @@ Other issues unchanged. No restricted security details published.
 | ISS-01 | G1–G4 | PRs #1–#7 preserved; dedicated B04 closure branch and controlled release plan |
 
 B04 closure is scoped to owner-confirmed relevant hosting accounts. Other issues unchanged. No sensitive deployment details published.
+
+## P03 — Privacy, confidentiality and IP revalidation — 2026-12-13
+| ID | Severity | Controls | Evidence | Finding | Cause / limitation | Recommended action | Acceptance evidence | Status |
+|---|---|---|---|---|---|---|---|---|
+| PVI-01 | High | Q3,D3 | PV02,PV03 | Publication rights for additional project code and commercial material are not established. | Public visibility is not authorization. | Owner and rights holder approve precise showcase scope; retain private repositories. | Written scope, rights and license evidence for selected material. | BLOCKED |
+| PVI-02 | Critical | S2,Q3 | PV03,PV04 | Content and history confidentiality clearance remains incomplete. | Metadata screening cannot establish content safety. | Authorized private review with redacted results only; if a credential is confirmed, owner approves response and rotation before any history change. | Sanitized evidence and approved disposition; no credential values. | BLOCKED |
+| PVI-03 | High | Q3,D3 | PV04,PV05 | Historical metadata and discussion privacy require review. | Existing public history may contain identifying or commercially sensitive information. | Review privately; configure future commit privacy only with approval; do not rewrite history. | Owner-approved disposition and future privacy practice. | OPEN |
+| PVI-04 | High | Q3,D3 | PV02,PV03 | Asset, screenshot and document rights/contents not individually cleared. | Binary content and third-party rights require manual inspection. | Review ownership, licenses, consent, screenshot redactions and metadata privately. | Approved asset provenance and disclosure decision per item. | BLOCKED |
+| PVI-05 | High | I4,V3,D3 | PV06 | Signed-out versus signed-in rendering and contribution visibility unavailable. | No independent browser inspection. | Owner provides sanitized public and authenticated views without private identities or data. | Rendered views and privacy settings evidence. | BLOCKED |
+| PVI-06 | Medium | G1,G3,Q3,D3 | PV07 | Need explicit classification and release gate for future material. | Existing public guidelines lack standalone classification workflow. | Add disclosure policy and synthetic case-study template; review before publishing. | Four classes, approval gates and safe template present and readable. | CANDIDATE IMPLEMENTED |
+
+PVI IDs supplement prior RBA/PSI/ISS records without duplicate score deductions. Public records contain only safe categories, not sensitive findings, names, values or file paths. No claim of confirmed compromise or infringement.

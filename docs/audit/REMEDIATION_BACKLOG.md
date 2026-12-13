@@ -93,3 +93,14 @@ No automated PR creation permission is needed. Keep default read-only settings, 
 | T34 | ISS-01,ISS-13 | Controlled release plan prepared; owner authorization, transition and rollback readiness, exact CI, safe hosted verification and active protection remain gates |
 
 No merge, workflow dispatch, account/settings action or hosting change authorized by B04.
+
+## P03 — Privacy, confidentiality and IP revalidation — 2026-12-13
+| Priority | Task | Issues | Owner | Gate |
+|---|---|---|---|---|
+| P0 | Privately assess potential credential/data exposure and approve incident response if confirmed | PVI-02 | Owner + security reviewer | Sanitized scan evidence; separate authorization for rotation/history actions |
+| P1 | Review exact project ownership, contracts, code and asset rights | PVI-01,PVI-04 | Owner + rights holder | Written approval and provenance for selected scope |
+| P1 | Review historical metadata, discussions and future commit privacy | PVI-03 | Owner | Private disposition; no history edits without approval |
+| P1 | Verify visitor visibility and contribution settings | PVI-05 | Owner + reviewer | Sanitized signed-in/out rendering evidence |
+| P2 | Adopt disclosure policy and synthetic template | PVI-06 | Profile maintainer | Approved draft review; no new portfolio publication until cleared |
+
+Do not alter any other repository or visibility. No remediation of protected third-party material without approval.

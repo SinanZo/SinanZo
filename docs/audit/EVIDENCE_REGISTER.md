@@ -96,3 +96,16 @@ No owner screenshots, secret values or sensitive security findings published.
 | E44 | B04 closure ledger, closure matrix, controlled release plan and four new historical/current governance consistency checks. Final candidate CI/read-back to be verified following commit. |
 
 No deployment triggered, no account/hosting changes. Owner confirmation bounds the negative mapping conclusion; no global absence claim outside reviewed scope.
+
+## P03 — Privacy, confidentiality and IP revalidation — 2026-12-13
+| ID | Evidence class | Observation | Limit |
+|---|---|---|---|
+| PV01 | Direct connector | Existing P02 candidate and prior governance read; P02 exact-revision push and PR logs confirm 46 tests and validator success. | Prior execution; not IP clearance. |
+| PV02 | Direct inventory | Nine public repositories, eight complete nonempty default-branch trees, 2,770 blobs, 104 documentation-type files, 1,478 image/graphic files; three root license files. | File-type counts, not individual content/asset clearance. |
+| PV03 | Sampled documentation | 18 selected general documentation/license files retrieved; ownership, commercial context and license questions remain open. | No blanket publication approval; no sensitive excerpts. |
+| PV04 | Sampled history metadata | 123 recent commits (up to 30 per nonempty repository) screened; non-noreply metadata requires private review. Prior filename-only indicators remain subject to owner review. | No email addresses, secret values or paths reproduced; full history/content scan not performed. |
+| PV05 | Sampled discussions | 43 issue/PR listing records screened, all PR entries, and eight discussion threads sampled (three comments retrieved). Context terms are not proof of disclosure. | No full discussion/history clearance, no excerpts. |
+| PV06 | Direct connector + unavailable browser | Public repository visibility metadata available; independent public profile retrieval failed. Actual visitor views, contribution privacy and screenshot pixels not verified. | No assumptions about anonymous access or private contributions. |
+| PV07 | Candidate documentation | Four-class disclosure policy and sanitized case-study template added; prior acceptance criteria unchanged. | No claim of rights clearance or runtime assurance. Final CI checked separately. |
+
+Detailed private findings should be held in an owner-controlled record; no raw sensitive evidence is committed.
