@@ -73,3 +73,13 @@ Do not enable settings or run production refresh as part of P04. No sensitive fi
 | T29 | ISS-01 | Review and release stacked PRs in dependency order only after explicit authorization and integration/protection review; revalidate actual main after each approved merge |
 
 All earlier open tasks remain applicable. No permission changes or release action authorized by P05.
+
+## V4.1 — B03-R01 — 2026-12-13
+| Task | Issue | V4.1 disposition |
+|---|---|---|
+| T25 | ISS-05 | S2 owner evidence reviewed; effective enforcement and deployment mapping still open |
+| T30 | ISS-13 | Implement read-only artifact generation and optional manual review-branch publication; verify source and temporary Git remote tests |
+| T31 | ISS-13 | After explicit release approval and deployment review, verify hosted generation, owner-triggered review branch, owner-created PR CI and protected merge compatibility |
+| T32 | ISS-01 | Reconcile existing PR #6, exact chain and new PR #7; revalidate final CI and score ledger |
+
+No automated PR creation permission is needed. Keep default read-only settings, no bypasses. No settings activation or production merge authorized in this phase.

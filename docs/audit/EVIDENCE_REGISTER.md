@@ -75,3 +75,14 @@ Source checks are bounded defensive checks, not a comprehensive scanner or proof
 | E35 | [Current ledger](MASTER_SCORECARD.md) and [closure matrix](FINAL_ACCEPTANCE.md) use original criteria and map every missing point to a blocker. [Offline governance tests](../../tests/test_audit_acceptance.py) check rubric coverage, arithmetic, evidence/blocker references and closure completeness. New candidate CI must be verified after commit. |
 
 Public records intentionally exclude private repository identities, sensitive settings, credential contents and security findings. No exhaustive secret-history or external project assurance claimed.
+
+## V4.1 — B03-R01 — 2026-12-13
+| Evidence | Public-safe evidence |
+|---|---|
+| E36 | Owner-side dated account-protection, repository scanning configuration and alert-status summaries independently evaluated against S2; evidence sufficient for PASS. Raw screenshots and sensitive settings/alert details excluded from public records. Scope is this repository/account evidence, not a guarantee of zero vulnerabilities. |
+| E37 | [PR #6](https://github.com/SinanZo/SinanZo/pull/6) adds only CONTRIBUTING.md, stacked on P05; [push](https://github.com/SinanZo/SinanZo/actions/runs/49068706298) and [PR](https://github.com/SinanZo/SinanZo/actions/runs/49068715222) actual logs show validator and 29 tests OK. Existing chain #1–#6 preserved; effective enforcement and external deployment mapping still require closure. |
+| E38 | [Implementation commit](https://github.com/SinanZo/SinanZo/commit/9c576bc67555c7fe23a63c9dcf43ba502d54217d): separate refresh workflow, read-only scheduled generation, pinned official artifact upload, explicit manual job retaining contents-write for unique review branch; no direct main push or auto-PR. No settings changed. Publication script guards event/ref, run identity, worktree scope and existing branch. |
+| E39 | [Implementation push CI](https://github.com/SinanZo/SinanZo/actions/runs/49073391245) actual logs: validator and 34 tests OK, including five local temporary Git remote tests. Main ref unchanged in test fixture. Hosted refresh not executed. |
+| E40 | [Draft PR #7](https://github.com/SinanZo/SinanZo/pull/7) and current ledger/closure matrix. Original rubric preserved; governance tests check both historical P05 and current V4.1 ledger. Final revision CI requires read-back and verification. |
+
+No owner screenshots, secret values or sensitive security findings published.

@@ -69,3 +69,15 @@ Owner-side verification should use sanitized status evidence only, never expose 
 | B06 | D1 | OPEN — relevant homepage and curated topics not applied; owner approval and fresh verification required |
 
 All nine nonpassing controls are mapped, totaling 32 remaining points. See [final closure matrix](FINAL_ACCEPTANCE.md).
+
+## V4.1 — B03-R01 — 2026-12-13
+| ID | Controls | V4.1 status |
+|---|---|---|
+| B01 | I4,V3 | OPEN — actual photo and rendered desktop/mobile themes |
+| B02 | D2 | OPEN — direct destinations and chronology |
+| B03 | S3 | OPEN — S2 passed; effective protection and hosted review-branch operation require authorized release and verification |
+| B04 | S4 | OPEN — external integration mappings remain unverified |
+| B05 | Q3,D3 | OPEN — approved showcase rights, evidence, metadata and pins |
+| B06 | D1 | OPEN — owner-approved metadata and verification |
+
+Eight nonpassing controls account for 28 remaining points. No sensitive configuration evidence committed.
