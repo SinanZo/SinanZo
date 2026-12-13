@@ -30,3 +30,18 @@ See [blockers](BLOCKER_REGISTER.md) and [backlog](REMEDIATION_BACKLOG.md). Do no
 | ISS-09 | D3,Q3 | P1 | Public inventory: one confirmed empty repository, metadata coverage gaps; assess relevance and publication rights before any showcase changes | OPEN |
 
 ISS-08 and ISS-09 refine existing issue groups; no duplicate score deductions. No account or unrelated repository writes authorized by these findings.
+
+## Phase 02 — 2026-12-13
+| ID | Controls | P02 disposition |
+|---|---|---|
+| ISS-01 | G1–G4 | Original governance preserved; separate stacked draft PR #2 |
+| ISS-02 | I3 | RESOLVED ON P02 CANDIDATE — substantive English/Arabic profile verified in source and CI |
+| ISS-03 | I4,V3 | OPEN — actual photo and GitHub browser rendering not verified |
+| ISS-04 | E4,D2 | PARTIALLY RESOLVED — venture descriptions qualified (E4 PASS); live link/identity verification remains open (D2 BLOCKED) |
+| ISS-05 | S2,S3,S4 | OPEN — restricted assurance and deployment mapping unchanged |
+| ISS-06 | Q3,D3 | OPEN — profile source evidence added; approved external showcase selection and pins remain unverified |
+| ISS-07 | D1 | OPEN — homepage and topics proposed only; no settings changed |
+| ISS-08 | E4,D2 | MITIGATED ON CANDIDATE — disputed public year labels removed; chronology itself remains unresolved |
+| ISS-09 | Q3,D3 | OPEN — no unrelated repository changes |
+
+No newly fabricated accomplishments, certifications or metrics. No score deductions duplicated.
