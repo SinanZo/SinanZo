@@ -38,3 +38,6 @@ V4.1-B04-R01 deployment mapping verification completed for owner-confirmed relev
 
 ## P01 — Live baseline revalidation — 2026-12-13
 Audit-only supplemental snapshot: [scorecard](p01-revalidation/SCORECARD.md), [issue register](p01-revalidation/ISSUE_REGISTER.md), [backlog](p01-revalidation/BACKLOG.md), [evidence](p01-revalidation/EVIDENCE_REGISTER.md). Live 52/100, existing candidate 70/100 as of this new inspection; historical 50 and 74 retained. E3 current count mismatch, no remediation performed. Prior eight draft PRs preserved, no production or settings changes; original rubric unchanged.
+
+## P02 — Account and repository security revalidation — 2026-12-13
+Supplemental [security scorecard](p02-security/SCORECARD.md), [issues](p02-security/ISSUE_REGISTER.md), [backlog](p02-security/BACKLOG.md) and [evidence](p02-security/EVIDENCE_REGISTER.md). P01 live 52/100, candidate 70/100 retained; original rubric unchanged. Supplemental inaccessible controls remain open; candidate action maintenance and source regression checks staged only. No production or account/settings changes, no sensitive findings published. Earlier nine PRs preserved.
