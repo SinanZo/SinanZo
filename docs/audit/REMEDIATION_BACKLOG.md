@@ -40,3 +40,14 @@ T03 and T04 partially executed; T07 inventory stage executed, pins and technical
 | T17 | ISS-01 | Dedicated stacked PR #2 and exact diff/read-back/CI validation; no merge |
 
 Next: P03 read-only selection and evidence review within approved scope; P04 restricted assurance, P05 independent acceptance. No account settings, external hosting, production branches or unrelated repositories changed.
+
+## Phase 03 — 2026-12-13
+| Task | Issue | P03 disposition |
+|---|---|---|
+| T13 | ISS-06,ISS-09 | Public inventory, README/manifest and source sampling, exact-head CI and license review completed where accessible; final shortlist approval and rights checks pending |
+| T18 | ISS-06 | Public-safe profile engineering case study, architecture and reproducible commands added; four regression tests added |
+| T19 | ISS-10 | Restricted security/hygiene and publication-rights follow-up for proposed projects; no external repo changes or sensitive public disclosures |
+| T20 | ISS-06 | Obtain explicit owner-approved showcase selection, then validate project-specific setup, test evidence, licensing and assets before promotion |
+| T21 | ISS-01 | Verify stacked draft PR #3, exact change scope, earlier PR integrity, read-back and final-revision CI |
+
+P03 selection order: primary profile demonstration first; then documented full-stack candidates; then specialized web/frontend/mobile candidates; empty repository not showcase-ready. No names of unrelated projects included here. Actual pins/settings unchanged. Next P04 assurance review under existing restrictions; P03 remaining selection gates stay open.

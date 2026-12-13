@@ -45,3 +45,17 @@ ISS-08 and ISS-09 refine existing issue groups; no duplicate score deductions. N
 | ISS-09 | Q3,D3 | OPEN — no unrelated repository changes |
 
 No newly fabricated accomplishments, certifications or metrics. No score deductions duplicated.
+
+## Phase 03 — 2026-12-13
+| ID | Controls | P03 disposition |
+|---|---|---|
+| ISS-01 | G1–G4 | P00–P02 preserved; separate stacked draft PR #3 |
+| ISS-02 | I3 | Prior P02 candidate resolution preserved |
+| ISS-03 | I4,V3 | OPEN — actual visual verification remains unavailable |
+| ISS-04, ISS-08 | E4,D2 | Qualified descriptions preserved; links and chronology still open |
+| ISS-05 | S2,S3,S4 | OPEN — restricted assurance and external deployment mapping |
+| ISS-06, ISS-09 | Q3,D3 | PARTIAL PROGRESS — all eight public repository inventories checked, provisional selection and profile demonstration prepared; owner-approved showcase selection, rights, pins and technical acceptance remain incomplete |
+| ISS-07 | D1 | OPEN — metadata proposal only |
+| ISS-10 | S2,Q3,D3 | OPEN — public project security/hygiene and licensing review requires private follow-up before showcase; no sensitive findings published |
+
+No duplicate score deductions; public records intentionally omit project-specific sensitive findings, file paths and client associations.

@@ -24,3 +24,6 @@ Final acceptance requires verified 100/100, zero unresolved mandatory issues/blo
 
 ## Phase 02 — 2026-12-13
 **P02 candidate: 68/100, final acceptance withheld.** P00/P01 64/100 and main 50/100 remain unchanged. I3 and E4 now PASS under original criteria; implementation CI inspected and 11/11 tests passed. P02 draft PR #2 is separate and stacked; no production or account/hosting changes. All other controls unchanged. Actual rendered profile, photo, links/chronology, pins, restricted assurance and deployment mapping remain open. Final revision CI and exact scope must be confirmed after governance append; no merge or portfolio sign-off.
+
+## Phase 03 — 2026-12-13
+**P03 candidate: 68/100; final acceptance withheld.** Public discovery and safe profile-only engineering case study implemented; P02 prior CI revalidated, P03 implementation push/PR actual logs both pass 15/15 tests. Q3 and D3 remain unresolved; no new score credit. Earlier PRs preserved; dedicated stacked draft PR #3, no merge. Final governance revision requires fresh compare, read-back and CI. All previous visual, link, security, deployment and publication-rights gates remain applicable. No unauthorized changes.

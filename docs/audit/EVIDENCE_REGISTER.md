@@ -42,3 +42,14 @@ External web retrieval and search-index evidence checked 2026-12-13; indexed Lin
 | E20 | [Draft PR #2](https://github.com/SinanZo/SinanZo/pull/2), stacked on P00/P01 audit branch; initial compare showed eight intended profile implementation paths only. P00/P01 PR #1 remains unchanged; governance append and final-revision CI to be checked after this evidence commit. |
 
 Repository homepage/topics proposed only in guidelines. Source accessibility is not proof of actual visual accessibility.
+
+## Phase 03 — 2026-12-13
+| Evidence | Public-safe evidence |
+|---|---|
+| E21 | P02 final [push](https://github.com/SinanZo/SinanZo/actions/runs/49067368874) and [PR](https://github.com/SinanZo/SinanZo/actions/runs/49067373396) job logs inspected: validator passed and 11 tests OK. PR #1 and #2 remain draft/unmerged. |
+| E22 | Public inventory rechecked: 8 owned public non-forks, 7 nonempty, 1 empty; 2,756 tracked blobs across default-branch snapshots; 7 README roots, 5 descriptions, 4 homepages, 2 standalone MIT license texts inspected, 0 topics. Six application README/manifests reviewed, twelve source entry-point samples inspected, test-related paths and workflow definitions inventoried. This is sampled source assessment, not exhaustive code review. |
+| E23 | Existing revision-matched CI job evidence reviewed: one project audit/build/lint/bilingual check passed, one application validation/build/migration/test passed, one database-backed test workflow passed while deployment did not, one data check passed. Other project CI lacks matching current-head push/PR evidence in retrieved runs. No external test or deployment triggered. Publication rights and security assurance not established; restricted findings excluded. |
+| E24 | [Engineering case study](../ENGINEERING_PORTFOLIO.md) added with architecture, design decisions, reproducible commands, evidence boundaries and selection policy. [Implementation commit](https://github.com/SinanZo/SinanZo/commit/1a9eb40da112d846b49c8564622e1298c421a1bb); four new [evidence tests](../../tests/test_portfolio_evidence.py). [Push](https://github.com/SinanZo/SinanZo/actions/runs/49067609797) and [PR](https://github.com/SinanZo/SinanZo/actions/runs/49067622676) logs report 13 local references, four theme pairs, 15 tests OK each. |
+| E25 | [Draft PR #3](https://github.com/SinanZo/SinanZo/pull/3) stacked on P02; initial exact comparison four intended files. No additional projects published in README. Final governance revision requires new compare/read-back and CI. |
+
+No sensitive account data, secret values, unrelated project names or client/employer associations recorded.
