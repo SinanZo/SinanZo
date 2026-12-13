@@ -109,3 +109,6 @@ No new weighted deductions for overlapping privacy findings. Supplemental accoun
 
 ## P04 — Executive profile and branding revalidation — 2026-12-13
 B01 remains OPEN — actual profile photograph, public account fields and rendered visitor views. B02 remains OPEN — exact external URLs and identity consistency; personal entrepreneurial milestone owner-stated, not company founding date. B06 remains OPEN — repository homepage and topics. Other P03 blockers unchanged.
+
+## P05 — Executive engineering README revalidation — 2026-12-13
+E3 candidate reconciliation resolved on 2026-12-13 snapshot; live remains open until approved release and fresh reconciliation. B01 (I4/V3) remains open for actual identity and rendering; B02, B03, B05, B06 unchanged. B04 remains closed within confirmed deployment scope. Remaining candidate points 26.

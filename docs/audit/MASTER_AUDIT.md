@@ -47,3 +47,6 @@ P03 public-exposure and IP review completed within accessible scope. Nine public
 
 ## P04 — Executive profile and branding revalidation — 2026-12-13
 Owner-approved executive positioning, bilingual entrepreneurial milestone and contact priority staged. See [account field specification](../portfolio/EXECUTIVE_PROFILE.md). Actual account profile edit capability unavailable; owner application required. Main 52/100, candidate 70/100 retained; no new evidence establishing I4 or D2. No production or settings changes. BR01–BR05.
+
+## P05 — Executive engineering README revalidation — 2026-12-13
+Eight-section executive engineering README staged, with ventures and the approved profile automation case study before capability and technology lists. Compact theme-paired header, native contribution navigation, original public statistics methodology retained. Both candidate cards reconciled to nine verified public owned non-fork repositories (JS 3, TS 3, Python 2, unreported 1). Live 52/100 unchanged; candidate 74/100 on dated inventory reconciliation subject to exact revision CI and read-back. Actual GitHub browser rendering remains an independent gate. No new showcase projects, settings or production changes. RD01–RD04.

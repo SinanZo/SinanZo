@@ -113,3 +113,12 @@ Do not alter any other repository or visibility. No remediation of protected thi
 | P2 | Apply approved repository homepage and curated topics separately | BRI-03 | Owner | Repository metadata read-back |
 
 No account, settings or metadata mutation in this phase.
+
+## P05 — Executive engineering README revalidation — 2026-12-13
+| Priority | Task | Evidence gate |
+|---|---|---|
+| P1 | Review candidate profile in GitHub branch rendering, mobile/tablet/desktop in both themes | Actual viewport evidence, no clipping or illegibility |
+| P1 | Preserve fresh public card reconciliation through approved release | Recheck current inventory and actual published cards; approved protected refresh |
+| P1 | Review selected project rights and direct links | Owner-approved scope, verified destinations |
+
+No duplicate score deductions or unapproved production actions.

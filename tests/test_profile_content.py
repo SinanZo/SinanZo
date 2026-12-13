@@ -30,7 +30,7 @@ class ProfileContentTests(unittest.TestCase):
         self.check(lambda s: s.replace('alt="Sinan Zuaiter — Founder, CEO and Technology Entrepreneur. Amman, Jordan."', 'alt=""', 1), False)
 
     def test_broken_navigation_fails(self):
-        self.check(lambda s: s.replace("#07--arabic-profile", "#missing-section", 1), False)
+        self.check(lambda s: s.replace("#arabic-profile", "#missing-section", 1), False)
 
     def test_missing_rtl_fails(self):
         self.check(lambda s: s.replace('dir="rtl"', 'dir="ltr"', 1), False)
