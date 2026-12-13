@@ -4,9 +4,9 @@ This is an engineering case study of this public profile repository, not a claim
 
 ## Selected demonstration: public GitHub profile automation
 
-**Problem:** maintain a bilingual executive profile with trustworthy, dated public repository statistics, without credentials, paid services or a manual update dependency.
+**Problem:** maintain a bilingual executive profile with trustworthy, dated public repository statistics, without personal credentials or paid services, with automated generation and reviewed publication.
 
-**Design:** a small Python standard-library pipeline, repository-local SVG assets, a Markdown/HTML profile and read-only CI. A separate scheduled refresh has narrowly scoped write access to update the generated cards. The profile has no application server, database, external image generator or runtime package dependencies.
+**Design:** a small Python standard-library pipeline, repository-local SVG assets, a Markdown/HTML profile and read-only CI. A separate scheduled refresh generates validated artifacts with read-only repository access. Explicit owner-triggered publication can create a review branch using job-scoped contents-write access; only an owner-reviewed PR can publish the cards. The profile has no application server, database, external image generator or runtime package dependencies.
 
 ```mermaid
 flowchart LR
@@ -26,7 +26,7 @@ flowchart LR
 | Standard library only | Reduce setup complexity and dependencies | [Generator](../scripts/update_public_stats.py) |
 | Public-only repository filter | Avoid exposing private or unrelated repository data | [Statistics tests](../tests/test_public_stats.py) |
 | Local theme-matched SVGs | Keep profile assets under version control | [Source validator](../scripts/validate_profile.py) |
-| Separate validation and refresh | Keep routine quality checks read-only | [Quality workflow](../.github/workflows/profile-quality.yml) and [refresh workflow](../.github/workflows/update-profile.yml) |
+| Separate validation and refresh | Keep routine quality checks and scheduled generation read-only; isolate manual publication | [Quality workflow](../.github/workflows/profile-quality.yml) and [refresh workflow](../.github/workflows/update-profile.yml) |
 | Bilingual text and descriptive links | Make the portfolio understandable without its graphics | [Profile](../README.md) |
 | Explicit evidence boundaries | Separate source correctness from live visual, security and external availability assurance | [Maintenance guidelines](PROFILE_GUIDELINES.md) |
 
@@ -41,7 +41,7 @@ python3 -m unittest discover -s tests -v
 
 The offline suite checks data filtering, empty input, pagination, escaping, invalid responses, profile accessibility source rules, navigation, theme mapping and unresolved claim regressions. It also checks the engineering evidence document and workflow boundaries. The normal quality workflow runs these commands automatically on pushes and pull requests.
 
-Optional online refresh: `python3 scripts/update_public_stats.py` uses the public GitHub REST API and updates the local generated SVGs. Review the diff before committing. This is not required for the offline tests.
+Optional online refresh: `python3 scripts/update_public_stats.py` uses the public GitHub REST API and updates the local generated SVGs. Review the diff and publish only through an owner-reviewed PR. This is not required for the offline tests.
 
 ### Verification and limitations
 
@@ -54,3 +54,5 @@ The profile automation is the only currently selected public demonstration. Furt
 Selection gates: documented purpose and architecture, reproducible setup and checks, revision-matched CI evidence, appropriate license and publication rights, safe public content, security review, and relevant engineering contribution. No project is recommended for pins solely because it is public, popular or has a recent successful unrelated workflow. No changes to pins or other repositories are made by this portfolio.
 
 For maintainers: the [acceptance criteria](audit/ACCEPTANCE_CRITERIA.md) define the separate portfolio-wide acceptance requirements.
+
+See [protected refresh maintenance](PROFILE_GUIDELINES.md#v41--protected-refresh-maintenance) for the proposed publication sequence and its limits.

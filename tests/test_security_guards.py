@@ -56,7 +56,9 @@ class SecurityGuardTests(unittest.TestCase):
     def test_refresh_is_main_only_and_pins_checkout(self):
         quality = (ROOT / ".github/workflows/profile-quality.yml").read_text()
         refresh = (ROOT / ".github/workflows/update-profile.yml").read_text()
-        self.assertIn("if: github.ref == 'refs/heads/main'", refresh)
+        self.assertEqual(refresh.count("if: github.ref == 'refs/heads/main'"), 2)
+        self.assertNotIn("git push", refresh)
+        self.assertIn("publish_branch:", refresh)
         self.assertIn("ref: main", refresh)
         for workflow in (quality, refresh):
             self.assertRegex(workflow, r"uses: actions/checkout@[0-9a-f]{40}\b")

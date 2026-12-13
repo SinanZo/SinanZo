@@ -78,3 +78,12 @@ All earlier non-security issues retain their prior dispositions. No sensitive se
 | ISS-12 | G3 | MITIGATED ON CANDIDATE — historical delta tables were not a single current ledger; all 25 statuses and closure mappings now consolidated without changing the rubric |
 
 Other issue dispositions unchanged. Final acceptance withheld. No restricted observations disclosed.
+
+## V4.1 — B03-R01 — 2026-12-13
+| ID | Controls | V4.1 disposition |
+|---|---|---|
+| ISS-05 | S2,S3,S4 | S2 verified PASS based on sanitized owner-side evidence; S3 and S4 remain unresolved |
+| ISS-13 | S1,S3,Q2 | Protected-refresh candidate implemented: read-only generation, explicit review-branch publication and local Git regression evidence; hosted operation and enforcement not yet verified |
+| ISS-01 | G1–G4 | Existing contribution PR #6 reconciled; separate stacked PR #7 preserves prior heads |
+
+Other issues unchanged. No restricted security details published.

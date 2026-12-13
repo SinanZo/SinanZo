@@ -4,11 +4,11 @@
 - Header, venture and activity assets have separate dark/light palettes, with descriptive alt text.
 - Venture cards are original, local SVGs; they are not official company logo assets.
 - The public statistics card uses the unauthenticated GitHub public REST API; it excludes private repositories and forks. Counts describe public repositories, not coding proficiency or private work. Stars are intentionally omitted. The live contribution graph remains the authoritative contribution record; do not copy a stale or owner-only total into a public card.
-- The weekly refresh runs Mondays at 05:17 UTC if Actions and its write permission are enabled. It also runs on relevant pushes and can be triggered manually. The last successful card remains in place if the API fails. No personal access token is required.
+- The proposed weekly refresh generates validated downloadable cards Mondays at 05:17 UTC with read-only repository access. It also runs on relevant main pushes and can be triggered manually. Publication requires an owner-reviewed pull request; the last published card remains in place until a reviewed update merges. No personal access token is required.
 - To refresh locally: run `python3 scripts/update_public_stats.py` and review the generated SVG.
 - No private repository names, client information, credentials, visitor counters, or invented accomplishments should be added.
 - Review links and rendering in both GitHub themes and on a narrow viewport after edits.
-- Quality checks: run `python3 scripts/validate_profile.py` and `python3 -m unittest discover -s tests -v`. The read-only quality workflow validates each push and pull request. The weekly refresh runs the offline tests and validates SVGs before committing.
+- Quality checks: run `python3 scripts/validate_profile.py` and `python3 -m unittest discover -s tests -v`. The read-only quality workflow validates each push and pull request. The weekly refresh runs offline tests and validates SVGs before artifact upload or manual review-branch creation.
 - External project and social links require periodic manual verification; GitHub-native rendering, mobile layout, account security and other repositories are outside the automated profile checks.
 - Keep the public portfolio free of confidential audit findings and unverified credentials.
 
@@ -31,5 +31,13 @@
 
 - See the [security policy](../SECURITY.md). Static SVG validation now uses a narrow element/attribute allowlist; new asset capabilities require deliberate review and tests.
 - The public statistics generator excludes records without explicit public/non-fork flags and a matching owner. Invalid included language metadata fails before card writes. Theme conversion changes paint attributes rather than arbitrary text.
-- The scheduled/manual refresh job has a main-ref guard; existing workflow token permission declarations are unchanged. Do not run or merge production-linked automation without the applicable review.
+- The scheduled/manual refresh jobs have main-ref guards; scheduled generation is read-only and an explicit manual publication job retains contents-write access for a review branch only. Do not run or merge production-linked automation without the applicable review.
 - Offline security tests include tracked-filename hygiene (Git checkout required), static SVG restrictions and workflow source boundaries. No secret contents are read by the filename check. These checks are not platform secret/dependency scanning, account security or deployment assurance.
+
+## V4.1 — Protected refresh maintenance
+
+- The default scheduled/manual generation job uploads only the two validated statistics cards as a 14-day artifact. It has read-only repository contents access and no persisted checkout credential.
+- After approved release, an owner may run the refresh on main with the optional publish_branch input enabled. This regenerates and validates the cards, then creates a unique automation/profile-stats-<run>-<attempt> branch if card changes exist. The script rejects unexpected tracked/untracked changes, wrong event/ref and existing review branches. No force push, direct main push, automatic PR creation or auto-approval.
+- Open a PR from that branch to main manually, inspect that only the intended two SVG files changed, confirm the validate check succeeds and merge only after review and applicable release approval. Alternatively download the artifact and commit the two validated cards on an owner-created review branch, or regenerate locally from current main.
+- GitHub Actions-generated pushes do not themselves guarantee push-triggered CI. The owner-created PR must run normal pull request CI; do not rely on the generation job as the required status check.
+- The manual job retains existing repository contents-write capability at job scope; this is not a branch-scoped token. Do not add bypasses, personal tokens or automated PR creation permissions. Actual protected-branch operation remains unverified until an authorized release and owner-run trial.

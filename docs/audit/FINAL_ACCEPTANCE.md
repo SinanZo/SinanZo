@@ -59,3 +59,21 @@ Remaining points: **32**. These are conditional, not awarded. All must be indepe
 5. Reassess all 25 criteria against final evidence. Sign off only at verified 100/100 with no mandatory open gates.
 
 See [authoritative ledger](MASTER_SCORECARD.md), [blockers](BLOCKER_REGISTER.md), and [evidence](EVIDENCE_REGISTER.md).
+
+## V4.1 — B03-R01 — 2026-12-13
+**V4.1-B03-R01 candidate: 72/100 — final acceptance WITHHELD.** S2 verified PASS using sanitized owner evidence. Historical main baseline 50/100 not rescored. Original rubric retained. S3 remains FAIL pending effective enforcement, S4 partial pending mapping. Source-level compatibility verified by temporary Git tests; actual hosted workflow and protected release not executed. All PRs remain draft/unmerged.
+
+### Current closure matrix
+
+| Control | Remaining | Blocker | Responsible role | Closure evidence |
+|---|---:|---|---|---|
+| I4 | 4 | B01 | Owner | Actual profile photograph and public account identity verified against current profile; no replacement needed. |
+| V3 | 4 | B01 | Owner / reviewer | Inspect actual rendered candidate and post-release profile at desktop and mobile widths, in light and dark themes; capture dated evidence. |
+| S3 | 4 | B03 | Owner / security reviewer | Review proposed refresh and confirm deployment mapping before release. Owner explicitly authorizes compatible release and ruleset activation; verify effective enforcement and actual owner-reviewed update PR without bypass. |
+| S4 | 2 | B04 | Owner / deployment reviewer | Confirm all installed deployment integrations and branch mappings or documented absence; review production refresh behavior before release. |
+| Q3 | 4 | B05 | Owner / engineering reviewer | Approve showcase scope and rights, then verify reproducible technical evidence and applicable security review for selected projects. |
+| D1 | 2 | B06 | Owner | Apply approved relevant homepage and curated topics to profile repository; independently verify resulting metadata. |
+| D2 | 4 | B02 | Owner / reviewer | Verify every external destination in a normal browser and reconcile establishment/leadership chronology without unsupported assertions. |
+| D3 | 4 | B05 | Owner / engineering reviewer | Approve showcase metadata and pins; confirm selected projects have descriptions, topics, public-safe evidence and actual intended pin presentation. |
+
+Remaining **28** points. Before release: verify external project mappings, review the complete stacked chain #1–#7, obtain explicit production-release authorization and arrange an approved transition without broad bypass. Keep the ruleset inactive until the existing direct-main workflow has been replaced on main (or a separately authorized safe transition is in place). Once released, verify scheduled/manual artifact generation, explicit owner-triggered review-branch publication, owner-opened PR and required CI; then verify active protection and normal reviewed publication. Never test enforcement by attempting unauthorized production updates. No automatic PR permission change needed. All other original acceptance gates remain applicable.

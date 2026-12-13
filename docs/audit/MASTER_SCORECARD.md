@@ -86,3 +86,36 @@ P04 revalidation: prior **68/100**, current verified candidate **68/100**, main 
 | D3 | 4 | FAIL | 0 | E22,E33 | B05 |
 
 Total maximum **100**; earned **68**; remaining **32**. PASS 16, PARTIAL 2, BLOCKED 6, FAIL 1, NOT APPLICABLE 0. This ledger supersedes earlier candidate summaries for P05 only; original criteria and historical tables are preserved. Previous candidate 68/100; main 50/100. See the [closure plan](FINAL_ACCEPTANCE.md#phase-05--2026-12-13).
+
+## V4.1 — B03-R01 — 2026-12-13
+### Authoritative current control ledger — V4.1 B03-R01
+
+| Control | Maximum | Status | Earned | Evidence | Blocker |
+|---|---:|---|---:|---|---|
+| G1 | 4 | PASS | 4 | E01,E31 | - |
+| G2 | 4 | PASS | 4 | E31 | - |
+| G3 | 4 | PASS | 4 | E31,E35,E37,E40 | - |
+| G4 | 4 | PASS | 4 | E10,E31,E37,E40 | - |
+| I1 | 4 | PASS | 4 | E03,E17,E32 | - |
+| I2 | 4 | PASS | 4 | E17,E32 | - |
+| I3 | 4 | PASS | 4 | E17,E19,E32 | - |
+| I4 | 4 | BLOCKED | 0 | E13,E32 | B01 |
+| V1 | 4 | PASS | 4 | E29,E32 | - |
+| V2 | 4 | PASS | 4 | E29,E32 | - |
+| V3 | 4 | BLOCKED | 0 | E13,E33 | B01 |
+| E1 | 4 | PASS | 4 | E05,E28,E32 | - |
+| E2 | 4 | PASS | 4 | E29,E32 | - |
+| E3 | 4 | PASS | 4 | E07,E33 | - |
+| E4 | 4 | PASS | 4 | E18,E33 | - |
+| S1 | 4 | PASS | 4 | E27,E28,E34,E38,E39 | - |
+| S2 | 4 | PASS | 4 | E27,E34,E36 | - |
+| S3 | 4 | FAIL | 0 | E27,E34,E37,E38 | B03 |
+| S4 | 4 | PARTIAL | 2 | E08,E34 | B04 |
+| Q1 | 4 | PASS | 4 | E06,E32 | - |
+| Q2 | 4 | PASS | 4 | E24,E29,E32,E38,E39 | - |
+| Q3 | 4 | BLOCKED | 0 | E22,E23,E24 | B05 |
+| D1 | 4 | PARTIAL | 2 | E16,E33 | B06 |
+| D2 | 4 | BLOCKED | 0 | E15,E33 | B02 |
+| D3 | 4 | FAIL | 0 | E22,E33 | B05 |
+
+Maximum 100; earned **72**; remaining **28**. PASS 17, PARTIAL 2, BLOCKED 4, FAIL 2, NOT APPLICABLE 0. S2 passes on sanitized owner evidence (E36); S3 remains FAIL because effective enforcement is not yet established. S1 remains PASS under original pinned/read-only quality/separate refresh write-workflow/timeout criterion: the separate refresh workflow retains contents-write only in explicit manual review-branch publication, while scheduled generation is read-only. No new credit for source-only refresh changes. Historical P05 68/100 and main baseline 50/100 preserved. Current ledger supersedes P05 only; see [closure matrix](FINAL_ACCEPTANCE.md).
