@@ -18,8 +18,19 @@ for page in range(1, 101):
         batch = json.load(response)
     if not isinstance(batch, list) or any(not isinstance(r, dict) for r in batch):
         raise RuntimeError("Expected a repository list")
-    repos.extend(r for r in batch if r.get("private") is False and not r.get("fork")
-                 and r.get("owner", {}).get("login", "").lower() == OWNER.lower())
+    for record in batch:
+        owner = record.get("owner")
+        if (record.get("private") is not False or record.get("fork") is not False
+                or not isinstance(owner, dict)
+                or not isinstance(owner.get("login"), str)
+                or owner["login"].lower() != OWNER.lower()):
+            continue
+        language = record.get("language")
+        if language is not None and (not isinstance(language, str)
+                or any(ord(ch) < 32 or 0xD800 <= ord(ch) <= 0xDFFF
+                       or ord(ch) in (0xFFFE, 0xFFFF) for ch in language)):
+            raise RuntimeError("Invalid public language metadata")
+        repos.append(record)
     if len(batch) < 100:
         break
 else:
@@ -50,6 +61,7 @@ palette = {"#111827": "#F6F8FA", "#344256": "#D0D7DE",
            "#94A3B8": "#57606A", "#FF5261": "#C81D32"}
 light = svg
 for dark, color in palette.items():
-    light = light.replace(dark, color)
+    for attribute in ("fill", "stroke"):
+        light = light.replace(f'{attribute}="{dark}"', f'{attribute}="{color}"')
 target.with_name("public-stats-light.svg").write_text(light, encoding="utf-8")
 

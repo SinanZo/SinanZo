@@ -59,3 +59,13 @@ No newly fabricated accomplishments, certifications or metrics. No score deducti
 | ISS-10 | S2,Q3,D3 | OPEN — public project security/hygiene and licensing review requires private follow-up before showcase; no sensitive findings published |
 
 No duplicate score deductions; public records intentionally omit project-specific sensitive findings, file paths and client associations.
+
+## Phase 04 — 2026-12-13
+| ID | Controls | P04 disposition |
+|---|---|---|
+| ISS-01 | G1–G4 | Prior PRs preserved; dedicated stacked draft PR #4 |
+| ISS-05 | S2,S3,S4 | PARTIAL PROGRESS — safe source safeguards implemented; platform/account protections and deployment mapping remain unverified |
+| ISS-10 | S2,Q3,D3 | OPEN — restricted follow-up and publication rights for additional projects remain outside this implementation |
+| ISS-11 | S1,S2,Q2 | MITIGATED ON CANDIDATE — static asset guard, public-data input checks, filename hygiene, private-reporting policy and main-ref refresh guard added and tested |
+
+All earlier non-security issues retain their prior dispositions. No sensitive security findings, secret material or restricted settings details are published; no external repository remediation performed. ISS-11 strengthens already-passing source controls without creating extra points.

@@ -27,3 +27,6 @@ Final acceptance requires verified 100/100, zero unresolved mandatory issues/blo
 
 ## Phase 03 — 2026-12-13
 **P03 candidate: 68/100; final acceptance withheld.** Public discovery and safe profile-only engineering case study implemented; P02 prior CI revalidated, P03 implementation push/PR actual logs both pass 15/15 tests. Q3 and D3 remain unresolved; no new score credit. Earlier PRs preserved; dedicated stacked draft PR #3, no merge. Final governance revision requires fresh compare, read-back and CI. All previous visual, link, security, deployment and publication-rights gates remain applicable. No unauthorized changes.
+
+## Phase 04 — 2026-12-13
+**P04 candidate: 68/100; final acceptance withheld.** Prior phases and PRs preserved. Nine safe implementation files and eight append-only governance updates; P04 implementation push/PR logs confirm 25/25 tests. Existing workflow permission declarations retained and no production refresh executed. S2/S3 blocked, S4 partial; source hardening does not substitute for account/platform or external integration assurance. All other unresolved controls remain in force. Final revision compare, read-back and CI to be verified after governance append. No merge, permission/settings changes or unrelated repository writes. P05 independent final assessment must not award points without mandatory evidence.

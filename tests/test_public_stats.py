@@ -50,6 +50,23 @@ class PublicStatsTests(unittest.TestCase):
             self.assertNotIn("FORK:", card)
             self.assertNotIn("OTHER", card)
 
+    def test_missing_or_ambiguous_visibility_fields_are_excluded(self):
+        missing_fork = repository("UNVERIFIED")
+        del missing_fork["fork"]
+        malformed_owner = repository("UNVERIFIED")
+        malformed_owner["owner"] = None
+        ambiguous = repository("UNVERIFIED")
+        ambiguous["private"] = 0
+        dark, light = self.generate([[repository(), missing_fork, malformed_owner, ambiguous]])
+        for card in (dark, light):
+            self.assertIn("1 public non-fork repositories", card)
+            self.assertNotIn("UNVERIFIED", card)
+
+    def test_theme_recolor_preserves_language_text(self):
+        dark, light = self.generate([[repository("#111827")]])
+        for card in (dark, light):
+            self.assertIn("#111827: 1", card)
+
     def test_empty_result(self):
         dark, _ = self.generate([[]])
         self.assertIn("0 public non-fork repositories", dark)

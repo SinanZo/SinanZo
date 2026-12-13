@@ -3,6 +3,7 @@ import re
 from html.parser import HTMLParser
 import xml.etree.ElementTree as ET
 from pathlib import Path
+from security_checks import validate_static_svg
 
 ROOT = Path(__file__).resolve().parents[1]
 readme = (ROOT / "README.md").read_text(encoding="utf-8")
@@ -13,7 +14,7 @@ for ref in refs:
     target = (ROOT / ref).resolve()
     assert target.is_relative_to(ROOT) and target.is_file(), f"Broken local reference: {ref}"
 for path in sorted((ROOT / "assets").rglob("*.svg")):
-    root = ET.parse(path).getroot()
+    root = validate_static_svg(path.read_bytes())
     assert root.tag == "{http://www.w3.org/2000/svg}svg", path
     assert root.get("viewBox") and root.get("role") == "img", path
     assert root.find("{http://www.w3.org/2000/svg}title") is not None, path
