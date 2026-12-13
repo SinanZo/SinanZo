@@ -35,3 +35,6 @@ V4.1-B03-R01 previous candidate 68/100; current 72/100 (+4 S2); historical main 
 
 ## V4.1 — B04-R01 — 2026-12-13
 V4.1-B04-R01 prior candidate 72/100; current 74/100 (+2 S4). Owner-confirmed scope and authorized mapping evidence reviewed; B04 closed. Prior seven PRs and inactive ruleset preserved. Eight governance files appended; historical criteria retained, four new acceptance consistency checks added. Dedicated audit/v41-b04-deployment-closure branch, controlled release plan with explicit approvals and rollback gates. No production merge, settings, hosting, deployment, permission or workflow dispatch actions. Final revision CI and read-back pending at writing.
+
+## P03 — Privacy, confidentiality and IP revalidation — 2026-12-13
+P03 privacy/IP revalidation: prior/current live 52, candidate 70. Eight nonempty public trees inspected; sampled general docs, commit metadata and discussions. PVI-01–06 recorded. Eight master governance files appended, original acceptance criteria unchanged; two public-safe portfolio documents added. Prior ten PRs preserved. No functional automation, private repository, history, visibility, credential, account or production changes.

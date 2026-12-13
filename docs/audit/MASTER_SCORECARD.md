@@ -152,3 +152,36 @@ Maximum 100; earned **72**; remaining **28**. PASS 17, PARTIAL 2, BLOCKED 4, FAI
 | D3 | 4 | FAIL | 0 | E22,E33 | B05 |
 
 Maximum 100; earned **74**; remaining **26**. PASS 18, PARTIAL 1, BLOCKED 4, FAIL 2, NOT APPLICABLE 0. S4 now PASS under original workflow/Pages and external mapping subchecks. S3 remains FAIL; source changes and disabled protection do not establish enforcement. Historical P05 68, B03-R01 72 and main baseline 50 preserved; main not rescored. See [closure matrix and release plan](FINAL_ACCEPTANCE.md).
+
+## P03 — Privacy, confidentiality and IP revalidation — 2026-12-13
+### Current P03 portfolio ledger (unchanged original rubric)
+
+| ID | Area | Control | Max | Main status | Main points | Candidate status | Candidate points | Evidence |
+|---|---|---|---|---|---|---|---|---|
+| G1 | Governance | Scope and change policy | 4 | PARTIAL | 2 | PASS | 4 | RB01,RB02,PV01–PV07 |
+| G2 | Governance | Nine required governance files | 4 | FAIL | 0 | PASS | 4 | RB01 |
+| G3 | Governance | Traceability | 4 | FAIL | 0 | PASS | 4 | RB01,PV01–PV07 |
+| G4 | Governance | Controlled delivery | 4 | FAIL | 0 | PASS | 4 | RB01,PV01–PV07 |
+| I1 | Identity | Executive positioning | 4 | PASS | 4 | PASS | 4 | RB02,RB08 |
+| I2 | Identity | Capability coverage | 4 | PASS | 4 | PASS | 4 | RB02 |
+| I3 | Identity | Bilingual positioning | 4 | PARTIAL | 2 | PASS | 4 | RB02 |
+| I4 | Identity | Profile photograph and metadata | 4 | BLOCKED | 0 | BLOCKED | 0 | RB03 |
+| V1 | Visual | Local assets and accessibility basics | 4 | PASS | 4 | PASS | 4 | RB04,RB06 |
+| V2 | Visual | Theme parity | 4 | PASS | 4 | PASS | 4 | RB04,RB06 |
+| V3 | Visual | Rendered usability | 4 | BLOCKED | 0 | BLOCKED | 0 | RB03 |
+| E1 | Evidence | Honest metrics design | 4 | PASS | 4 | PASS | 4 | RB02,RB05 |
+| E2 | Evidence | Statistics test coverage | 4 | PASS | 4 | PASS | 4 | RB06 |
+| E3 | Evidence | Statistics reconciliation | 4 | FAIL | 0 | FAIL | 0 | RB05,RB07 |
+| E4 | Evidence | Venture claims | 4 | PARTIAL | 2 | PASS | 4 | RB02,RB08,PV01–PV07 |
+| S1 | Security | Workflow baseline hygiene | 4 | PASS | 4 | PASS | 4 | RB09 |
+| S2 | Security | Security assurance | 4 | PASS | 4 | PASS | 4 | RB10,PV01–PV07 |
+| S3 | Security | Change protection assurance | 4 | FAIL | 0 | FAIL | 0 | RB11 |
+| S4 | Security | Deployment safety | 4 | PASS | 4 | PASS | 4 | RB09,RB12 |
+| Q1 | Engineering | CI evidence | 4 | PASS | 4 | PASS | 4 | RB06 |
+| Q2 | Engineering | Reproducible maintenance | 4 | PASS | 4 | PASS | 4 | RB06,RB09 |
+| Q3 | Engineering | Portfolio engineering evidence | 4 | BLOCKED | 0 | BLOCKED | 0 | RB07,RB13,PV01–PV07 |
+| D1 | Discoverability | Profile repository metadata | 4 | PARTIAL | 2 | PARTIAL | 2 | RB07 |
+| D2 | Discoverability | External links | 4 | BLOCKED | 0 | BLOCKED | 0 | RB08 |
+| D3 | Discoverability | Curated public repositories | 4 | FAIL | 0 | FAIL | 0 | RB03,RB07,RB13,PV01–PV07 |
+
+Main **52/100**, candidate **70/100**; historical records retained. Q3 and D3 are not accepted until owner-approved showcase rights, technical evidence and pins are verified. Supplemental privacy controls remain open; no extra points for policy documents or public visibility. S2 retains prior bounded evidence, not an exhaustive confidentiality certification.
