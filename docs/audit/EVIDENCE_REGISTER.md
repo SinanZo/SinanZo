@@ -128,3 +128,11 @@ Sources and exact field values in [executive profile specification](../portfolio
 | RD02 | Direct public repository search + individual REST metadata | Nine eligible owned public non-fork records verified 2026-12-13 UTC; JS 3, TS 3, Python 2, unreported 1. Both theme cards updated using existing generator format and matching metadata; no contribution totals inferred. | Connector-derived snapshot, not a new hosted refresh run; live main unchanged. Revalidate before release. |
 | RD03 | Offline regression source | Existing navigation/contact tests adapted to new headings without reducing coverage; five new structure, anchor, compact header, approved showcase and activity checks. | Exact-revision CI and final read-back to be verified on PR. |
 | RD04 | Rendering gate | GitHub-compatible Markdown and existing picture/RTL source retained; actual GitHub browser view and viewport verification remain separate. | No rendered visual acceptance claimed from source tests. |
+
+## P06 — Premium visual system — 2026-12-14
+| ID | Evidence class | Observation | Limit |
+|---|---|---|---|
+| VD01 | Direct source | Eight prior SVGs inventoried; four matched pairs. P06 ten local assets and token specification. | Source-level evidence. |
+| VD02 | Direct public metadata | Nine eligible repositories; JS 3, TS 3, Python 2, unreported 1; dated card preserved. | Not a hosted refresh. |
+| VD03 | Candidate checks | Safe XML, complete theme geometry/text, explicit text contrast, conservative source bounds, size budget, README references and long-label fixture. | Actual font/viewport behavior not inferred. Final CI recorded on PR. |
+| VD04 | Owner/browser gate | Accessibility guidelines define six viewport/theme cases and visitor review. | Actual GitHub rendering pending. |

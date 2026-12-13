@@ -16,7 +16,7 @@ def svg(body):
 class SecurityGuardTests(unittest.TestCase):
     def test_all_current_assets(self):
         paths = list((ROOT / "assets").rglob("*.svg"))
-        self.assertEqual(len(paths), 8)
+        self.assertEqual(len(paths), 10)
         for path in paths:
             validate_static_svg(path.read_bytes())
 

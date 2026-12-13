@@ -221,3 +221,6 @@ Current live 52/100 and candidate 70/100 retained under original 25-control rubr
 | D3 | Discoverability | Curated public repositories | 4 | FAIL | 0 | FAIL | 0 | RB03,RB07,RB13,PV01–PV07 |
 
 Live **52/100**, candidate **74/100** (+4 E3 on independently reconciled dated candidate cards). Remaining 26; 18 PASS, 1 PARTIAL, 4 BLOCKED, 2 FAIL on candidate. E3 remains failed on live main until release and fresh verification. No new points for layout source alone; V3, I4 and D2 remain blocked. Q3/D3 require approved showcase scope and reproducible evidence. Existing accepted controls not double-counted.
+
+## P06 — Premium visual system — 2026-12-14
+P05 25-control ledger retained. V1/V2 already pass; no duplicate credit. P06 revalidates source safety, theme parity and text contrast, not actual GitHub viewport usability. I4/V3 remain blocked; E3 dated nine-repository snapshot rechecked with current metadata (JS 3, TS 3, Python 2, unreported 1). Live 52/100; candidate 74/100. Original criteria unchanged.

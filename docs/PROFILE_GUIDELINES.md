@@ -47,3 +47,7 @@
 - Use the approved [account field specification](portfolio/EXECUTIVE_PROFILE.md); actual personal profile settings require owner application and verification. Preserve username and existing photo.
 - The owner identifies 2016 as the start of the entrepreneurial journey. Use that exact distinction in both language blocks, not a company founding or registration date. Existing SVGs remain unchanged.
 - Contact priority: Jawareer services, verified LinkedIn destination, then reproducible GitHub engineering evidence. Do not add private contact details or unapproved projects. Direct link checks and actual visitor rendering remain separate acceptance gates.
+
+## P06 — Visual system
+
+- Maintain the [design system](DESIGN_SYSTEM.md), [accessibility guidelines](ACCESSIBILITY_GUIDELINES.md) and local design tokens. Five pairs share palette, typography and semantic content. The stats generator reads tokens; keep both variants in sync and retain the existing protected publication boundary. Verify actual GitHub rendering independently.

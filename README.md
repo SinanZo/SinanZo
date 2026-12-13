@@ -26,7 +26,7 @@ Based in Amman, Jordan, with a focus on MENA and international markets. My entre
 
 ### Jawareer — IT & Marketing Solutions
 
-<a href="https://jawareer.info"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/projects/jawareer.svg"><source media="(prefers-color-scheme: light)" srcset="./assets/projects/jawareer-light.svg"><img src="./assets/projects/jawareer.svg" alt="Jawareer — IT &amp; Marketing Solutions" width="100%"></picture></a>
+<a href="https://jawareer.info"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/projects/jawareer.svg"><source media="(prefers-color-scheme: light)" srcset="./assets/projects/jawareer-light.svg"><img src="./assets/projects/jawareer.svg" alt="Jawareer — IT &amp; Marketing Solutions; technology and digital growth" width="100%"></picture></a>
 
 Jawareer (جوارير) focuses on software development, digital marketing, automation and digital transformation. Its public services and marketplace websites provide entry points to these offerings.
 
@@ -34,7 +34,7 @@ Jawareer (جوارير) focuses on software development, digital marketing, auto
 
 ### SooqTafahom — Digital marketplace initiative
 
-<a href="https://sooqtafahom.com"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/projects/sooqtafahom.svg"><source media="(prefers-color-scheme: light)" srcset="./assets/projects/sooqtafahom-light.svg"><img src="./assets/projects/sooqtafahom.svg" alt="SooqTafahom — Digital marketplace initiative" width="100%"></picture></a>
+<a href="https://sooqtafahom.com"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/projects/sooqtafahom.svg"><source media="(prefers-color-scheme: light)" srcset="./assets/projects/sooqtafahom-light.svg"><img src="./assets/projects/sooqtafahom.svg" alt="SooqTafahom — digital marketplace initiative connecting business opportunities" width="100%"></picture></a>
 
 A digital marketplace initiative focused on connecting business opportunities through technology. This describes the product direction, not verified launch readiness, adoption, revenue or commercial outcomes.
 
@@ -43,6 +43,8 @@ A digital marketplace initiative focused on connecting business opportunities th
 ## 03 — Engineering Case Studies
 
 ### Public profile automation and bilingual portfolio
+
+<picture><source media="(prefers-color-scheme: dark)" srcset="./assets/projects/profile-automation.svg"><source media="(prefers-color-scheme: light)" srcset="./assets/projects/profile-automation-light.svg"><img src="./assets/projects/profile-automation.svg" alt="Engineering case study: public profile automation using Python, SVG generation and continuous integration" width="100%"></picture>
 
 **Problem:** maintain a trustworthy, bilingual engineering portfolio with dated public repository data and accessible local visuals.
 
@@ -88,11 +90,11 @@ Areas of technical focus; individual project experience is documented through ap
 
 [View my GitHub contribution graph](https://github.com/SinanZo#contribution-activity) — GitHub maintains the live contribution record.
 
-<a href="https://github.com/SinanZo?tab=repositories"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/activity/public-stats.svg"><source media="(prefers-color-scheme: light)" srcset="./assets/activity/public-stats-light.svg"><img src="./assets/activity/public-stats.svg" alt="Dated public repository statistics, excluding private repositories and forks" width="100%"></picture></a>
+<a href="https://github.com/SinanZo?tab=repositories"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/activity/public-stats.svg"><source media="(prefers-color-scheme: light)" srcset="./assets/activity/public-stats-light.svg"><img src="./assets/activity/public-stats.svg" alt="Dated public repository inventory and top reported primary languages, excluding private repositories and forks" width="100%"></picture></a>
 
-*The card shows a dated public repository inventory, not contribution totals, lines of code or proficiency. The native GitHub graph is the authoritative contribution display. Proposed weekly updates are subject to reviewed publication.*
+*The card shows a dated public repository inventory and the top reported primary languages, not contribution totals, lines of code or proficiency. The native GitHub graph is the authoritative contribution display. Proposed weekly updates are subject to reviewed publication.*
 
-[Explore public repositories](https://github.com/SinanZo?tab=repositories) · [Profile maintenance](./docs/PROFILE_GUIDELINES.md)
+[Explore public repositories](https://github.com/SinanZo?tab=repositories) · [Profile maintenance](./docs/PROFILE_GUIDELINES.md) · [Design system](./docs/DESIGN_SYSTEM.md) · [Accessibility guidelines](./docs/ACCESSIBILITY_GUIDELINES.md)
 
 ## 07 — Open Source & Knowledge
 
