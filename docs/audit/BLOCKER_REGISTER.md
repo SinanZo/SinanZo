@@ -81,3 +81,15 @@ All nine nonpassing controls are mapped, totaling 32 remaining points. See [fina
 | B06 | D1 | OPEN — owner-approved metadata and verification |
 
 Eight nonpassing controls account for 28 remaining points. No sensitive configuration evidence committed.
+
+## V4.1 — B04-R01 — 2026-12-13
+| ID | Controls | V4.1 B04 status |
+|---|---|---|
+| B01 | I4,V3 | OPEN — actual photo and rendered desktop/mobile themes |
+| B02 | D2 | OPEN — direct destinations and chronology |
+| B03 | S3 | OPEN — effective protection and hosted review-branch operation require authorized release and verification |
+| B04 | S4 | CLOSED — authorized deployment mapping evidence plus owner-confirmed scope; revalidate if integrations change |
+| B05 | Q3,D3 | OPEN — approved showcase rights, evidence, metadata and pins |
+| B06 | D1 | OPEN — owner-approved metadata and verification |
+
+Seven nonpassing controls account for 26 remaining points across five open blocker groups.

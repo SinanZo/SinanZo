@@ -86,3 +86,13 @@ Public records intentionally exclude private repository identities, sensitive se
 | E40 | [Draft PR #7](https://github.com/SinanZo/SinanZo/pull/7) and current ledger/closure matrix. Original rubric preserved; governance tests check both historical P05 and current V4.1 ledger. Final revision CI requires read-back and verification. |
 
 No owner screenshots, secret values or sensitive security findings published.
+
+## V4.1 — B04-R01 — 2026-12-13
+| Evidence | Public-safe evidence |
+|---|---|
+| E41 | Read-only GitHub workflow and Pages inspection plus owner-side environment/webhook configuration evidence reviewed. Connected Vercel relevant personal/team repository URL and repository-ID queries returned no matching projects and no additional result pages. Retrieved GitHub status/check evidence did not indicate external deployment; deployment-list endpoint unavailable. Absence of checks alone was not used to prove absence of mapping. |
+| E42 | Owner-side Netlify project inventory and Render workspace/project/blueprint/service settings reviewed; no profile repository deployment mapping identified in shown scopes, remaining inactive service source verified as unrelated. Owner explicitly confirmed these are the only relevant hosting scopes and no other external mappings exist. S4 external-mapping subcheck passes on this bounded evidence. Raw screenshots, unrelated project identities, credentials and sensitive settings excluded. |
+| E43 | [PR #7](https://github.com/SinanZo/SinanZo/pull/7) final [push](https://github.com/SinanZo/SinanZo/actions/runs/49073486610) and [PR](https://github.com/SinanZo/SinanZo/actions/runs/49073489895) logs inspected: 38 tests OK and validator passed. Prior seven PRs verified draft/open/unmerged, exact base/head chain; effective protection not established. |
+| E44 | B04 closure ledger, closure matrix, controlled release plan and four new historical/current governance consistency checks. Final candidate CI/read-back to be verified following commit. |
+
+No deployment triggered, no account/hosting changes. Owner confirmation bounds the negative mapping conclusion; no global absence claim outside reviewed scope.

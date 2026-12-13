@@ -70,5 +70,11 @@ class V41AuditAcceptanceTests(AuditAcceptanceTests):
     phase_marker = "## V4.1 — B03-R01 — 2026-12-13"
 
 
+class V41DeploymentAcceptanceTests(AuditAcceptanceTests):
+    expected_earned = 74
+    expected_remaining = 26
+    phase_marker = "## V4.1 — B04-R01 — 2026-12-13"
+
+
 if __name__ == "__main__":
     unittest.main()

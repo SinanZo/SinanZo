@@ -83,3 +83,13 @@ All earlier open tasks remain applicable. No permission changes or release actio
 | T32 | ISS-01 | Reconcile existing PR #6, exact chain and new PR #7; revalidate final CI and score ledger |
 
 No automated PR creation permission is needed. Keep default read-only settings, no bypasses. No settings activation or production merge authorized in this phase.
+
+## V4.1 — B04-R01 — 2026-12-13
+| Task | Issue | V4.1 B04 disposition |
+|---|---|---|
+| T25 | ISS-05 | External mapping evidence verified; effective branch protection still open |
+| T31 | ISS-13 | Hosted generation and owner-reviewed publication require separately authorized release/runtime actions |
+| T33 | ISS-05 | B04 mapping verification completed; recheck before release if integration scope changes |
+| T34 | ISS-01,ISS-13 | Controlled release plan prepared; owner authorization, transition and rollback readiness, exact CI, safe hosted verification and active protection remain gates |
+
+No merge, workflow dispatch, account/settings action or hosting change authorized by B04.
