@@ -80,7 +80,7 @@ SooqTafahom is a digital marketplace initiative focused on connecting business o
 
 The profile repository itself provides reproducible examples of public-only data collection, SVG generation and offline quality checks. See the [statistics generator](./scripts/update_public_stats.py), [profile validator](./scripts/validate_profile.py) and [statistics tests](./tests/test_public_stats.py).
 
-*Statistics cover public, owned, non-fork repositories only. Primary-language counts represent repositories, not lines of code. The repository summary is refreshed weekly; contribution totals are not inferred from repository counts.*
+*Statistics cover public, owned, non-fork repositories only. Primary-language counts represent repositories, not lines of code. New summaries are generated weekly and published after review; contribution totals are not inferred from repository counts.*
 
 ## 06 — Build together
 

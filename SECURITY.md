@@ -11,7 +11,7 @@ Use GitHub private vulnerability reporting if it is available for this repositor
 ## Maintenance
 
 - Keep the normal quality workflow read-only and pin external actions to reviewed commit SHAs.
-- Keep the separate statistics refresh restricted to its intended main-branch context and generated files. No personal token is required for the public data request.
+- Keep scheduled statistics generation read-only. Restrict explicit manual review-branch publication to the intended main checkout and generated files; never push directly to main or bypass its protections. No personal token is required for the public data request.
 - Validate static assets and run the offline regression suite before review. Avoid committing local environment files or credential material.
 - The tracked-filename heuristic does not inspect file contents or history and is not a substitute for secret scanning. The source tests do not verify platform alerts, account protections, branch rules, external hosting or deployment mappings.
 - Do not change permissions, branch protection, production integrations or external systems without the appropriate approval. Verify deployment mappings and revision-specific checks before a production-linked merge.

@@ -1,0 +1,55 @@
+"""Publish only a generated-card review branch during explicit manual refresh."""
+import os
+import re
+import subprocess
+from pathlib import Path
+
+ROOT = Path(__file__).resolve().parents[1]
+CARDS = (
+    "assets/activity/public-stats.svg",
+    "assets/activity/public-stats-light.svg",
+)
+
+
+def git(root, *args, check=True):
+    return subprocess.run(
+        ["git", *args], cwd=root, check=check, capture_output=True,
+        timeout=30,
+    )
+
+
+def publish(root=ROOT, env=None):
+    env = os.environ if env is None else env
+    if (env.get("GITHUB_EVENT_NAME") != "workflow_dispatch"
+            or env.get("GITHUB_REF") != "refs/heads/main"):
+        raise ValueError("Review-branch publication requires explicit main dispatch")
+    run_id = env.get("GITHUB_RUN_ID", "")
+    attempt = env.get("GITHUB_RUN_ATTEMPT", "")
+    if not re.fullmatch(r"[1-9][0-9]*", run_id) or not re.fullmatch(r"[1-9][0-9]*", attempt):
+        raise ValueError("Invalid workflow run identity")
+    if git(root, "symbolic-ref", "--short", "HEAD").stdout.strip() != b"main":
+        raise ValueError("Expected main checkout")
+    branch = f"automation/profile-stats-{run_id}-{attempt}"
+    ref = f"refs/heads/{branch}"
+    status = git(root, "status", "--porcelain=v1", "-z", "--untracked-files=all").stdout
+    entries = {item for item in status.split(b"\0") if item}
+    allowed = {f" M {path}".encode() for path in CARDS}
+    if not entries:
+        print("No card changes; no review branch created.")
+        return None
+    if not entries.issubset(allowed):
+        raise ValueError("Unexpected worktree changes; review branch not published")
+    exists = git(root, "ls-remote", "--exit-code", "--heads", "origin", ref, check=False)
+    if exists.returncode != 2:
+        raise ValueError("Review branch already exists or remote could not be verified")
+    git(root, "add", "--", *CARDS)
+    git(root, "-c", "user.name=github-actions[bot]", "-c",
+        "user.email=41898282+github-actions[bot]@users.noreply.github.com",
+        "commit", "-m", "chore: propose refreshed public profile statistics")
+    git(root, "push", "origin", f"HEAD:{ref}")
+    print(f"Review branch created: {branch}. Owner must open and review the PR.")
+    return branch
+
+
+if __name__ == "__main__":
+    publish()
