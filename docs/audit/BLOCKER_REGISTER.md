@@ -35,3 +35,14 @@ No blocker closed solely because an endpoint or field was inspected. See E11–E
 | B05 | OPEN — pins and owner-approved selected-project evidence; no unrelated repository writes. |
 
 D1 metadata proposal is not an applied settings change. No points awarded for inaccessible controls.
+
+## Phase 03 — 2026-12-13
+| ID | P03 disposition |
+|---|---|
+| B01 | OPEN — actual profile photo, rendered themes and viewport inspection |
+| B02 | OPEN — direct outstanding external links and chronology |
+| B03 | OPEN — restricted security and branch protection assurance; additional project hygiene observations require private follow-up |
+| B04 | OPEN — external deployment mapping not verified; no settings changed |
+| B05 | OPEN — provisional engineering selection and profile demonstration prepared; owner-approved showcase selection, publication rights, security review, reproducible selected-project evidence and actual pins incomplete |
+
+No external project is certified safe or approved for showcase merely because source, a license or a successful historical workflow exists. Do not publish project-specific sensitive findings.

@@ -1,0 +1,56 @@
+# Engineering portfolio — reproducible evidence
+
+This is an engineering case study of this public profile repository, not a claim of work performed for any client or employer. Other projects are not selected for public promotion until their rights, security and quality evidence are confirmed.
+
+## Selected demonstration: public GitHub profile automation
+
+**Problem:** maintain a bilingual executive profile with trustworthy, dated public repository statistics, without credentials, paid services or a manual update dependency.
+
+**Design:** a small Python standard-library pipeline, repository-local SVG assets, a Markdown/HTML profile and read-only CI. A separate scheduled refresh has narrowly scoped write access to update the generated cards. The profile has no application server, database, external image generator or runtime package dependencies.
+
+```mermaid
+flowchart LR
+    A[GitHub public REST API] --> B[Public-only filtering and aggregation]
+    B --> C[Dark and light SVG cards]
+    C --> D[Profile README]
+    E[Offline fixture tests] --> F[Quality validator]
+    D --> F
+    C --> F
+    F --> G[Read-only CI evidence]
+```
+
+### Engineering decisions
+
+| Decision | Reason | Evidence |
+|---|---|---|
+| Standard library only | Reduce setup complexity and dependencies | [Generator](../scripts/update_public_stats.py) |
+| Public-only repository filter | Avoid exposing private or unrelated repository data | [Statistics tests](../tests/test_public_stats.py) |
+| Local theme-matched SVGs | Keep profile assets under version control | [Source validator](../scripts/validate_profile.py) |
+| Separate validation and refresh | Keep routine quality checks read-only | [Quality workflow](../.github/workflows/profile-quality.yml) and [refresh workflow](../.github/workflows/update-profile.yml) |
+| Bilingual text and descriptive links | Make the portfolio understandable without its graphics | [Profile](../README.md) |
+| Explicit evidence boundaries | Separate source correctness from live visual, security and external availability assurance | [Maintenance guidelines](PROFILE_GUIDELINES.md) |
+
+### Reproduce the checks
+
+Use Python 3.10 or newer from the repository root. No package installation or token is needed for offline validation.
+
+```bash
+python3 scripts/validate_profile.py
+python3 -m unittest discover -s tests -v
+```
+
+The offline suite checks data filtering, empty input, pagination, escaping, invalid responses, profile accessibility source rules, navigation, theme mapping and unresolved claim regressions. It also checks the engineering evidence document and workflow boundaries. The normal quality workflow runs these commands automatically on pushes and pull requests.
+
+Optional online refresh: `python3 scripts/update_public_stats.py` uses the public GitHub REST API and updates the local generated SVGs. Review the diff before committing. This is not required for the offline tests.
+
+### Verification and limitations
+
+Inspect the [public workflow history](https://github.com/SinanZo/SinanZo/actions) for exact revision-specific results. A successful test run does not establish live GitHub rendering, account security, external deployment status, legal publication rights or code quality in other repositories.
+
+## Portfolio selection policy
+
+The profile automation is the only currently selected public demonstration. Further candidate projects require explicit owner approval of the showcase selection and confirmation that code, branding, datasets and other assets may be presented publicly. A public GitHub listing or a software license alone does not prove those rights.
+
+Selection gates: documented purpose and architecture, reproducible setup and checks, revision-matched CI evidence, appropriate license and publication rights, safe public content, security review, and relevant engineering contribution. No project is recommended for pins solely because it is public, popular or has a recent successful unrelated workflow. No changes to pins or other repositories are made by this portfolio.
+
+For maintainers: the [acceptance criteria](audit/ACCEPTANCE_CRITERIA.md) define the separate portfolio-wide acceptance requirements.

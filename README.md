@@ -76,7 +76,7 @@ SooqTafahom is a digital marketplace initiative focused on connecting business o
 
 <a href="https://github.com/SinanZo?tab=repositories"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/activity/public-stats.svg"><source media="(prefers-color-scheme: light)" srcset="./assets/activity/public-stats-light.svg"><img src="./assets/activity/public-stats.svg" alt="Public repository statistics" width="100%"></picture></a>
 
-[Explore public repositories](https://github.com/SinanZo?tab=repositories) · [Profile maintenance and validation](./docs/PROFILE_GUIDELINES.md)
+[Explore public repositories](https://github.com/SinanZo?tab=repositories) · [Profile maintenance and validation](./docs/PROFILE_GUIDELINES.md) · [Engineering case study and reproducible checks](./docs/ENGINEERING_PORTFOLIO.md)
 
 The profile repository itself provides reproducible examples of public-only data collection, SVG generation and offline quality checks. See the [statistics generator](./scripts/update_public_stats.py), [profile validator](./scripts/validate_profile.py) and [statistics tests](./tests/test_public_stats.py).
 

@@ -20,3 +20,9 @@
 - Run both existing quality commands. The validator now checks image source pairing, text H1, internal anchors, Arabic content and disputed-year regressions. Offline tests do not prove live rendering or external link availability.
 - Proposed profile repository homepage: https://jawareer.info. Proposed topics: portfolio, full-stack-development, ai-automation, digital-transformation, bilingual, saas. These are recommendations only; no metadata settings changed in P02.
 - Keep all existing venture links and public statistics behavior; do not infer popularity or publication rights. See governance evidence and blockers under docs/audit/.
+
+## V4.0 — P03 evidence maintenance
+
+- Keep [engineering portfolio evidence](ENGINEERING_PORTFOLIO.md) grounded in actual repository source and revision-specific CI. Re-run the offline checks after edits; never treat historical success as a new test execution.
+- The profile automation is the only selected public demonstration for now. Other projects require explicit selection/publication-rights confirmation and appropriate technical and security review before showcasing. Do not publish sensitive audit findings or associate them with project names.
+- Preserve existing profile links, theme assets, automation and evidence boundaries. No external projects, pin settings, hosting settings or account permissions are modified by this evidence document.
