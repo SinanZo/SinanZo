@@ -291,3 +291,8 @@ C10 retains 3/12 production points; R10 open, 9 points outstanding. Production t
 ## P19 — CI/CD and statistics closure (2026-12-14)
 
 C09 remains 3/8 production and R09 OPEN; C10 remains 3/12 pending complete mandatory evidence. Production 45/100, 55 outstanding; no candidate-only or unallocated partial credit. Active protection and legacy suspension accepted as evidence toward closure.
+
+
+## P13 revalidation — 2026-12-15
+
+Exact candidate 566a8604ccc2202f954cb2e50050453f93840f42 hosted browser gate passed (VQ06). C02 remains 8/10 and C04 remains 5/8 on production; R02/R04 remain open pending approved release and actual released-profile verification, broader keyboard/AT testing. Production 45/100, 55 outstanding. No staged-only credit or WCAG certification.
