@@ -19,6 +19,15 @@ def git(root, *args, check=True):
     )
 
 
+def verify_remote_main(root, expected):
+    """Reject a missing, moved or unverifiable production base."""
+    result = git(root, "ls-remote", "--exit-code", "--heads", "origin",
+                 "refs/heads/main", check=False)
+    if result.returncode != 0 or result.stdout.strip().split() != [
+            expected, b"refs/heads/main"]:
+        raise ValueError("Remote main changed or could not be verified; regenerate")
+
+
 def publish(root=ROOT, env=None):
     env = os.environ if env is None else env
     if (env.get("GITHUB_EVENT_NAME") != "workflow_dispatch"
@@ -30,6 +39,13 @@ def publish(root=ROOT, env=None):
         raise ValueError("Invalid workflow run identity")
     if git(root, "symbolic-ref", "--short", "HEAD").stdout.strip() != b"main":
         raise ValueError("Expected main checkout")
+    expected = env.get("GITHUB_SHA", "")
+    if not re.fullmatch(r"[0-9a-f]{40}", expected):
+        raise ValueError("Invalid workflow checkout revision")
+    expected = expected.encode("ascii")
+    if git(root, "rev-parse", "HEAD").stdout.strip() != expected:
+        raise ValueError("Checkout does not match workflow event revision")
+    verify_remote_main(root, expected)
     branch = f"automation/profile-stats-{run_id}-{attempt}"
     ref = f"refs/heads/{branch}"
     status = git(root, "status", "--porcelain=v1", "-z", "--untracked-files=all").stdout
@@ -47,6 +63,7 @@ def publish(root=ROOT, env=None):
     git(root, "-c", "user.name=github-actions[bot]", "-c",
         "user.email=41898282+github-actions[bot]@users.noreply.github.com",
         "commit", "-m", "chore: propose refreshed public profile statistics")
+    verify_remote_main(root, expected)
     git(root, "push", "origin", f"HEAD:{ref}")
     print(f"Review branch created: {branch}. Owner must open and review the PR.")
     return branch

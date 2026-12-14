@@ -32,7 +32,8 @@ class PublishStatsTests(unittest.TestCase):
         self.baseline = self.git("rev-parse", "HEAD")
         self.env = {"GITHUB_EVENT_NAME": "workflow_dispatch",
                     "GITHUB_REF": "refs/heads/main",
-                    "GITHUB_RUN_ID": "123", "GITHUB_RUN_ATTEMPT": "1"}
+                    "GITHUB_RUN_ID": "123", "GITHUB_RUN_ATTEMPT": "1",
+                    "GITHUB_SHA": self.baseline.decode()}
 
     def git(self, *args):
         return subprocess.run(["git", *args], cwd=self.root,
@@ -68,6 +69,27 @@ class PublishStatsTests(unittest.TestCase):
                         {"GITHUB_RUN_ID": "invalid"}):
             with self.subTest(changes=changes), self.assertRaises(ValueError):
                 publish(self.root, {**self.env, **changes})
+
+    def test_event_revision_mismatch_rejected(self):
+        self.change()
+        with self.assertRaisesRegex(ValueError, "Checkout does not match"):
+            publish(self.root, {**self.env, "GITHUB_SHA": "a"*40})
+
+    def test_remote_main_advance_rejected(self):
+        other = self.root.parent / "other"
+        self.git("clone", str(self.remote), str(other))
+        def run(*args):
+            subprocess.run(["git", *args], cwd=other, check=True,
+                           capture_output=True, timeout=15)
+        run("switch", "main")
+        run("config", "user.name", "Fixture")
+        run("config", "user.email", "fixture@example.invalid")
+        run("commit", "--allow-empty", "-m", "concurrent maintenance")
+        run("push", "origin", "main")
+        self.change()
+        with self.assertRaisesRegex(ValueError, "Remote main changed"):
+            publish(self.root, self.env)
+        self.assertEqual(self.git("ls-remote", "origin", "refs/heads/automation/*"), b"")
 
     def test_existing_review_branch_rejected(self):
         self.change()

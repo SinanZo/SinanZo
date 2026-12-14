@@ -6,6 +6,8 @@ on:
       - 'README.md'
       - 'assets/**'
       - 'scripts/visual_qa.mjs'
+      - 'scripts/verify_visual_evidence.py'
+      - 'tests/test_visual_evidence.py'
       - '.github/workflows/visual-qa.yml'
   workflow_dispatch:
 permissions:
@@ -32,6 +34,8 @@ jobs:
           test "$(git rev-parse HEAD)" = "$GITHUB_SHA"
           node --version
           node scripts/visual_qa.mjs "$RUNNER_TEMP/browser-evidence"
+      - name: Enforce complete public rendering evidence
+        run: python3 scripts/verify_visual_evidence.py "$RUNNER_TEMP/browser-evidence/report.json" "$GITHUB_SHA"
       - name: Upload public-safe screenshots and measurements
         if: always()
         uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9
