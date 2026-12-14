@@ -23,6 +23,10 @@ jobs:
         with:
           ref: ${{ github.sha }}
           persist-credentials: false
+      - name: Archive exact public candidate assets
+        run: |
+          mkdir -p "$RUNNER_TEMP/browser-evidence"
+          git archive --format=zip --output="$RUNNER_TEMP/browser-evidence/candidate-source.zip" HEAD README.md assets
       - name: Collect public and local Chromium evidence
         run: |
           test "$(git rev-parse HEAD)" = "$GITHUB_SHA"

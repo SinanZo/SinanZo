@@ -19,9 +19,9 @@ const assets=[
 const report={revision:sha,browser:null,widths,themes,signedIn:'NOT_RUN: no authorized browser session',rows:[],svg:[],external:[]};
 await fs.mkdir(out,{recursive:true});
 const tmp=await fs.mkdtemp(path.join(os.tmpdir(),'p13-chrome-'));
-let chrome,ws,seq=0;
+let chrome,ws,seq=0, startupError='', startupStderr='';
 const pending=new Map();
-const binary=process.env.CHROME_BIN||['google-chrome','chromium','chromium-browser'].find(x=>spawnSync('which',[x]).status===0);
+const binary=process.env.CHROME_BIN||['google-chrome-stable','google-chrome','chromium','chromium-browser'].find(x=>spawnSync('which',[x]).status===0);
 async function cdp(method,params={}){
  const id=++seq;
  return new Promise((resolve,reject)=>{
@@ -136,10 +136,12 @@ function svgMetrics(){
 }
 try{
  if(!binary)throw new Error('Chromium executable unavailable');
- chrome=spawn(binary,['--headless=new','--disable-dev-shm-usage','--no-sandbox','--no-first-run','--no-default-browser-check','--remote-debugging-port=0','--user-data-dir='+tmp,'about:blank'],{stdio:'ignore'});
+ chrome=spawn(binary,['--headless=new','--disable-dev-shm-usage','--no-sandbox','--no-first-run','--no-default-browser-check','--disable-gpu','--remote-debugging-port=0','--remote-debugging-address=127.0.0.1','--user-data-dir='+path.join(tmp,'profile'),'about:blank'],{stdio:['ignore','ignore','pipe']});
+ chrome.on('error',e=>{startupError=e.code||e.name;});
+ chrome.stderr.on('data',b=>{startupStderr=(startupStderr+b.toString()).slice(-3000);});
  let port;
- for(let i=0;i<60;i++){try{port=(await fs.readFile(path.join(tmp,'DevToolsActivePort'),'utf8')).split('\n')[0];break;}catch{await sleep(100);}}
- if(!port)throw new Error('Chromium DevTools unavailable');
+ for(let i=0;i<200;i++){try{port=(await fs.readFile(path.join(tmp,'profile','DevToolsActivePort'),'utf8')).split('\n')[0];break;}catch{if(startupError||chrome.exitCode!==null)break;await sleep(100);}}
+ if(!port){report.startup={binary:path.basename(binary),exitCode:chrome.exitCode,error:startupError||null,stderr:startupStderr};throw new Error('Chromium DevTools unavailable');}
  const endpoint='http://127.0.0.1:'+port;
  report.browser=await (await fetch(endpoint+'/json/version')).json().then(x=>x.Browser);
  const tab=await (await fetch(endpoint+'/json/new?about:blank',{method:'PUT'})).json();

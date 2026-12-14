@@ -11,3 +11,5 @@ Local asset inspection, candidate README rendering and live profile rendering ar
 ## Browser evidence procedure
 
 Run `node scripts/visual_qa.mjs browser-evidence` from the exact checkout with Node 22+ and installed Chromium. Set `P13_LOCAL_ONLY=1` for the asset-only fixture. The read-only workflow collects 7 widths x 2 themes for local asset gallery, signed-out live profile and exact candidate commit README. Candidate blob layout differs from live profile. Screenshots and JSON record actual theme, images, overflow, anchors, a focus probe, resource timings and SVG getBBox clipping/overlap. Theme mismatch, absent content, navigation failure and actual findings are labeled separately. An error screenshot is not visual acceptance. Keyboard probe is not a complete traversal; timing is not a performance SLA. No authenticated session is available. No secrets or account settings are captured.
+
+The evidence artifact also includes a git archive of the exact README and public assets, so the local fixture can be independently rendered if the hosted browser cannot start. Startup failure must retain diagnostic JSON, never masquerade as a screenshot.
