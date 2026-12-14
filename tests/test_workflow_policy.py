@@ -40,5 +40,61 @@ class WorkflowPolicyTests(unittest.TestCase):
         self.assertNotIn("registries:", config)
 
 
+    def test_quality_concurrency_preserves_required_check(self):
+        source = (ROOT / ".github/workflows/profile-quality.yml").read_text()
+        self.assertIn("  validate:\n", source)
+        self.assertIn("  push:\n  pull_request:\n  workflow_dispatch:", source)
+        self.assertIn("group: \x24{{ github.workflow }}-\x24{{ github.event_name }}-\x24{{ github.ref }}", source)
+        self.assertIn("cancel-in-progress: true", source)
+        self.assertIn("python3 -m compileall -q scripts tests", source)
+        self.assertIn('test "$(git rev-parse HEAD)" = "$GITHUB_SHA"', source)
+
+    def test_refresh_checkout_and_permissions_are_explicit(self):
+        source = (ROOT / ".github/workflows/update-profile.yml").read_text()
+        refresh, publish = source.split("\n  publish:\n", 1)
+        self.assertIn("permissions:\n  contents: read", refresh)
+        self.assertNotRegex(refresh, r"(?m)^\s+\w+:\s+write\s*$")
+        self.assertIn("ref: \x24{{ github.sha }}\n          persist-credentials: false", refresh)
+        self.assertIn("permissions:\n      contents: write", publish)
+        self.assertIn("ref: main\n          persist-credentials: true", publish)
+        self.assertIn("github.event_name == 'workflow_dispatch' && inputs.publish_branch", publish)
+        for job in (refresh, publish):
+            self.assertIn('test "$(git rev-parse HEAD)" = "$GITHUB_SHA"', job)
+            self.assertLess(job.index("Verify checkout and Python version"), job.index("Generate public statistics"))
+
+    def test_generated_output_checked_before_artifact_or_write(self):
+        source = (ROOT / ".github/workflows/update-profile.yml").read_text()
+        refresh, publish = source.split("\n  publish:\n", 1)
+        for job, destination in ((refresh, "Upload proposed statistics cards"),
+                                 (publish, "Publish proposed review branch")):
+            ordered = ("Generate public statistics", "Validate generated assets",
+                       "Run offline regression suite on generated assets", destination)
+            positions = [job.index(name) for name in ordered]
+            self.assertEqual(positions, sorted(positions))
+            self.assertIn("run: python3 -m unittest discover -s tests -v", job)
+        self.assertNotIn("continue-on-error:", source)
+
+    def test_refresh_inputs_and_serial_execution(self):
+        source = (ROOT / ".github/workflows/update-profile.yml").read_text()
+        self.assertIn("branches: [main]", source)
+        self.assertIn("default: false", source)
+        self.assertIn("group: public-profile-statistics", source)
+        self.assertIn("cancel-in-progress: false", source)
+        self.assertIn("'assets/design-tokens.json'", source)
+        self.assertIn("'scripts/validate_profile.py'", source)
+        self.assertIn("retention-days: 14", source)
+        self.assertIn("if-no-files-found: error", source)
+
+    def test_safe_failure_reporting_without_deployment_or_extra_secrets(self):
+        for path in (ROOT / ".github/workflows").glob("*.y*ml"):
+            source = path.read_text()
+            self.assertNotRegex(source, r"(?im)^\s*continue-on-error:\s*true")
+            self.assertNotRegex(source, r"(?i)\x24{{\s*secrets\.")
+            self.assertNotRegex(source, r"(?i)\b(?:vercel|hostinger|netlify|render)\b.*\bdeploy\b")
+            self.assertIn("if: failure()", source)
+            self.assertIn('"$GITHUB_STEP_SUMMARY"', source)
+            self.assertIn("timeout-minutes: 5", source)
+
+
 if __name__ == "__main__":
     unittest.main()

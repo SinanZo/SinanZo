@@ -173,3 +173,12 @@ Sources and exact field values in [executive profile specification](../portfolio
 | PF04 | Candidate documentation | Two case studies, README/index integration and six independent reference project proposals; local references and evidence contracts tested | No new repositories, no additional disclosure approval; final CI recorded on PR |
 | PF05 | Capability boundary | No pin-edit or independent actual pin-rendering operation available | Manual approved pin selection and public read-back required |
 
+## P11 — CI/CD and GitHub Actions assurance — 2026-12-14
+| ID | Evidence class | Observation | Limit |
+|---|---|---|---|
+| CI01 | Direct workflow source | Two profile workflows, exact action SHA identities verified through upstream commit API, bounded Dependabot config; live legacy refresh inspected | Signature verification is not a full action source security audit |
+| CI02 | Historical execution | Main refresh run 48671885705 passed five tests; P10 PR run 49218283368 passed 67 tests | Older workflow and candidate evidence; not a P11 hosted refresh |
+| CI03 | Candidate source | Scoped quality concurrency, revision check, Python floor, compilation, post-generation suite and generic failure summaries | Exact P11 quality CI recorded on PR; revised hosted refresh not run |
+| CI04 | Direct settings evidence | Main unchanged; branch protection false, saved ruleset disabled; required validate context configured | Effective protection not established |
+| CI05 | Scope | Additional project workflow source inspected read-only; no other repo mutation or publication | Rights and additional project acceptance unresolved |
+

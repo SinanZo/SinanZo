@@ -136,3 +136,6 @@ An inactive ruleset does not earn S3 credit. Local temporary Git tests are not h
 
 ## P10 — Engineering portfolio and flagship evidence — 2026-12-14
 **P10 live 52/100, candidate 74/100; final acceptance WITHHELD.** Approved profile case studies implemented; additional showcase candidates and reference project proposals are not accepted publications. No new pins, repository creation or production release. Original rubric unchanged; actual CI and local links verified separately.
+
+## P11 — CI/CD and GitHub Actions assurance — 2026-12-14
+**P11 live 52/100, candidate 74/100; final acceptance WITHHELD.** Quality workflow improvements staged and exact CI verified separately on PR. Refresh changes require authorized release and hosted trial; no effective branch protection or new deployment claim. Original rubric retained.

@@ -236,3 +236,6 @@ Original portfolio ledger retained: live 52/100, candidate 74/100. No extra port
 
 ## P10 — Engineering portfolio and flagship evidence — 2026-12-14
 Original 25-control ledger retained: live 52/100, candidate 74/100. Existing E4/Q1/Q2 evidence strengthened without duplicate points. Q3 remains BLOCKED pending additional owner-approved showcase scope and reproducible evidence; D3 remains unaccepted pending approved metadata and actual pins. Two case studies describe one already-approved repository, not two newly accepted projects. I4/V3/D1/D2/S3 unchanged. No technical score inflation or repository count change.
+
+## P11 — CI/CD and GitHub Actions assurance — 2026-12-14
+Original 25-control ledger retained: live 52/100, candidate 74/100. S1/Q1/Q2 candidate evidence strengthened without duplicate credit; Q1 historical baseline refresh remains distinct from unexecuted revised hosted refresh. S3 remains FAIL (ruleset disabled), S4 prior scoped deployment mapping retained. P07 technical scores are historical and unchanged; P11 provides a scoped CI control assessment, not full per-project rescoring. No extra points for unexecuted workflows.

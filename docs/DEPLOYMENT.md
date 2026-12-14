@@ -11,3 +11,5 @@ The proposed [refresh workflow](../.github/workflows/update-profile.yml) separat
 After authorized release, independently inspect the actual default-branch revision, rendered profile, current external destinations and relevant deployment mappings. Stop on unexpected changes or failed checks. A corrective change should use an approved revert or repair PR; never rewrite production history.
 
 This public guide intentionally omits operational credentials, private endpoints, internal infrastructure and account-specific administrative details. See [maintenance guidance](PROFILE_GUIDELINES.md) and [security policy](../SECURITY.md). No deployment or settings changes are authorized by this guide.
+
+See [CI/CD assurance](CI_CD.md) for event-revision checks, post-generation regression gates and review-branch failure handling. The hosted refresh remains unexecuted on this candidate.

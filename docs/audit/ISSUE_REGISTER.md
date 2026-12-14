@@ -169,3 +169,13 @@ Project-specific review and before/proposed values delivered separately. No thir
 | PEI-03 | Medium | D3,V3 | Actual pins, metadata and publication-cleared GitHub screenshots unavailable | BLOCKED |
 
 No project-specific sensitive findings disclosed. Reference project ideas are not implementations.
+
+## P11 — CI/CD and GitHub Actions assurance — 2026-12-14
+| ID | Priority | Controls | Finding / acceptance requirement | Status |
+|---|---|---|---|---|
+| CII-01 | Medium | Q1,Q2 | Exact revision, Python floor, syntax and scoped concurrency quality checks | Candidate implemented |
+| CII-02 | High | S1,Q1 | Full generated-output regression gate, refresh path coverage and failure reporting | Candidate implemented; hosted trial pending |
+| CII-03 | Critical | S3,Q1 | Live legacy refresh still direct-main; configured ruleset disabled | OPEN; separate controlled release approval required |
+| CII-04 | Medium | Q2 | Runner image and Python patch not pinned; no unnecessary runtime package or paid checks | Documented limitation |
+
+No other repository security findings published.
