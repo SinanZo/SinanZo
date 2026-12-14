@@ -189,3 +189,8 @@ Sources and exact field values in [executive profile specification](../portfolio
 | ST02 | Candidate source | Bounded retries, schema/duplicate handling, safe deterministic paired render, staged replacement/ordinary rollback | Not crash-atomic across two files; live API transport not exercised here |
 | ST03 | Offline regression | Extended statistics fixtures and optimized-mode negative validator test | Exact final CI recorded on PR |
 | ST04 | Live boundary | Legacy direct-main workflow remains; candidate uses reviewed publication | No main/settings/hosted trial change |
+
+## P13 — 2026-12-14
+- P12 comparison: PR #20 78ca04fdea96046817465f8d72892ec641c8bb7a selected for P13 because of global retrieval budget, static SVG validation and callable optimized-mode validator; overlapping PR #21 preserved, no merge/close.
+- Local Chromium exists, but github.com DNS resolution failed in the local environment; public web retrieval also unavailable. No live visual results inferred.
+- Native text equivalent for dated statistics added to refresh/publish/validate contract; source semantics and regression tests updated. See [visual QA](../VISUAL_QA.md).

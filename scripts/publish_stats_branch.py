@@ -8,6 +8,7 @@ ROOT = Path(__file__).resolve().parents[1]
 CARDS = (
     "assets/activity/public-stats.svg",
     "assets/activity/public-stats-light.svg",
+    "assets/activity/public-stats.md",
 )
 
 

@@ -206,7 +206,28 @@ class PublicStatsTests(unittest.TestCase):
             stats.refresh(self.root, records=stats.public_records([repository("Python")]),
                           timestamp=STAMP, replace=replace)
         self.assertEqual(prior, [(self.directory / n).read_bytes() for n in stats.NAMES])
-        self.assertEqual(sorted(p.name for p in self.directory.iterdir()), sorted(stats.NAMES))
+        self.assertEqual(sorted(p.name for p in self.directory.iterdir()), sorted(stats.SNAPSHOT_NAMES))
+
+    def test_native_text_snapshot_matches_and_escapes(self):
+        self.generate([[repository("<script>& [link](https://example.invalid)")]])
+        dark = (self.directory / stats.NAMES[0]).read_bytes()
+        text = (self.directory / "public-stats.md").read_bytes()
+        self.assertEqual(text, stats.text_snapshot(dark))
+        self.assertNotIn(b"<script>", text)
+        self.assertNotIn(b"[link](", text)
+        self.assertIn(b"2026", text)
+
+    def test_third_replace_failure_restores_all_outputs(self):
+        self.generate([[repository()]])
+        prior = [(self.directory / n).read_bytes() for n in stats.SNAPSHOT_NAMES]
+        def replace(src, dst):
+            if src.name == "new-2":
+                raise OSError("fixture")
+            os.replace(src, dst)
+        with self.assertRaises(stats.StatsError):
+            stats.refresh(self.root, records=stats.public_records([repository("Python")]),
+                          timestamp=STAMP, replace=replace)
+        self.assertEqual(prior, [(self.directory / n).read_bytes() for n in stats.SNAPSHOT_NAMES])
 
     def test_invalid_pair_and_palette_rejected_before_writes(self):
         records = stats.summarize(stats.public_records([repository()]))

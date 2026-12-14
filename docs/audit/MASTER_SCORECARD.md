@@ -242,3 +242,6 @@ Original 25-control ledger retained: live 52/100, candidate 74/100. S1/Q1/Q2 can
 
 ## P12 — Statistics reliability — 2026-12-14
 Original 25-control ledger retained: live 52/100, candidate 74/100 subject to final CI. E1/E2/E3, V1/V2 and Q1/Q2 strengthened; no duplicate credit. E3 candidate dated reconciliation reverified; live stale. S3 remains unaccepted; no hosted refresh or additional project acceptance. Individual technical scores remain historical, not comprehensive P12 rescores.
+
+## P13 — Accessibility and visual QA — 2026-12-14
+Retain original 25-control rubric and prior live 52/100, candidate 74/100. V1/V2 already full credit; V3/I4 remain blocked pending actual GitHub browser evidence and owner-side gates. No points for source-only checks or local preview. Revision-specific CI and browser evidence pending.

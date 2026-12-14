@@ -11,3 +11,7 @@
 Inspect the reviewed branch on GitHub, not just a local raster preview. Use the exact candidate commit. Record sanitized screenshots and findings for both light and dark at 390 px mobile, 768 px tablet, and 1440 px desktop. At 320 px check narrow reading and zoom. Verify no overflow, clipping, unreadable essential text, broken images, wrong theme, inaccessible links or unexpected horizontal scrolling. Inspect signed-in and signed-out profile views separately after authorized release; keyboard navigation, focus, link purpose and screen-reader announcements require manual checking. Never expose private settings or contribution data.
 
 Automated tests cover source-level semantics, geometry approximation, token contrast, safe XML, reference resolution and theme parity. Browser verification is pending unless separately recorded with actual screenshots. Local asset screenshots alone cannot establish GitHub browser acceptance or I4/V3.
+
+## P13 matrix
+
+Test 320, 375, 390, 768, 1024, 1440 and 1920 CSS px in light and dark. Native dated statistics text is available from the README and generated with the SVGs. The local asset gallery is not the live GitHub profile. See [P13 visual QA](VISUAL_QA.md).
