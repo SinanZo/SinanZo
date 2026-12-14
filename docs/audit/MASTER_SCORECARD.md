@@ -242,3 +242,5 @@ Original 25-control ledger retained: live 52/100, candidate 74/100. S1/Q1/Q2 can
 
 ## P12 — Statistics reliability — 2026-12-14
 Prior verified live 52/100 and candidate 74/100; original 25-control rubric unchanged. E1/E2/E3/Q2 already receive full credit; no duplicate points. P12 CI acceptance pending. S3 remains FAIL pending effective main protection. Candidate inventory reconciled to nine public non-forks, eight projects and one profile. No live publication.
+
+Implementation revision e3032da00a97864fbd458a3f118236e0373707bf: push and PR CI logs both report 79 tests OK and validator success (see P12 evidence register). No additional rubric points; existing evidence controls were already full. Final evidence-only revision requires its own CI check. No claim of main protection or hosted refresh acceptance.
