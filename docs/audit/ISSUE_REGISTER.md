@@ -190,7 +190,7 @@ No other repository security findings published.
 
 ## P17 — V4.0 authoritative P16/P17 ledger — 2026-12-14 UTC
 
-Live main 0cb2bce162ebb26be1c1987fe9f203e61e827386 remains unchanged; P16 12-category production baseline 45/100 remains authoritative. The legacy 25-control 52/78 scores are historical and not interchangeable. No points added for staged-only changes. Twelve P16 grouped findings remain open on live, zero closed on live, 55 points outstanding. This is not a count of every historical subfinding. Final release NO-GO; no 100/100 claim.
+Live main 0cb2bce162ebb26be1c1987fe9f203e61e827386 remains unchanged; P16 12-category production baseline 45/100 remains authoritative. The legacy 25-control 52/78 scores are historical and not interchangeable. No points added for staged-only changes. Twelve P16 grouped findings remain open on live, 0 closed on live, 55 points outstanding. This is not a count of every historical subfinding. Final release NO-GO; no 100/100 claim.
 
 | ID | Criterion | Severity | Root cause / finding | Production state | Required closure |
 |---|---|---|---|---|---|
