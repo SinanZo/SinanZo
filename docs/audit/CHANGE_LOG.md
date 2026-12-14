@@ -66,3 +66,6 @@ P10 adds two case-study documents, original reference project roadmap, README/in
 
 ## P11 — CI/CD and GitHub Actions assurance — 2026-12-14
 P11 updates two profile workflows, five new source-policy regression checks, maintained CI guide and three guide references, extends documentation link coverage and appends eight governance records. No workflow removal, new action dependency, lockfile invention, production push, external deployment, settings or hosted dispatch. Preserve previous eighteen PRs.
+
+## P12 — Statistics reliability — 2026-12-14
+P12 updates generator, validator, statistics fixtures, two dated cards, quality/refresh workflows, documentation and eight append-only governance records. Prior nineteen drafts preserved. No credentials, external dependencies, direct main push or hosted dispatch.

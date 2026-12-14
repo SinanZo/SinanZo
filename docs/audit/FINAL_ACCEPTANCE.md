@@ -139,3 +139,6 @@ An inactive ruleset does not earn S3 credit. Local temporary Git tests are not h
 
 ## P11 — CI/CD and GitHub Actions assurance — 2026-12-14
 **P11 live 52/100, candidate 74/100; final acceptance WITHHELD.** Quality workflow improvements staged and exact CI verified separately on PR. Refresh changes require authorized release and hosted trial; no effective branch protection or new deployment claim. Original rubric retained.
+
+## P12 — Statistics reliability — 2026-12-14
+**P12 candidate 74/100, live 52/100, subject to exact CI; final acceptance WITHHELD.** Candidate public data reconciled and reliability improvements staged; actual final CI recorded separately. Last valid pair protection is pre-write validation plus atomic per-file replacement and ordinary rollback, not a cross-file crash transaction. No production changes or new score credit.

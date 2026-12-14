@@ -179,3 +179,10 @@ No project-specific sensitive findings disclosed. Reference project ideas are no
 | CII-04 | Medium | Q2 | Runner image and Python patch not pinned; no unnecessary runtime package or paid checks | Documented limitation |
 
 No other repository security findings published.
+
+## P12 — Statistics reliability — 2026-12-14
+| ID | Priority | Controls | Finding / acceptance | Status |
+|---|---|---|---|---|
+| STI-01 | High | E1,E2,E3 | Unbounded failure behavior, duplicate inventory and missing profile distinction | Candidate implemented |
+| STI-02 | High | V1,V2,E2 | Sequential unvalidated writes and assertion-only validator | Candidate implemented; per-file atomic rollback, crash limitation documented |
+| STI-03 | Critical | S3,Q1 | Legacy direct-main refresh and inactive ruleset | OPEN; controlled release and hosted trial required |

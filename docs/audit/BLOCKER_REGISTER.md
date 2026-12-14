@@ -130,3 +130,6 @@ B05 remains OPEN — additional project-specific rights, role/attribution, techn
 
 ## P11 — CI/CD and GitHub Actions assurance — 2026-12-14
 B03 remains OPEN: old main refresh retains direct publication and saved ruleset disabled. Revised refresh source is reviewed but no hosted main trial run. B05 remains open for additional project scope; all other P10 blockers unchanged. No new points.
+
+## P12 — Statistics reliability — 2026-12-14
+B03 remains open: old live workflow direct-main, saved ruleset disabled at previous verification; actual protected hosted refresh pending. Other P11 blockers unchanged. Revalidate dated statistics before release.

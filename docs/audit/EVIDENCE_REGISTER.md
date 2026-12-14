@@ -182,3 +182,10 @@ Sources and exact field values in [executive profile specification](../portfolio
 | CI04 | Direct settings evidence | Main unchanged; branch protection false, saved ruleset disabled; required validate context configured | Effective protection not established |
 | CI05 | Scope | Additional project workflow source inspected read-only; no other repo mutation or publication | Rights and additional project acceptance unresolved |
 
+## P12 — Statistics reliability — 2026-12-14
+| ID | Evidence class | Observation | Limit |
+|---|---|---|---|
+| ST01 | Public search and per-repository metadata | 9 eligible records, 1 profile, 8 other; JS 3, TS 3, Python 2, 1 unreported; 2026-12-14 UTC | Connector-derived dated aggregate; not hosted fetch |
+| ST02 | Candidate source | Bounded retries, schema/duplicate handling, safe deterministic paired render, staged replacement/ordinary rollback | Not crash-atomic across two files; live API transport not exercised here |
+| ST03 | Offline regression | Extended statistics fixtures and optimized-mode negative validator test | Exact final CI recorded on PR |
+| ST04 | Live boundary | Legacy direct-main workflow remains; candidate uses reviewed publication | No main/settings/hosted trial change |
