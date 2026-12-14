@@ -208,3 +208,8 @@ Live main 0cb2bce162ebb26be1c1987fe9f203e61e827386 remains unchanged; P16 12-cat
 | R12 | C12 | Medium | Profile license undecided; P15 resource link staged and utility candidate unreleased | OPEN | Verify provenance and licensing decision; review Bidi PR #11; separately authorize any release; no adoption claims |
 
 Continuation: two candidate-level defects addressed: P17-S01 stale checkout/remote-main publication base; P17-V01 incomplete public rendering could pass collector-only job. Both regression-tested in 99-test suite; actual stricter browser workflow status in evidence register. No duplicate score deductions.
+
+
+## P17 continuation — revision reconciliation (2026-12-14)
+
+P17-V02 (candidate evidence gap): visual workflow path filter omitted docs/audit changes, so governance-only candidate revisions skipped exact-SHA browser collection. Add docs/audit/** to trigger paths; hosted browser verification pending on resulting revision. R09/R10 remain open; no production points awarded.

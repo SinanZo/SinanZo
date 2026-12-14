@@ -77,3 +77,8 @@ P12 updates generator, validator, statistics fixtures, two dated cards, quality/
 - P17: visibility filter, deadline guard, explicit Python version gates, hosted read-only refresh trial, visual QA branch coverage and Bidi resource integration.
 - Continuation: event-SHA and remote-main publication checks; strict browser artifact/matrix gate; nine new regression cases (99 total before governance tests).
 - P16 12-category ledger restored across nine governance files; prior historical 25-control model preserved. No production release, new license or external hosting changes.
+
+
+## P17 continuation — revision reconciliation (2026-12-14)
+
+Added audit-document changes to visual QA push paths so a governance-only candidate revision cannot silently skip exact-revision browser evidence. Reconciled historical candidate CI logs and current release blockers. No score or weights changed.

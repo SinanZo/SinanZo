@@ -153,3 +153,8 @@ Live main 0cb2bce162ebb26be1c1987fe9f203e61e827386 remains unchanged; P16 12-cat
 7. Independently recalculate the unchanged 100-point model from actual released evidence, including all unresolved engineering and accessibility checks. No final GO until all mandatory criteria pass.
 
 Remaining capability boundary: connector lacks repository/account metadata and protection writes, authorized signed-in browser inspection and separate external editing authority. Owner-specific provenance and approval must not be inferred from public visibility or a license label.
+
+
+## P17 continuation — revision reconciliation (2026-12-14)
+
+Saved ruleset 29398286 has zero required approving reviews and non-strict status checks, although PRs, thread resolution, validate, deletion/non-fast-forward protection and no bypass actors are configured. Owner must review and require an independent approval and up-to-date required checks as appropriate before activation and release. Branch-protection read returned 403; no settings write capability. Legacy workflow 449080472 remains active; disable and verify no in-flight writes before release.

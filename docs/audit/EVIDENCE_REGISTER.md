@@ -225,3 +225,8 @@ Bidi HTML Audit P15 [PR #11](https://github.com/SinanZo/bidi-html-audit/pull/11)
 All evidence is scoped to exact tested revision. Historical notes remain, not current deployment claims. No raw private security material or credentials added.
 
 Continuation browser gate completed: [run 49303187729](https://github.com/SinanZo/SinanZo/actions/runs/49303187729) on e79d8576d42a055243d5d0814ce263aeba6db16c passed all 42 observations, 84 PNG references, exact candidate SHA, theme selection, page overflow and public focus probes; [artifact 16760550123](https://github.com/SinanZo/SinanZo/actions/runs/49303187729/artifacts/16760550123). Governance-only revision 19962435 initially failed one new test because the ledger spelled zero rather than the expected numeric 0; substantive assertions and requirements unchanged, wording standardized and rerun required. No failed check suppressed.
+
+
+## P17 continuation — revision reconciliation (2026-12-14)
+
+Exact candidate 43bde173c4f116b0f0c667e74cac9649180892fc: [PR quality 49303818967](https://github.com/SinanZo/SinanZo/actions/runs/49303818967) and [read-only refresh 49303804252](https://github.com/SinanZo/SinanZo/actions/runs/49303804252) logs independently re-read: each 102 tests OK, 31 local references, five theme pairs; refresh validated nine public repositories and three snapshot outputs. Prior browser evidence is from e79d8576d42a055243d5d0814ce263aeba6db16c, not this exact candidate. New browser run must be verified separately. Main unchanged; active legacy workflow 449080472 and disabled ruleset 29398286 confirmed.
