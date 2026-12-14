@@ -144,3 +144,12 @@ No duplicate score deductions. Existing B01 and other blockers remain.
 | ERI-03 | Medium | G3 | Keep technical scorecards separate from the original portfolio rubric; label historical CI and unavailable execution accurately | Candidate implemented |
 
 No confidential details, sensitive paths, third-party project identifiers or raw alert records added.
+
+## P08 — Repository metadata and discoverability — 2026-12-14
+| ID | Priority | Controls | Finding / acceptance requirement | Status |
+|---|---|---|---|---|
+| MDI-01 | Medium | D1 | Primary profile description is relevant; missing homepage and curated topics require owner application and API read-back | BLOCKED |
+| MDI-02 | High | D2,D3 | Other project destinations, development status claims, licensing and publication rights require bounded verification before promotion | OPEN |
+| MDI-03 | Medium | D3,V3 | Custom repository social preview and actual pins not exposed by connector | BLOCKED |
+
+Project-specific review and before/proposed values delivered separately. No third-party sensitive findings published.

@@ -54,3 +54,6 @@ P06 CI correction: initial run 49179690109 caught a hero subtitle exceeding the 
 
 ## P07 — Public repository engineering review — 2026-12-14
 P07 sanitized audit governance appended to eight mutable master documents. Existing fourteen PRs preserved. No functional changes, other repository writes, workflow dispatch, production merge, visibility or hosting changes. Technical reports delivered privately; original criteria unchanged.
+
+## P08 — Repository metadata and discoverability — 2026-12-14
+P08 appended eight mutable master governance documents and added a public-safe primary metadata specification. Earlier fifteen draft PRs preserved. No live metadata or social previews modified, no external project changes, no production or hosting mutation. Original criteria unchanged.

@@ -118,3 +118,6 @@ B01 (I4/V3) remains OPEN pending actual photograph/metadata and GitHub visitor r
 
 ## P07 — Public repository engineering review — 2026-12-14
 B05 remains OPEN: technical source and CI evidence is available for several projects but rights, exact showcase selection and actual pins remain unverified. B01, B02, B03, B06 remain open; B04 closed within prior confirmed scope. No release authorization; retain 26 outstanding portfolio points.
+
+## P08 — Repository metadata and discoverability — 2026-12-14
+B06 remains OPEN: D1 requires actual primary homepage and topic configuration and API read-back. B02 remains OPEN: D2 requires all profile external destinations and identity consistency. B05 remains OPEN: D3 requires selected approved showcase metadata, rights and actual pins. All other P07 blockers unchanged.

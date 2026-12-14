@@ -127,3 +127,6 @@ An inactive ruleset does not earn S3 credit. Local temporary Git tests are not h
 
 ## P07 — Public repository engineering review — 2026-12-14
 **P07 candidate 74/100, live 52/100; final acceptance WITHHELD.** Individual technical scores are not portfolio acceptance. Bounded source and historical CI review completed; fresh builds, full dependency/history scanning, actual deployment mappings and rights remain incomplete. No external project modification authorized or performed. Original 25-control rubric retained; prior stack preserved.
+
+## P08 — Repository metadata and discoverability — 2026-12-14
+**P08 live 52/100, candidate 74/100; final acceptance WITHHELD.** Public metadata audit and proposed settings complete; actual metadata application, social previews, external destinations and pins remain unverified. No additional weighted credit. No renames, archive/delete actions, visibility, licensing, external hosting, production or metadata modifications.
