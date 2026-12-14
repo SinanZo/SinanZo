@@ -259,3 +259,25 @@ Other P05 ledger controls unchanged. **Live 52/100; candidate 78/100 (+4 V3), 22
 
 ## P14 — Professional discoverability — 2026-12-14
 Prior candidate 78/100, live 52/100 retained. D1 remains PARTIAL (2/4), D2 BLOCKED, D3 FAIL; proposed settings and source improvements do not satisfy actual metadata, external URL or pins gates. No duplicate points.
+
+
+## P17 — V4.0 authoritative P16/P17 ledger — 2026-12-14 UTC
+
+Live main 0cb2bce162ebb26be1c1987fe9f203e61e827386 remains unchanged; P16 12-category production baseline 45/100 remains authoritative. The legacy 25-control 52/78 scores are historical and not interchangeable. No points added for staged-only changes. Twelve P16 grouped findings remain open on live, zero closed on live, 55 points outstanding. This is not a count of every historical subfinding. Final release NO-GO; no 100/100 claim.
+
+| ID | Category | Max | Earned | Status | Evidence gap | Closure action | Dependency | Backlog |
+|---|---|---|---|---|---|---|---|---|
+| C01 | Personal branding and executive identity | 8 | 5 | PARTIAL | Public geographic metadata mismatch; unsupported founding claim | Correct account fields and publish the candidate's reconciled personal milestone; verify public read-back | OWNER / RELEASE | R01 |
+| C02 | Visual design and responsive rendering | 10 | 8 | PARTIAL | Legacy small-text readability and compact layout | Release compact theme system; verify actual released profile at all seven widths in both themes | RELEASE | R02 |
+| C03 | Profile README and information architecture | 8 | 4 | PARTIAL | Legacy README lacks native H1 and substantive Arabic profile | Publish tested H1, eight sections, RTL Arabic and descriptive links; confirm actual rendering | RELEASE | R03 |
+| C04 | Accessibility | 8 | 5 | PARTIAL | Graphic-only live statistics; limited keyboard and AT coverage | Release synchronized text equivalent; complete broader keyboard, zoom/reflow and applicable assistive-technology review | RELEASE / OWNER | R04 |
+| C05 | Repository presentation and metadata | 8 | 3 | PARTIAL | Three missing descriptions; eight without topics; metadata/pins incomplete | Approve exact showcase scope and apply relevant descriptions, topics, homepages and social preview; verify read-back and pins | OWNER / RIGHTS | R05 |
+| C06 | Repository engineering quality | 12 | 4 | PARTIAL | Exact-revision tests/builds incomplete for other projects | Approve scope and provenance; run applicable builds/tests in isolated nondeployment context; remedy confirmed findings | RIGHTS / ACCESS | R06 |
+| C07 | Documentation | 8 | 3 | PARTIAL | Reviewed developer and governance docs absent on main | Release verified profile documentation; validate setup, architecture and support of other approved projects | RELEASE / RIGHTS | R07 |
+| C08 | Portfolio evidence and case studies | 8 | 2 | PARTIAL | Profile cases staged; rights and reproducibility of other showcases incomplete | Release approved cases and resource link; obtain role, code/asset rights and exact-revision engineering evidence for additional showcases | RELEASE / RIGHTS | R08 |
+| C09 | CI/CD and automation | 8 | 3 | FAIL | Legacy direct-main publication and stale public snapshot | Suspend legacy workflow, enforce protection, release reviewed workflow; run read-only main refresh and separately authorized review-branch trial; verify actual statistics | OWNER / RELEASE | R09 |
+| C10 | Security and confidentiality | 12 | 3 | FAIL | Inactive production protections; incomplete independent clearance | Enable effective rules; verify enforcement, review scanning/account controls, rights/history and deployment scope privately; no external writes | OWNER / RIGHTS | R10 |
+| C11 | Discoverability | 5 | 2 | PARTIAL | Two external destinations unverified; indexing and reciprocal links not established | Verify exact destinations in normal browser, professional identity, approved metadata and authorized cross-links; record search evidence without ranking promises | OWNER / EXTERNAL AUTH | R11 |
+| C12 | Open-source readiness and maintainability | 5 | 3 | PARTIAL | Profile license undecided; P15 resource link staged and utility candidate unreleased | Verify provenance and licensing decision; review Bidi PR #11; separately authorize any release; no adoption claims | OWNER / RIGHTS / RELEASE | R12 |
+
+Total maximum 100; earned 45; remaining 55. Status is production disposition. Candidate implementation tests are evidence of readiness only; no separate complete candidate score assigned.

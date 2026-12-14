@@ -186,3 +186,25 @@ No other repository security findings published.
 | STI-01 | High | E1,E2,E3 | Unbounded failure behavior, duplicate inventory and missing profile distinction | Candidate implemented |
 | STI-02 | High | V1,V2,E2 | Sequential unvalidated writes and assertion-only validator | Candidate implemented; per-file atomic rollback, crash limitation documented |
 | STI-03 | Critical | S3,Q1 | Legacy direct-main refresh and inactive ruleset | OPEN; controlled release and hosted trial required |
+
+
+## P17 — V4.0 authoritative P16/P17 ledger — 2026-12-14 UTC
+
+Live main 0cb2bce162ebb26be1c1987fe9f203e61e827386 remains unchanged; P16 12-category production baseline 45/100 remains authoritative. The legacy 25-control 52/78 scores are historical and not interchangeable. No points added for staged-only changes. Twelve P16 grouped findings remain open on live, zero closed on live, 55 points outstanding. This is not a count of every historical subfinding. Final release NO-GO; no 100/100 claim.
+
+| ID | Criterion | Severity | Root cause / finding | Production state | Required closure |
+|---|---|---|---|---|---|
+| R01 | C01 | High | Public geographic metadata mismatch; unsupported founding claim | OPEN | Correct account fields and publish the candidate's reconciled personal milestone; verify public read-back |
+| R02 | C02 | Medium | Legacy small-text readability and compact layout | OPEN | Release compact theme system; verify actual released profile at all seven widths in both themes |
+| R03 | C03 | Medium | Legacy README lacks native H1 and substantive Arabic profile | OPEN | Publish tested H1, eight sections, RTL Arabic and descriptive links; confirm actual rendering |
+| R04 | C04 | High | Graphic-only live statistics; limited keyboard and AT coverage | OPEN | Release synchronized text equivalent; complete broader keyboard, zoom/reflow and applicable assistive-technology review |
+| R05 | C05 | Medium | Three missing descriptions; eight without topics; metadata/pins incomplete | OPEN | Approve exact showcase scope and apply relevant descriptions, topics, homepages and social preview; verify read-back and pins |
+| R06 | C06 | High | Exact-revision tests/builds incomplete for other projects | OPEN | Approve scope and provenance; run applicable builds/tests in isolated nondeployment context; remedy confirmed findings |
+| R07 | C07 | Medium | Reviewed developer and governance docs absent on main | OPEN | Release verified profile documentation; validate setup, architecture and support of other approved projects |
+| R08 | C08 | High | Profile cases staged; rights and reproducibility of other showcases incomplete | OPEN | Release approved cases and resource link; obtain role, code/asset rights and exact-revision engineering evidence for additional showcases |
+| R09 | C09 | Critical | Legacy direct-main publication and stale public snapshot | OPEN | Suspend legacy workflow, enforce protection, release reviewed workflow; run read-only main refresh and separately authorized review-branch trial; verify actual statistics |
+| R10 | C10 | Critical | Inactive production protections; incomplete independent clearance | OPEN | Enable effective rules; verify enforcement, review scanning/account controls, rights/history and deployment scope privately; no external writes |
+| R11 | C11 | Medium | Two external destinations unverified; indexing and reciprocal links not established | OPEN | Verify exact destinations in normal browser, professional identity, approved metadata and authorized cross-links; record search evidence without ranking promises |
+| R12 | C12 | Medium | Profile license undecided; P15 resource link staged and utility candidate unreleased | OPEN | Verify provenance and licensing decision; review Bidi PR #11; separately authorize any release; no adoption claims |
+
+Continuation: two candidate-level defects addressed: P17-S01 stale checkout/remote-main publication base; P17-V01 incomplete public rendering could pass collector-only job. Both regression-tested in 99-test suite; actual stricter browser workflow status in evidence register. No duplicate score deductions.

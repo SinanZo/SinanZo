@@ -136,3 +136,20 @@ B03 remains open: old live workflow direct-main, saved ruleset disabled at previ
 
 ## P13 — Accessibility and visual QA — 2026-12-14
 B01 remains OPEN for I4 (owner-side public location field correction and read-back); public photo/name/handle visually observed. V3 candidate author-content gate passes actual signed-out GitHub narrow/wide both-theme rendering; live old statistics image remains without native equivalent, and post-release profile verification is required. Signed-in visual verification not available. B02 remains open for two unverified external destinations; B03, B05, B06 unchanged; B04 closed within previously approved scope. Candidate 78/100; 22 remaining across I4 4, S3 4, Q3 4, D1 2, D2 4, D3 4. No settings edits or release.
+
+
+## P17 — V4.0 authoritative P16/P17 ledger — 2026-12-14 UTC
+
+Live main 0cb2bce162ebb26be1c1987fe9f203e61e827386 remains unchanged; P16 12-category production baseline 45/100 remains authoritative. The legacy 25-control 52/78 scores are historical and not interchangeable. No points added for staged-only changes. Twelve P16 grouped findings remain open on live, zero closed on live, 55 points outstanding. This is not a count of every historical subfinding. Final release NO-GO; no 100/100 claim.
+
+### Required owner and release gates (ordered)
+
+1. Open repository Actions, select legacy Refresh public profile statistics, and disable the workflow before transition; verify no active production-writing refresh remains. Do not run it for testing.
+2. Open Settings > Rules > Rulesets for main; enable the saved production protection only after reviewing its target, required pull request/review and validate check, no force pushes/deletions and minimal approved bypass policy. Verify effective enforcement through current API/UI, not saved configuration. If required review is unavailable, keep release blocked; do not bypass.
+3. Approve exact combined diff of [PR #24](https://github.com/SinanZo/SinanZo/pull/24) against current main, including public content, disclosures and deployment boundary. Require exact final CI; no automatic merge, no deletion of historical branches. Only the owner-authorized reviewed PR route may publish. P12 #20 is selected; #21 alternative and all historical drafts preserved; do not merge the old stack again.
+4. After approved release, verify actual main SHA, rendered signed-out profile and available authenticated/AT experience; explicitly approve protected hosted refresh/review-branch trial; verify current counts and all three snapshot files. Re-enable the reviewed workflow only after safe source is live and protection verified.
+5. Account profile: use https://github.com/settings/profile to set geographic location Amman, Jordan and verify display name/company/website/approved social URL; do not replace photo. Repository About gear: apply proposed relevant description, homepage and curated topics from [discovery plan](../PROFESSIONAL_DISCOVERY.md); read back metadata, inspect social preview and owner-approved pins.
+6. Approve exact other repository scope, rights/attribution and license decision privately, verify security settings/alerts/history and deployment mappings read-only. No external hosting/DNS changes. Resolve exact LinkedIn and SooqTafahom links in normal browser; external edits only under separate authority.
+7. Independently recalculate the unchanged 100-point model from actual released evidence, including all unresolved engineering and accessibility checks. No final GO until all mandatory criteria pass.
+
+Remaining capability boundary: connector lacks repository/account metadata and protection writes, authorized signed-in browser inspection and separate external editing authority. Owner-specific provenance and approval must not be inferred from public visibility or a license label.

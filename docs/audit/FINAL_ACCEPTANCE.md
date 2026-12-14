@@ -145,3 +145,10 @@ An inactive ruleset does not earn S3 credit. Local temporary Git tests are not h
 
 ## P13 — Accessibility and visual QA — 2026-12-14
 **P13 candidate 78/100; live 52/100; final acceptance WITHHELD.** V3 candidate +4 on actual signed-out GitHub rendering of exact candidate README across all seven widths and both themes, no clipped SVG text or page horizontal overflow, native text equivalents. Live profile independently inspected, but legacy statistics image not yet replaced; no main release. I4 FAIL: public photo observed; metadata inconsistency requires owner-side correction. Authenticated profile, assistive technology, exact external destinations and post-release verification outstanding. Original rubric retained, no extra points for source/CI or gallery alone. See [P13 visual QA](../VISUAL_QA.md) and VQ01–VQ05 in evidence register. Other nonpassing controls unchanged; 22 points remain.
+
+
+## P17 — V4.0 authoritative P16/P17 ledger — 2026-12-14 UTC
+
+Live main 0cb2bce162ebb26be1c1987fe9f203e61e827386 remains unchanged; P16 12-category production baseline 45/100 remains authoritative. The legacy 25-control 52/78 scores are historical and not interchangeable. No points added for staged-only changes. Twelve P16 grouped findings remain open on live, zero closed on live, 55 points outstanding. This is not a count of every historical subfinding. Final release NO-GO; no 100/100 claim.
+
+**NO-GO.** Consolidated candidate draft [PR #24](https://github.com/SinanZo/SinanZo/pull/24); previous P16 audit harness and all historical PRs preserved. Actual protection and legacy production workflow remain unresolved. Review [backlog](REMEDIATION_BACKLOG.md), [blocker register](BLOCKER_REGISTER.md), and [evidence](EVIDENCE_REGISTER.md). Candidate tests and hosted read-only generation are verified but do not establish production release, authenticated accessibility, complete security assurance or rights. Final governance-revision CI is required; no automatic release.

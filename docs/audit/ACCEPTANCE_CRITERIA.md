@@ -34,3 +34,25 @@ Every control is mandatory unless an owner-approved applicability decision is re
 | **Total** | **100** | |
 
 A final 100/100 requires all applicable controls PASS, no mandatory open blockers or failures, and revalidation against the actual final revision. No test success may be inferred from workflow existence alone. Distinguish historical and new execution. Preserve privacy and obtain approval before sensitive operations.
+
+
+## P17 — V4.0 authoritative P16/P17 ledger — 2026-12-14 UTC
+
+The owner's P16 12-category model supersedes historical 25-control scoring for the final V4.0 release. Maximums are fixed; no new popularity targets or weight changes. PASS requires verified full category scope, PARTIAL reflects verified subcriteria, FAIL is an observed unmet mandatory gate, BLOCKED denotes unavailable evidence/authority. Unverified criteria receive no full points. No final GO from staged-only evidence.
+
+| ID | Criterion | Max | Required evidence for closure |
+|---|---|---|---|
+| C01 | Personal branding and executive identity | 8 | Correct account fields and publish the candidate's reconciled personal milestone; verify public read-back |
+| C02 | Visual design and responsive rendering | 10 | Release compact theme system; verify actual released profile at all seven widths in both themes |
+| C03 | Profile README and information architecture | 8 | Publish tested H1, eight sections, RTL Arabic and descriptive links; confirm actual rendering |
+| C04 | Accessibility | 8 | Release synchronized text equivalent; complete broader keyboard, zoom/reflow and applicable assistive-technology review |
+| C05 | Repository presentation and metadata | 8 | Approve exact showcase scope and apply relevant descriptions, topics, homepages and social preview; verify read-back and pins |
+| C06 | Repository engineering quality | 12 | Approve scope and provenance; run applicable builds/tests in isolated nondeployment context; remedy confirmed findings |
+| C07 | Documentation | 8 | Release verified profile documentation; validate setup, architecture and support of other approved projects |
+| C08 | Portfolio evidence and case studies | 8 | Release approved cases and resource link; obtain role, code/asset rights and exact-revision engineering evidence for additional showcases |
+| C09 | CI/CD and automation | 8 | Suspend legacy workflow, enforce protection, release reviewed workflow; run read-only main refresh and separately authorized review-branch trial; verify actual statistics |
+| C10 | Security and confidentiality | 12 | Enable effective rules; verify enforcement, review scanning/account controls, rights/history and deployment scope privately; no external writes |
+| C11 | Discoverability | 5 | Verify exact destinations in normal browser, professional identity, approved metadata and authorized cross-links; record search evidence without ranking promises |
+| C12 | Open-source readiness and maintainability | 5 | Verify provenance and licensing decision; review Bidi PR #11; separately authorize any release; no adoption claims |
+
+Total 100. Historical accepted controls remain evidence, not a substitute for the new rubric. Final scoring uses actual verified released state.

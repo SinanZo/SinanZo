@@ -69,3 +69,11 @@ P11 updates two profile workflows, five new source-policy regression checks, mai
 
 ## P12 — Statistics reliability — 2026-12-14
 P12 updates generator, validator, statistics fixtures, two dated cards, quality/refresh workflows, documentation and eight append-only governance records. Prior nineteen drafts preserved. No credentials, external dependencies, direct main push or hosted dispatch.
+
+
+## P17 — V4.0 authoritative P16/P17 ledger — 2026-12-14 UTC
+
+- P17: consolidated reviewed candidate against main, P12 #20 selected; prior draft stack preserved.
+- P17: visibility filter, deadline guard, explicit Python version gates, hosted read-only refresh trial, visual QA branch coverage and Bidi resource integration.
+- Continuation: event-SHA and remote-main publication checks; strict browser artifact/matrix gate; nine new regression cases (99 total before governance tests).
+- P16 12-category ledger restored across nine governance files; prior historical 25-control model preserved. No production release, new license or external hosting changes.
