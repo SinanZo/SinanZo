@@ -240,3 +240,8 @@ At parent 6cbeb9239e41b9e02d128e663d4e4fab3dbfc2fb all four P17 workflows succee
 ## P19 — CI/CD and statistics closure (2026-12-14)
 
 Parent baf8c4dbe890370b823c28eddb25fc4a6a3cca7b: all four P18 workflows completed successfully, including visual run 49314510068; prior 105-test logs retained. Current GitHub read-back: ruleset 29398286 active, main protected, strict validate required, zero approving reviews, no bypass actors; legacy workflow 449080472 disabled_manually. Nine public repositories returned by current inventory, matching previous hosted public count; no new hosted production trial. Candidate check runs include successful validate, refresh-trial and browser. Exact new revision checks pending.
+
+
+## P13 revalidation — 2026-12-15
+
+VQ06: independently retrieved exact candidate 566a8604ccc2202f954cb2e50050453f93840f42 [browser run 49320820618](https://github.com/SinanZo/SinanZo/actions/runs/49320820618), job 151763286256, all required steps successful. Actual logs confirm 42 browser cases, 84 screenshot files, exact revision, theme and public focus probes. [Artifact 16772295636](https://github.com/SinanZo/SinanZo/actions/runs/49320820618/artifacts/16772295636) present, 22,639,590 bytes, unexpired at inspection. Screenshot pixels not independently re-inspected in this revalidation; local Chromium cannot resolve GitHub. Authenticated and full assistive-technology tests unavailable. Jawareer services/marketplace and GitHub HTTP 200; LinkedIn 999 and SooqTafahom transport error remain unverified. No new production acceptance or code change.
