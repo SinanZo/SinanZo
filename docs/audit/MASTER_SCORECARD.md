@@ -256,3 +256,6 @@ Retain original 25-control rubric and prior live 52/100, candidate 74/100. V1/V2
 | D2 | BLOCKED | 0/4 | BLOCKED | 0/4 | VQ04 — two exact external destinations still unverified |
 
 Other P05 ledger controls unchanged. **Live 52/100; candidate 78/100 (+4 V3), 22 remaining.** Candidate counts: 19 PASS, 1 PARTIAL, 2 BLOCKED (Q3,D2), 3 FAIL (I4,S3,D3). V3 scope is author-owned content usability on the actual rendered GitHub candidate README; authenticated view and approved post-release live profile verification remain outstanding. Not a WCAG conformance or production release claim. I4 has an observed defect, not a missing photograph. No separate points for screenshot quantity, local gallery, existing V1/V2 or previous CI.
+
+## P14 — Professional discoverability — 2026-12-14
+Prior candidate 78/100, live 52/100 retained. D1 remains PARTIAL (2/4), D2 BLOCKED, D3 FAIL; proposed settings and source improvements do not satisfy actual metadata, external URL or pins gates. No duplicate points.

@@ -57,3 +57,7 @@ The dated card must be revalidated before release. Hosted protected publication,
 ## Public source and attribution
 
 [Repository](https://github.com/SinanZo/SinanZo) · [Architecture](../../ARCHITECTURE.md) · [Testing](../../TESTING.md) · [Security](../../../SECURITY.md). This is a maintained public portfolio demonstration; the repository has no standalone open-source license. Publication of these case-study facts is not a grant of redistribution rights or a claim that all contributions were performed by one person.
+
+## Related engineering evidence
+
+Return to the [engineering portfolio index](../../ENGINEERING_PORTFOLIO.md) or [SinanZo profile](../../../README.md). Both case studies document the same approved profile repository, not commercial deployment or rights to other projects.

@@ -206,3 +206,7 @@ Sources and exact field values in [executive profile specification](../portfolio
 | VQ05 | Revision-matched CI | [Push 49235867422](https://github.com/SinanZo/SinanZo/actions/runs/49235867422) and [PR 49235876496](https://github.com/SinanZo/SinanZo/actions/runs/49235876496) each 88 tests OK, 31 local references and five theme pairs, optimized-mode validator passed. | No live refresh or release. |
 
 See [visual QA](../VISUAL_QA.md). No raw account screenshots committed; evidence archive contains signed-out public pages and candidate source only.
+
+## P14 — Professional discoverability — 2026-12-14
+- Public repository metadata: 9 repositories, 6 descriptions, 1 with topics, 4 homepages; profile homepage/topics empty. Connector lacks settings mutation operation; no metadata changes claimed.
+- [Discovery plan](../PROFESSIONAL_DISCOVERY.md): natural identity and skill wording, case-study backlinks, proposed settings; exact GitHub indexing not established by sampled public search. LinkedIn identity corroborated by indexed public page, not direct endpoint availability. No external edits or ranking claims.

@@ -1,6 +1,6 @@
-# Engineering portfolio — reproducible evidence
+# Sinan Zuaiter (SinanZo) — Engineering portfolio and reproducible evidence
 
-This is an engineering case study of this public profile repository, not a claim of work performed for any client or employer. Other projects are not selected for public promotion until their rights, security and quality evidence are confirmed.
+This is the engineering evidence index for [Sinan Zuaiter (SinanZo)](../README.md), Founder & CEO of Jawareer in Amman, Jordan. It documents this public profile repository, not a claim of work performed for any client or employer. Other projects are not selected for public promotion until their rights, security and quality evidence are confirmed.
 
 ## Selected demonstration: public GitHub profile automation
 
@@ -41,7 +41,7 @@ python3 -m unittest discover -s tests -v
 
 The offline suite checks data filtering, empty input, pagination, escaping, invalid responses, profile accessibility source rules, navigation, theme mapping and unresolved claim regressions. It also checks the engineering evidence document and workflow boundaries. The normal quality workflow runs these commands automatically on pushes and pull requests.
 
-Optional online refresh: `python3 scripts/update_public_stats.py` uses the public GitHub REST API and updates the local generated SVGs. Review the diff and publish only through an owner-reviewed PR. This is not required for the offline tests.
+Optional online refresh: `python3 scripts/update_public_stats.py` uses the public GitHub REST API and updates the local SVGs and matching dated Markdown summary. Review the diff and publish only through an owner-reviewed PR. This is not required for the offline tests.
 
 ### Verification and limitations
 
