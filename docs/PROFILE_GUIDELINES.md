@@ -55,3 +55,7 @@
 ## P09 — Developer documentation
 
 Current candidate uses five theme pairs and a standard-library Python pipeline. Follow [setup](SETUP.md), [architecture](ARCHITECTURE.md), [testing](TESTING.md) and [publication boundaries](DEPLOYMENT.md). The historical sections above are retained as phase records; current configuration is defined by actual source and workflows. No runtime environment file or application build is required. See [candidate changelog](../CHANGELOG.md) for user-facing changes.
+
+## P11 — CI/CD maintenance
+
+Follow [CI/CD assurance](CI_CD.md). The validate check name and all push/PR triggers are preserved; superseded quality runs are cancelled within the same event/ref group. Refresh remains serialized and the full regression suite now validates generated output before artifact or review-branch publication. No hosted refresh or production release is authorized by these changes.

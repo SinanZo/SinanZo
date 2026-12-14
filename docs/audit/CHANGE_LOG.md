@@ -63,3 +63,6 @@ P09 created six new public-safe documentation pages, revised README and four exi
 
 ## P10 — Engineering portfolio and flagship evidence — 2026-12-14
 P10 adds two case-study documents, original reference project roadmap, README/index links, expanded documentation checks and case-study regression tests. Eight master governance records appended. Prior seventeen draft PRs preserved; no new repository, license, external project promotion, pin, settings, production or hosting change.
+
+## P11 — CI/CD and GitHub Actions assurance — 2026-12-14
+P11 updates two profile workflows, five new source-policy regression checks, maintained CI guide and three guide references, extends documentation link coverage and appends eight governance records. No workflow removal, new action dependency, lockfile invention, production push, external deployment, settings or hosted dispatch. Preserve previous eighteen PRs.

@@ -137,3 +137,6 @@ P1: review and approve this candidate documentation, revalidate complete release
 
 ## P10 — Engineering portfolio and flagship evidence — 2026-12-14
 P1: obtain exact project-specific ownership, attribution and disclosure authorization before promoting additional work. P1: validate selected metadata, actual pins and source/CI evidence in the profile interface; do not fill all slots with unapproved projects. P2: implement a substantive independent reference project only after scope and rights review, with real tests and documentation. P1: maintain controlled release and actual GitHub rendering gates.
+
+## P11 — CI/CD and GitHub Actions assurance — 2026-12-14
+P0: revalidate the complete release stack, replace legacy direct-main refresh through approved release, then verify effective protection and separately authorized hosted refresh. P1: review matching CI and required validate check for exact revision; review bounded Dependabot action updates after release. P2: review exact runtime/toolchain pinning if reproducibility scope expands; no new paid services. Additional project CI changes require repository-specific authority.

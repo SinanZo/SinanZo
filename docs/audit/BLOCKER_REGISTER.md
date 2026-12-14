@@ -127,3 +127,6 @@ B05 remains open: no additional project rights or showcase authorization inferre
 
 ## P10 — Engineering portfolio and flagship evidence — 2026-12-14
 B05 remains OPEN — additional project-specific rights, role/attribution, technical evidence, approved selection, metadata and actual pins. B01 remains open for actual rendering and public photograph; no new screenshot clearance inferred. Other blockers unchanged. Candidate 74/100, remaining 26 points.
+
+## P11 — CI/CD and GitHub Actions assurance — 2026-12-14
+B03 remains OPEN: old main refresh retains direct publication and saved ruleset disabled. Revised refresh source is reviewed but no hosted main trial run. B05 remains open for additional project scope; all other P10 blockers unchanged. No new points.
