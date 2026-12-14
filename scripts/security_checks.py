@@ -47,8 +47,8 @@ def sensitive_filename(path):
         return False
     return (
         name == ".env" or name.startswith(".env.")
-        or name.endswith((".pem", ".p12", ".pfx", ".key", ".jks"))
-        or name in {"id_rsa", "id_ed25519", "credentials.json", "secrets.json"}
+        or name.endswith((".pem", ".p12", ".pfx", ".key", ".jks", ".keystore", ".ppk", ".kdbx"))
+        or name in {"id_rsa", "id_ed25519", "id_dsa", "id_ecdsa", "credentials.json", "secrets.json"}
     )
 
 
@@ -60,3 +60,12 @@ def tracked_sensitive_count(root):
     )
     return sum(sensitive_filename(p.decode("utf-8", errors="surrogateescape"))
                for p in result.stdout.split(b"\0") if p)
+
+
+def tracked_symlink_count(root):
+    """Reject tracked symlinks in this static portfolio; report only a count."""
+    result = subprocess.run(
+        ["git", "ls-files", "--stage", "-z"], cwd=root, capture_output=True,
+        check=True, timeout=15,
+    )
+    return sum(entry.startswith(b"120000 ") for entry in result.stdout.split(b"\0"))

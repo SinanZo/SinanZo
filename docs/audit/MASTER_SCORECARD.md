@@ -281,3 +281,8 @@ Live main 0cb2bce162ebb26be1c1987fe9f203e61e827386 remains unchanged; P16 12-cat
 | C12 | Open-source readiness and maintainability | 5 | 3 | PARTIAL | Profile license undecided; P15 resource link staged and utility candidate unreleased | Verify provenance and licensing decision; review Bidi PR #11; separately authorize any release; no adoption claims | OWNER / RIGHTS / RELEASE | R12 |
 
 Total maximum 100; earned 45; remaining 55. Status is production disposition. Candidate implementation tests are evidence of readiness only; no separate complete candidate score assigned.
+
+
+## P18 — Security and confidentiality revalidation (2026-12-14)
+
+C10 retains 3/12 production points; R10 open, 9 points outstanding. Production total 45/100; no weight change or staged credit.

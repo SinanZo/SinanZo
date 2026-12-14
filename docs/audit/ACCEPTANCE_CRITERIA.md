@@ -56,3 +56,8 @@ The owner's P16 12-category model supersedes historical 25-control scoring for t
 | C12 | Open-source readiness and maintainability | 5 | Verify provenance and licensing decision; review Bidi PR #11; separately authorize any release; no adoption claims |
 
 Total 100. Historical accepted controls remain evidence, not a substitute for the new rubric. Final scoring uses actual verified released state.
+
+
+## P18 — Security and confidentiality revalidation (2026-12-14)
+
+P18 retains C10 requirements and original weights. Filename and symlink checks are supplemental only; never substitute for effective protection, platform scanning, private account evidence, provenance or deployment review.

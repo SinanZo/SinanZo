@@ -213,3 +213,8 @@ Continuation: two candidate-level defects addressed: P17-S01 stale checkout/remo
 ## P17 continuation — revision reconciliation (2026-12-14)
 
 P17-V02 (candidate evidence gap): visual workflow path filter omitted docs/audit changes, so governance-only candidate revisions skipped exact-SHA browser collection. Add docs/audit/** to trigger paths; hosted browser verification pending on resulting revision. R09/R10 remain open; no production points awarded.
+
+
+## P18 — Security and confidentiality revalidation (2026-12-14)
+
+R10 remains OPEN. Effective protection and restricted security/provenance evidence remain incomplete. Candidate tracked-file hygiene strengthened; no claim of a completed content or history scan. No sensitive findings or raw evidence published.

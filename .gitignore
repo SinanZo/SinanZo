@@ -9,8 +9,13 @@
 *.p12
 *.pfx
 *.jks
+*.keystore
+*.ppk
+*.kdbx
 id_rsa
 id_ed25519
+id_dsa
+id_ecdsa
 credentials.json
 secrets.json
 

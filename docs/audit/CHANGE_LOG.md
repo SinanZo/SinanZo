@@ -82,3 +82,8 @@ P12 updates generator, validator, statistics fixtures, two dated cards, quality/
 ## P17 continuation — revision reconciliation (2026-12-14)
 
 Added audit-document changes to visual QA push paths so a governance-only candidate revision cannot silently skip exact-revision browser evidence. Reconciled historical candidate CI logs and current release blockers. No score or weights changed.
+
+
+## P18 — Security and confidentiality revalidation (2026-12-14)
+
+P18: extended offline tracked-file hygiene and regression tests; reconciled security gates across governance records. No production, settings, license, external service or rights change.

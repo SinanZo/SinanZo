@@ -157,3 +157,8 @@ Live main 0cb2bce162ebb26be1c1987fe9f203e61e827386 remains unchanged; P16 12-cat
 ## P17 continuation — revision reconciliation (2026-12-14)
 
 NO-GO remains: 45/100 production, 55 outstanding. Historical candidate 102-test logs verified; visual QA must run at the updated candidate revision. Active legacy refresh, disabled ruleset, zero required approving reviews and non-strict required checks remain owner-side gates. No merge authorization.
+
+
+## P18 — Security and confidentiality revalidation (2026-12-14)
+
+P18 disposition NO-GO. Production 45/100; C10 3/12, R10 OPEN. Candidate source hygiene implementation awaits exact-revision checks. No release authorization or complete security assurance.

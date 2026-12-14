@@ -175,3 +175,8 @@ Total 55. Prioritize R09/R10, then controlled release and remaining ownership/ac
 5. Account profile: use https://github.com/settings/profile to set geographic location Amman, Jordan and verify display name/company/website/approved social URL; do not replace photo. Repository About gear: apply proposed relevant description, homepage and curated topics from [discovery plan](../PROFESSIONAL_DISCOVERY.md); read back metadata, inspect social preview and owner-approved pins.
 6. Approve exact other repository scope, rights/attribution and license decision privately, verify security settings/alerts/history and deployment mappings read-only. No external hosting/DNS changes. Resolve exact LinkedIn and SooqTafahom links in normal browser; external edits only under separate authority.
 7. Independently recalculate the unchanged 100-point model from actual released evidence, including all unresolved engineering and accessibility checks. No final GO until all mandatory criteria pass.
+
+
+## P18 — Security and confidentiality revalidation (2026-12-14)
+
+R10: owner verifies effective default branch rules, restricted security settings and applicable alerts, account protections, deployment mapping and approved asset/history provenance privately. Verify exact candidate tests before any separately authorized release. Other repository settings and publication unchanged.

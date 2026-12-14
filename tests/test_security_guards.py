@@ -1,12 +1,13 @@
 """Offline security guard tests; synthetic fixtures only, no secret values."""
 import subprocess
+import tempfile
 import sys
 import unittest
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(ROOT / "scripts"))
-from security_checks import sensitive_filename, tracked_sensitive_count, validate_static_svg
+from security_checks import sensitive_filename, tracked_sensitive_count, tracked_symlink_count, validate_static_svg
 
 
 def svg(body):
@@ -52,6 +53,28 @@ class SecurityGuardTests(unittest.TestCase):
             self.skipTest("Requires a Git checkout for tracked-path validation")
         self.assertEqual(tracked_sensitive_count(ROOT), 0,
                          "Tracked sensitive-filename indicator; inspect privately")
+
+    def test_extended_filename_hygiene(self):
+        for name in ("fixture.keystore", "fixture.ppk", "fixture.kdbx", "id_dsa", "id_ecdsa"):
+            self.assertTrue(sensitive_filename(name))
+        self.assertFalse(sensitive_filename("fixture.pub"))
+
+    def test_no_tracked_symlinks(self):
+        if not (ROOT / ".git").exists():
+            self.skipTest("Requires a Git checkout for tracked-path validation")
+        self.assertEqual(tracked_symlink_count(ROOT), 0,
+                         "Tracked symlink indicator; inspect privately")
+
+    def test_symlink_index_detection(self):
+        with tempfile.TemporaryDirectory() as directory:
+            def git(*args, data=None):
+                return subprocess.run(["git", *args], cwd=directory, input=data,
+                                      capture_output=True, check=True).stdout
+            git("init", "-q")
+            self.assertEqual(tracked_symlink_count(directory), 0)
+            blob = git("hash-object", "-w", "--stdin", data=b"synthetic-target").strip().decode()
+            git("update-index", "--add", "--cacheinfo", f"120000,{blob},fixture-link")
+            self.assertEqual(tracked_symlink_count(directory), 1)
 
     def test_refresh_is_main_only_and_pins_checkout(self):
         quality = (ROOT / ".github/workflows/profile-quality.yml").read_text()

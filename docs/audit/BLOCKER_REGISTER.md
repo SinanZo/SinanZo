@@ -158,3 +158,8 @@ Remaining capability boundary: connector lacks repository/account metadata and p
 ## P17 continuation — revision reconciliation (2026-12-14)
 
 Saved ruleset 29398286 has zero required approving reviews and non-strict status checks, although PRs, thread resolution, validate, deletion/non-fast-forward protection and no bypass actors are configured. Owner must review and require an independent approval and up-to-date required checks as appropriate before activation and release. Branch-protection read returned 403; no settings write capability. Legacy workflow 449080472 remains active; disable and verify no in-flight writes before release.
+
+
+## P18 — Security and confidentiality revalidation (2026-12-14)
+
+R10 owner action: review the existing production ruleset, require appropriate independent review and strict required checks, activate and verify effective protection without bypass; suspend legacy direct-write refresh before release transition. Verify Actions default permissions, applicable alert/scanning and private reporting settings, account protections, history/asset rights and deployment mapping privately. Connector administrative endpoints unavailable. No settings changes performed.
