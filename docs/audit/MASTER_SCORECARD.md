@@ -233,3 +233,6 @@ Original P05 ledger retained, live 52/100, candidate 74/100. D1 remains PARTIAL 
 
 ## P09 — Professional repository documentation — 2026-12-14
 Original portfolio ledger retained: live 52/100, candidate 74/100. No extra portfolio points for documentation already covered by accepted controls; Q3/D3 rights and selection gates remain open. P07 individual profile main technical score remains 55.3/100 (52.5/95). Documentation control was 2.5/5 on main; staged candidate meets the documentation-specific 5/5 target subject to final tests. Holding all other P07 control values fixed produces a documentation-only comparison of 55/95 = 57.9/100, not a full candidate technical rescore or a live score change. Other project technical scores not reassessed.
+
+## P10 — Engineering portfolio and flagship evidence — 2026-12-14
+Original 25-control ledger retained: live 52/100, candidate 74/100. Existing E4/Q1/Q2 evidence strengthened without duplicate points. Q3 remains BLOCKED pending additional owner-approved showcase scope and reproducible evidence; D3 remains unaccepted pending approved metadata and actual pins. Two case studies describe one already-approved repository, not two newly accepted projects. I4/V3/D1/D2/S3 unchanged. No technical score inflation or repository count change.

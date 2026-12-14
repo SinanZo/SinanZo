@@ -9,7 +9,10 @@ ROOT = Path(__file__).resolve().parents[1]
 PAGES = ("README.md", "CONTRIBUTING.md", "SECURITY.md", "SUPPORT.md",
          "CHANGELOG.md", "docs/ARCHITECTURE.md", "docs/SETUP.md",
          "docs/TESTING.md", "docs/DEPLOYMENT.md",
-         "docs/PROFILE_GUIDELINES.md", "docs/ENGINEERING_PORTFOLIO.md")
+         "docs/PROFILE_GUIDELINES.md", "docs/ENGINEERING_PORTFOLIO.md",
+         "docs/portfolio/case-studies/PROFILE_AUTOMATION.md",
+         "docs/portfolio/case-studies/ACCESSIBLE_SVG.md",
+         "docs/portfolio/REFERENCE_PROJECTS.md")
 COMMANDS = ("python3 scripts/validate_profile.py",
             "python3 -m unittest discover -s tests -v")
 

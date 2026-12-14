@@ -164,3 +164,12 @@ Sources and exact field values in [executive profile specification](../portfolio
 | DC04 | Prior engineering baseline | P07 profile documentation control 2.5/5 on live; candidate documentation-only comparison 5/5 if tests pass | Other controls not rescored; no score transferred to portfolio rubric |
 | DC05 | Authorization boundary | Additional projects remain subject to exact rights and showcase approval; Bidi auditor existing docs and package metadata inspected read-only | No additional repository modification or new license |
 
+## P10 — Engineering portfolio and flagship evidence — 2026-12-14
+| ID | Evidence class | Observation | Limit |
+|---|---|---|---|
+| PF01 | Direct public metadata | Nine public owned non-fork repositories; inspected default branch revisions compared with prior audit | Ownership metadata is not IP approval |
+| PF02 | Direct source + historical CI | Approved profile generator, security, design, workflows and tests inspected; P09 exact revision push and PR CI passed 64 tests | No new hosted refresh or release |
+| PF03 | Direct tree inventory | Reviewed P09 ten SVGs, five pairs, 9,004 bytes total, maximum 1,256 bytes | Raw file sizes, not live network measurements |
+| PF04 | Candidate documentation | Two case studies, README/index integration and six independent reference project proposals; local references and evidence contracts tested | No new repositories, no additional disclosure approval; final CI recorded on PR |
+| PF05 | Capability boundary | No pin-edit or independent actual pin-rendering operation available | Manual approved pin selection and public read-back required |
+

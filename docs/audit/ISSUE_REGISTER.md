@@ -160,3 +160,12 @@ Project-specific review and before/proposed values delivered separately. No thir
 | DOCI-01 | Medium | Developer documentation distributed across prior guides | Clear setup, architecture, testing, support and candidate publication boundaries; local references and commands checked | Candidate implemented |
 | DOCI-02 | High | Other project documentation updates require approved scope and ownership review | Exact rights-cleared project list and source-verified instructions | BLOCKED |
 | DOCI-03 | Medium | Actual production installation/rendering and external destinations not proven by offline docs tests | Revision-matched execution and approved live verification | OPEN |
+
+## P10 — Engineering portfolio and flagship evidence — 2026-12-14
+| ID | Priority | Controls | Finding / acceptance requirement | Status |
+|---|---|---|---|---|
+| PEI-01 | Medium | E4,Q3 | Approved profile evidence now organized into two distinct technical case studies with bounded claims | Candidate implemented |
+| PEI-02 | High | Q3,D3 | Additional repository rights, original contribution, technical readiness and selected showcase scope require approval | BLOCKED |
+| PEI-03 | Medium | D3,V3 | Actual pins, metadata and publication-cleared GitHub screenshots unavailable | BLOCKED |
+
+No project-specific sensitive findings disclosed. Reference project ideas are not implementations.

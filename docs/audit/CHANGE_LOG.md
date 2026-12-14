@@ -60,3 +60,6 @@ P08 appended eight mutable master governance documents and added a public-safe p
 
 ## P09 — Professional repository documentation — 2026-12-14
 P09 created six new public-safe documentation pages, revised README and four existing guidance documents, added four documentation regression checks, extended existing fixture and appended eight mutable governance documents. Prior sixteen drafts preserved; original acceptance criteria unchanged. No functional scripts, workflows, settings, licenses, hosting, production or other repositories changed.
+
+## P10 — Engineering portfolio and flagship evidence — 2026-12-14
+P10 adds two case-study documents, original reference project roadmap, README/index links, expanded documentation checks and case-study regression tests. Eight master governance records appended. Prior seventeen draft PRs preserved; no new repository, license, external project promotion, pin, settings, production or hosting change.

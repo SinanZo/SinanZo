@@ -47,6 +47,13 @@ Optional online refresh: `python3 scripts/update_public_stats.py` uses the publi
 
 Inspect the [public workflow history](https://github.com/SinanZo/SinanZo/actions) for exact revision-specific results. A successful test run does not establish live GitHub rendering, account security, external deployment status, legal publication rights or code quality in other repositories.
 
+## Detailed case studies
+
+- [Privacy-conscious profile automation](portfolio/case-studies/PROFILE_AUTOMATION.md): public data filtering, static output, reproducibility and guarded review publication.
+- [Accessible bilingual visual engineering](portfolio/case-studies/ACCESSIBLE_SVG.md): local design tokens, theme parity, asset budgets and accessibility verification limits.
+
+Both case studies concern the same approved repository; neither implies an additional approved commercial project. Original reference projects remain [proposals](portfolio/REFERENCE_PROJECTS.md), not implemented products.
+
 ## Portfolio selection policy
 
 The profile automation is the only currently selected public demonstration. Further candidate projects require explicit owner approval of the showcase selection and confirmation that code, branding, datasets and other assets may be presented publicly. A public GitHub listing or a software license alone does not prove those rights.

@@ -134,3 +134,6 @@ P1: apply the approved primary profile fields in [the metadata specification](..
 
 ## P09 — Professional repository documentation — 2026-12-14
 P1: review and approve this candidate documentation, revalidate complete release stack and verify actual production revision separately. P1: confirm exact additional project scope and rights before repository-specific documentation branches. Preserve existing licenses and do not add unnecessary environment files or fictional build steps. P2: inspect external link destinations and actual GitHub rendering after authorized release.
+
+## P10 — Engineering portfolio and flagship evidence — 2026-12-14
+P1: obtain exact project-specific ownership, attribution and disclosure authorization before promoting additional work. P1: validate selected metadata, actual pins and source/CI evidence in the profile interface; do not fill all slots with unapproved projects. P2: implement a substantive independent reference project only after scope and rights review, with real tests and documentation. P1: maintain controlled release and actual GitHub rendering gates.

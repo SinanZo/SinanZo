@@ -124,3 +124,6 @@ B06 remains OPEN: D1 requires actual primary homepage and topic configuration an
 
 ## P09 — Professional repository documentation — 2026-12-14
 B05 remains open: no additional project rights or showcase authorization inferred. B01/B02/B03/B06 remain open; B04 closed within previously confirmed scope. P09 does not change production readiness or any portfolio score.
+
+## P10 — Engineering portfolio and flagship evidence — 2026-12-14
+B05 remains OPEN — additional project-specific rights, role/attribution, technical evidence, approved selection, metadata and actual pins. B01 remains open for actual rendering and public photograph; no new screenshot clearance inferred. Other blockers unchanged. Candidate 74/100, remaining 26 points.
