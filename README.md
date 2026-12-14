@@ -63,6 +63,10 @@ python3 scripts/validate_profile.py
 python3 -m unittest discover -s tests -v
 ```
 
+**Developer guide:** [Architecture](./docs/ARCHITECTURE.md) · [Setup](./docs/SETUP.md) · [Testing](./docs/TESTING.md) · [Publication](./docs/DEPLOYMENT.md)
+
+The candidate uses Python 3.10+ and Git, with no runtime packages, environment file or application build. It is maintained in reviewed drafts; hosted publication and live visitor verification remain separate gates.
+
 The profile repository is the selected public demonstration. Further case studies require ownership, disclosure and technical evidence review. Proposed automation is not a claim of completed production deployment.
 
 ## 04 — Core Capabilities
@@ -100,7 +104,7 @@ Areas of technical focus; individual project experience is documented through ap
 
 This profile repository documents its automation, validation and maintenance approach. Contributions should follow the repository guidance; publication rights and licensing must be confirmed before reuse or promotion of other work.
 
-[Profile repository](https://github.com/SinanZo/SinanZo) · [Contribution guidelines](./CONTRIBUTING.md) · [Security policy](./SECURITY.md)
+[Profile repository](https://github.com/SinanZo/SinanZo) · [Contribution guidelines](./CONTRIBUTING.md) · [Security policy](./SECURITY.md) · [Support](./SUPPORT.md) · [Candidate changelog](./CHANGELOG.md)
 
 [Disclosure policy](./docs/portfolio/DISCLOSURE_POLICY.md) · [Sanitized case-study template](./docs/portfolio/SANITIZED_CASE_STUDY_TEMPLATE.md)
 

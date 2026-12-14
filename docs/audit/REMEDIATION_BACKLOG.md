@@ -131,3 +131,6 @@ P0: owner-approved rights and deployment mapping for proposed projects; private 
 
 ## P08 — Repository metadata and discoverability — 2026-12-14
 P1: apply the approved primary profile fields in [the metadata specification](../portfolio/REPOSITORY_METADATA.md), then retrieve description, homepage and topics from GitHub REST metadata. P1: confirm the exact owner-approved showcase scope, rights and live destinations; apply only appropriate metadata. P2: verify social previews and actual pins in the repository/profile interface. Preserve names, visibility, licenses, repository settings and production branches outside separately authorized actions.
+
+## P09 — Professional repository documentation — 2026-12-14
+P1: review and approve this candidate documentation, revalidate complete release stack and verify actual production revision separately. P1: confirm exact additional project scope and rights before repository-specific documentation branches. Preserve existing licenses and do not add unnecessary environment files or fictional build steps. P2: inspect external link destinations and actual GitHub rendering after authorized release.

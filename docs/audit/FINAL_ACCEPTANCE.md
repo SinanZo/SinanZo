@@ -130,3 +130,6 @@ An inactive ruleset does not earn S3 credit. Local temporary Git tests are not h
 
 ## P08 — Repository metadata and discoverability — 2026-12-14
 **P08 live 52/100, candidate 74/100; final acceptance WITHHELD.** Public metadata audit and proposed settings complete; actual metadata application, social previews, external destinations and pins remain unverified. No additional weighted credit. No renames, archive/delete actions, visibility, licensing, external hosting, production or metadata modifications.
+
+## P09 — Professional repository documentation — 2026-12-14
+**P09 live 52/100, portfolio candidate 74/100; final acceptance WITHHELD.** Approved profile documentation staged; actual tests and local link results verified separately on the PR. Additional project modifications held for exact owner-approved rights and scope. No live technical score change; documentation-only technical comparison is not a full candidate rescore. Original rubric retained.

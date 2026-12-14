@@ -15,7 +15,7 @@ class ProfileContentTests(unittest.TestCase):
             root = Path(temp)
             for folder in ("assets", "docs", "scripts", "tests"):
                 shutil.copytree(ROOT / folder, root / folder, ignore=shutil.ignore_patterns("__pycache__"))
-            for name in ("CONTRIBUTING.md", "SECURITY.md"):
+            for name in ("CONTRIBUTING.md", "SECURITY.md", "SUPPORT.md", "CHANGELOG.md"):
                 shutil.copyfile(ROOT / name, root / name)
             readme = (ROOT / "README.md").read_text(encoding="utf-8")
             (root / "README.md").write_text(transform(readme), encoding="utf-8")
