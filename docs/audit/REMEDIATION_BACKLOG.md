@@ -128,3 +128,6 @@ P1: inspect actual GitHub candidate at mobile/tablet/desktop in both themes and 
 
 ## P07 — Public repository engineering review — 2026-12-14
 P0: owner-approved rights and deployment mapping for proposed projects; private review and disposition of priority engineering/security findings. P1: isolated exact-revision build/test and current dependency assurance on separately authorized project branches. P1: revalidate profile release readiness after new candidate stages. P2: select approved original public engineering demonstrations; verify rights and actual pins. Empty repositories remain unscored. Individual action register delivered privately.
+
+## P08 — Repository metadata and discoverability — 2026-12-14
+P1: apply the approved primary profile fields in [the metadata specification](../portfolio/REPOSITORY_METADATA.md), then retrieve description, homepage and topics from GitHub REST metadata. P1: confirm the exact owner-approved showcase scope, rights and live destinations; apply only appropriate metadata. P2: verify social previews and actual pins in the repository/profile interface. Preserve names, visibility, licenses, repository settings and production branches outside separately authorized actions.

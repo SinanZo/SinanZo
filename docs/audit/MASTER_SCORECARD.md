@@ -227,3 +227,6 @@ P05 25-control ledger retained. V1/V2 already pass; no duplicate credit. P06 rev
 
 ## P07 — Public repository engineering review — 2026-12-14
 P06 portfolio score retained: live 52/100, candidate 74/100. P07 technical repository scorecards use separate weighted controls and do not transfer points to the original rubric. Q3 and D3 remain unaccepted pending exact owner-approved showcase scope, rights, reproducible evidence and pins. No duplicate credit for public inventory or existing approved profile evidence.
+
+## P08 — Repository metadata and discoverability — 2026-12-14
+Original P05 ledger retained, live 52/100, candidate 74/100. D1 remains PARTIAL 2/4 (description present, homepage and curated topics absent). D2 BLOCKED 0/4 (all profile external destinations not yet verified). D3 FAIL 0/4 (owner-approved showcase metadata and actual pins not verified). Proposed metadata and existing independently configured topics do not earn new points. No change to original scoring rubric.

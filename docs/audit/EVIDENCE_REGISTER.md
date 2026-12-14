@@ -146,3 +146,12 @@ Sources and exact field values in [executive profile specification](../portfolio
 | EN04 | Private audit deliverable | Eight technical scorecards with explicit applicability/unknown treatment, empty-repository assessment and consolidated prioritized backlog | Detailed findings excluded from public governance; no new portfolio credit |
 | EN05 | Profile candidate | Previous P06 60-test suite and validator reviewed; new audit-only branch subject to actual CI | No production deployment or new rights certification |
 
+## P08 — Repository metadata and discoverability — 2026-12-14
+| ID | Evidence class | Observation | Limit |
+|---|---|---|---|
+| MD01 | Direct GitHub REST metadata | Nine public repositories, six descriptions, one with topics, four configured homepages, three recognized MIT records | Configuration does not establish publication rights or live URL health |
+| MD02 | Direct retrieval | Jawareer services website retrieved and relevant to profile | Other external destinations remain subject to browser verification |
+| MD03 | Connector capability review | Repository metadata write and social preview inspection operations unavailable | No actual metadata changes claimed |
+| MD04 | Source review and P07 | Source-based purposes, maturity and license metadata reviewed; additional project proposals held outside public governance | No new showcase or rights clearance |
+| MD05 | Candidate documentation | Exact primary metadata target and read-back instructions recorded | Owner save and independent verification pending |
+
