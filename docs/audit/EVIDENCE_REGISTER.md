@@ -189,3 +189,20 @@ Sources and exact field values in [executive profile specification](../portfolio
 | ST02 | Candidate source | Bounded retries, schema/duplicate handling, safe deterministic paired render, staged replacement/ordinary rollback | Not crash-atomic across two files; live API transport not exercised here |
 | ST03 | Offline regression | Extended statistics fixtures and optimized-mode negative validator test | Exact final CI recorded on PR |
 | ST04 | Live boundary | Legacy direct-main workflow remains; candidate uses reviewed publication | No main/settings/hosted trial change |
+
+## P13 — 2026-12-14
+- P12 comparison: PR #20 78ca04fdea96046817465f8d72892ec641c8bb7a selected for P13 because of global retrieval budget, static SVG validation and callable optimized-mode validator; overlapping PR #21 preserved, no merge/close.
+- Local Chromium exists, but github.com DNS resolution failed in the local environment; public web retrieval also unavailable. No live visual results inferred.
+- Native text equivalent for dated statistics added to refresh/publish/validate contract; source semantics and regression tests updated. See [visual QA](../VISUAL_QA.md).
+
+### Executed P13 evidence (supersedes pending browser note)
+
+| ID | Evidence class | Observation | Limit |
+|---|---|---|---|
+| VQ01 | Actual hosted browser + downloaded artifact | [Run 49235867440](https://github.com/SinanZo/SinanZo/actions/runs/49235867440), exact revision 7e090e9120ac0dd097067bb92ef0fcd015ae610e; Chrome 158.0.8127.88; 14 signed-out live profile, 14 exact candidate README and 14 local gallery cases; 84 PNGs and JSON in [artifact 16726997905](https://github.com/SinanZo/SinanZo/actions/runs/49235867440/artifacts/16726997905). All cases observed; original startup failure superseded by successful corrected run. | No authenticated view; candidate blob UI distinct from live profile; temporary artifact retention. |
+| VQ02 | Browser measurements and inspected screenshots | 126/126 live/candidate image observations loaded, selected theme matched; no page overflow or broken fragment IDs, 28/28 keyboard focus probes; native essential text legible; ten local SVGs no clipped/overlapping text bounding boxes. Six candidate narrow cases have contained code scrolling; mobile nav and file-tree overlay are GitHub UI. | Not full assistive-technology, touch, keyboard traversal or WCAG certification. |
+| VQ03 | Exact archived source | Candidate minimum SVG text contrast 5.364:1 light / 5.602:1 dark, all 48 text elements above 4.5:1; ten raw SVGs total 9,634 bytes. Native text equivalent for dated stats synchronized by validator and regression tests. | SVG contrast only; browser resource timing is not cold-cache benchmarking. |
+| VQ04 | Public profile and destination evidence | Professional photo and public name/handle visible; location field contains brand/company wording instead of geographic location. Jawareer.info, Jawareer.com, GitHub HTTP 200; SooqTafahom transport unverified, LinkedIn 999. | Account correction owner-side; no auth view; HTTP failure not necessarily outage; pins not approved. |
+| VQ05 | Revision-matched CI | [Push 49235867422](https://github.com/SinanZo/SinanZo/actions/runs/49235867422) and [PR 49235876496](https://github.com/SinanZo/SinanZo/actions/runs/49235876496) each 88 tests OK, 31 local references and five theme pairs, optimized-mode validator passed. | No live refresh or release. |
+
+See [visual QA](../VISUAL_QA.md). No raw account screenshots committed; evidence archive contains signed-out public pages and candidate source only.

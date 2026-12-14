@@ -25,6 +25,7 @@ MAX_WAIT = 8
 TOTAL_SECONDS = 150
 MAX_RESPONSE_BYTES = 4 * 1024 * 1024
 NAMES = ("public-stats.svg", "public-stats-light.svg")
+SNAPSHOT_NAMES = NAMES + ("public-stats.md",)
 
 
 class StatsError(RuntimeError):
@@ -242,11 +243,23 @@ def validate_cards(cards, tokens):
         raise StatsError("Statistics theme parity failed")
 
 
-def publish_cards(directory, cards, replace=None):
+def text_snapshot(card):
+    """Native Markdown equivalent of the complete dated SVG description."""
+    description = validate_static_svg(card).find(SVG_NS + "desc").text
+    # Encode punctuation as character references to prevent Markdown syntax,
+    # raw HTML, or link injection by upstream language labels.
+    safe = "".join(ch if ch.isalnum() or ch in " .:;·" else f"&#{ord(ch)};" for ch in description)
+    return ("# Public repository inventory\n\n" + safe +
+            "\n\nCounts are repositories, not contributions, byte shares or proficiency.\n").encode("utf-8")
+
+
+def publish_cards(directory, cards, replace=None, names=NAMES):
     """Stage both; atomic rename per file, roll back ordinary second-write failure."""
     replace = replace or os.replace
     directory.mkdir(parents=True, exist_ok=True)
-    targets = [directory / name for name in NAMES]
+    targets = [directory / name for name in names]
+    if len(cards) != len(targets):
+        raise StatsError("Snapshot output count mismatch")
     if any(p.is_symlink() or (p.exists() and not p.is_file()) for p in targets):
         raise StatsError("Invalid statistics asset target")
     original = [p.read_bytes() if p.exists() else None for p in targets]
@@ -284,7 +297,7 @@ def refresh(root=ROOT, *, records=None, timestamp=None, opener=None, sleeper=Non
     directory = (root / "assets/activity").resolve()
     if not directory.is_relative_to(root.resolve()):
         raise StatsError("Statistics output escapes repository")
-    publish_cards(directory, cards, replace=replace)
+    publish_cards(directory, cards + (text_snapshot(cards[0]),), replace=replace, names=SNAPSHOT_NAMES)
     return summary
 
 

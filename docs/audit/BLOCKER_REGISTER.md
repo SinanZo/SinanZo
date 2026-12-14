@@ -133,3 +133,6 @@ B03 remains OPEN: old main refresh retains direct publication and saved ruleset 
 
 ## P12 — Statistics reliability — 2026-12-14
 B03 remains open: old live workflow direct-main, saved ruleset disabled at previous verification; actual protected hosted refresh pending. Other P11 blockers unchanged. Revalidate dated statistics before release.
+
+## P13 — Accessibility and visual QA — 2026-12-14
+B01 remains OPEN for I4 (owner-side public location field correction and read-back); public photo/name/handle visually observed. V3 candidate author-content gate passes actual signed-out GitHub narrow/wide both-theme rendering; live old statistics image remains without native equivalent, and post-release profile verification is required. Signed-in visual verification not available. B02 remains open for two unverified external destinations; B03, B05, B06 unchanged; B04 closed within previously approved scope. Candidate 78/100; 22 remaining across I4 4, S3 4, Q3 4, D1 2, D2 4, D3 4. No settings edits or release.

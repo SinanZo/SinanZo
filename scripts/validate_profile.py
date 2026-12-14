@@ -4,7 +4,7 @@ from html.parser import HTMLParser
 import xml.etree.ElementTree as ET
 from pathlib import Path
 from security_checks import validate_static_svg
-from update_public_stats import NAMES, semantic_tree, validate_cards, StatsError
+from update_public_stats import NAMES, semantic_tree, validate_cards, StatsError, text_snapshot
 import json
 import sys
 
@@ -75,7 +75,9 @@ def validate(root=ROOT):
     for name in NAMES:
         require("stars" not in (root / "assets/activity" / name).read_text().lower(), "Unexpected popularity metric")
     tokens = json.loads((root / "assets/design-tokens.json").read_text(encoding="utf-8"))
-    validate_cards(tuple((root / "assets/activity" / n).read_bytes() for n in NAMES), tokens)
+    cards = tuple((root / "assets/activity" / n).read_bytes() for n in NAMES)
+    validate_cards(cards, tokens)
+    require((root / "assets/activity/public-stats.md").read_bytes() == text_snapshot(cards[0]), "Native statistics text does not match SVG snapshot")
     parser = ProfileHTML()
     parser.feed(readme)
     require(len(parser.images) == len(pairs), "Expected one fallback per theme pair")

@@ -96,7 +96,9 @@ Areas of technical focus; individual project experience is documented through ap
 
 [View my GitHub contribution graph](https://github.com/SinanZo#contribution-activity) — GitHub maintains the live contribution record.
 
-<a href="https://github.com/SinanZo?tab=repositories"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/activity/public-stats.svg"><source media="(prefers-color-scheme: light)" srcset="./assets/activity/public-stats-light.svg"><img src="./assets/activity/public-stats.svg" alt="Dated public repository inventory and top reported primary languages, excluding private repositories and forks" width="100%"></picture></a>
+<a href="https://github.com/SinanZo?tab=repositories"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/activity/public-stats.svg"><source media="(prefers-color-scheme: light)" srcset="./assets/activity/public-stats-light.svg"><img src="./assets/activity/public-stats.svg" alt="Public repository inventory chart; equivalent dated counts and languages in the text summary below" width="100%"></picture></a>
+
+**[Read the dated repository statistics as text](./assets/activity/public-stats.md).**
 
 *The card shows a dated public repository inventory and the top reported primary languages, not contribution totals, lines of code or proficiency. The profile repository is counted separately from other repositories (including empty or archived ones); languages are primary-language labels per repository, not code volume. The native GitHub graph is the authoritative contribution display. Proposed weekly updates are subject to reviewed publication.*
 
@@ -120,7 +122,7 @@ Open to technology partnerships, software and SaaS development, AI automation, d
 
 <div dir="rtl" lang="ar">
 
-<h3>سنان زعيتر | مؤسس ورئيس تنفيذي ورائد أعمال تقني</h3>
+<p><strong>سنان زعيتر | مؤسس ورئيس تنفيذي ورائد أعمال تقني</strong></p>
 <p>أنا مؤسس ورئيس تنفيذي لشركة جوارير لحلول تكنولوجيا المعلومات والتسويق. أعمل على الجمع بين هندسة البرمجيات وتطوير المنتجات الرقمية والذكاء الاصطناعي والأتمتة والتحول الرقمي واستراتيجية نمو الأعمال، انطلاقاً من عمّان، الأردن، وبتركيز على أسواق الشرق الأوسط وشمال إفريقيا والأسواق الدولية. بدأت رحلتي في ريادة الأعمال عام 2016.</p>
 <p>تشمل مجالات عملي تطوير تطبيقات الويب المتكاملة، وهندسة البرمجيات، ومنصات البرمجيات كخدمة، والأسواق الرقمية والتجارة الإلكترونية، وتصميم تجارب استخدام تدعم العربية والإنجليزية. أركز على قابلية الصيانة والاختبارات والأدلة الهندسية القابلة للتحقق.</p>
 <p>جوارير: حلول البرمجيات والتسويق الرقمي والأتمتة والتحول الرقمي. سوق تفاهم: مبادرة لسوق رقمي تهدف إلى ربط الفرص التجارية بالتكنولوجيا؛ لا يتضمن هذا الوصف ادعاءات حول جاهزية الإطلاق أو النتائج التجارية.</p>
