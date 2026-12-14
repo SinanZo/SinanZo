@@ -182,3 +182,7 @@ Sources and exact field values in [executive profile specification](../portfolio
 | CI04 | Direct settings evidence | Main unchanged; branch protection false, saved ruleset disabled; required validate context configured | Effective protection not established |
 | CI05 | Scope | Additional project workflow source inspected read-only; no other repo mutation or publication | Rights and additional project acceptance unresolved |
 
+
+## P12 — 2026-12-14
+- Baseline P11 head beec6e4991bc0ddafb0cc67cd2fd6b0c7931db51. Public search and nine individual public repository REST records corroborate nine owned non-forks, eight projects and one profile; JavaScript 3, TypeScript 3, Python 2, unreported 1. Updated cards use the independently retrieved public inventory; Python live network execution not yet observed.
+- Generator, validator, offline tests and [maintenance guide](../STATISTICS_RELIABILITY.md) updated. Revision-specific CI evidence pending. Main workflow directly pushes cards; P11/P12 candidate retains read-only scheduled artifacts and manual review-branch publication. No main or ruleset modification.

@@ -21,7 +21,7 @@ jobs:
         run: |
           test "$(git rev-parse HEAD)" = "$GITHUB_SHA"
           python3 --version
-          python3 -c 'import sys; assert sys.version_info >= (3, 10), "Python 3.10+ required"'
+          python3 -c 'import sys; sys.exit(0 if sys.version_info >= (3, 10) else "Python 3.10+ required")'
       - name: Check Python syntax
         run: python3 -m compileall -q scripts tests
       - name: Validate local references and SVG assets
