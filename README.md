@@ -67,6 +67,8 @@ python3 -m unittest discover -s tests -v
 
 The candidate uses Python 3.10+ and Git, with no runtime packages, environment file or application build. It is maintained in reviewed drafts; hosted publication and live visitor verification remain separate gates.
 
+**Detailed case studies:** [Privacy-conscious automation](./docs/portfolio/case-studies/PROFILE_AUTOMATION.md) · [Accessible bilingual visual engineering](./docs/portfolio/case-studies/ACCESSIBLE_SVG.md). Both document distinct engineering workstreams in this same repository, with reproducible evidence, security boundaries and known limitations.
+
 The profile repository is the selected public demonstration. Further case studies require ownership, disclosure and technical evidence review. Proposed automation is not a claim of completed production deployment.
 
 ## 04 — Core Capabilities

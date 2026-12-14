@@ -133,3 +133,6 @@ An inactive ruleset does not earn S3 credit. Local temporary Git tests are not h
 
 ## P09 — Professional repository documentation — 2026-12-14
 **P09 live 52/100, portfolio candidate 74/100; final acceptance WITHHELD.** Approved profile documentation staged; actual tests and local link results verified separately on the PR. Additional project modifications held for exact owner-approved rights and scope. No live technical score change; documentation-only technical comparison is not a full candidate rescore. Original rubric retained.
+
+## P10 — Engineering portfolio and flagship evidence — 2026-12-14
+**P10 live 52/100, candidate 74/100; final acceptance WITHHELD.** Approved profile case studies implemented; additional showcase candidates and reference project proposals are not accepted publications. No new pins, repository creation or production release. Original rubric unchanged; actual CI and local links verified separately.
