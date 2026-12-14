@@ -61,3 +61,8 @@ Total 100. Historical accepted controls remain evidence, not a substitute for th
 ## P18 — Security and confidentiality revalidation (2026-12-14)
 
 P18 retains C10 requirements and original weights. Filename and symlink checks are supplemental only; never substitute for effective protection, platform scanning, private account evidence, provenance or deployment review.
+
+
+## P19 — CI/CD and statistics closure (2026-12-14)
+
+P19 retains C09 mandatory criteria and weights. Read-only candidate artifacts and temporary Git publication tests are readiness evidence only; actual authorized main refresh and protected review-branch trial remain mandatory.

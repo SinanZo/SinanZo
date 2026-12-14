@@ -180,3 +180,8 @@ Total 55. Prioritize R09/R10, then controlled release and remaining ownership/ac
 ## P18 — Security and confidentiality revalidation (2026-12-14)
 
 R10: owner verifies effective default branch rules, restricted security settings and applicable alerts, account protections, deployment mapping and approved asset/history provenance privately. Verify exact candidate tests before any separately authorized release. Other repository settings and publication unchanged.
+
+
+## P19 — CI/CD and statistics closure (2026-12-14)
+
+R09: legacy refresh suspension and active strict production ruleset verified; retain both. Independent approval and remaining security gates must be resolved before explicit release authorization. Then verify read-only hosted main refresh and separately approved legitimate review-branch trial; no direct main writes. Candidate allowlist tests pending exact revision CI.

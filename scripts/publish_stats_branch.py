@@ -28,6 +28,16 @@ def verify_remote_main(root, expected):
         raise ValueError("Remote main changed or could not be verified; regenerate")
 
 
+def verify_generated_changes(root=ROOT):
+    """Allow only unstaged modifications to existing snapshot files."""
+    status = git(root, "status", "--porcelain=v1", "-z", "--untracked-files=all").stdout
+    entries = {item for item in status.split(b"\0") if item}
+    allowed = {f" M {path}".encode() for path in CARDS}
+    if not entries.issubset(allowed):
+        raise ValueError("Unexpected worktree changes; snapshot not accepted")
+    return entries
+
+
 def publish(root=ROOT, env=None):
     env = os.environ if env is None else env
     if (env.get("GITHUB_EVENT_NAME") != "workflow_dispatch"
@@ -48,14 +58,10 @@ def publish(root=ROOT, env=None):
     verify_remote_main(root, expected)
     branch = f"automation/profile-stats-{run_id}-{attempt}"
     ref = f"refs/heads/{branch}"
-    status = git(root, "status", "--porcelain=v1", "-z", "--untracked-files=all").stdout
-    entries = {item for item in status.split(b"\0") if item}
-    allowed = {f" M {path}".encode() for path in CARDS}
+    entries = verify_generated_changes(root)
     if not entries:
         print("No card changes; no review branch created.")
         return None
-    if not entries.issubset(allowed):
-        raise ValueError("Unexpected worktree changes; review branch not published")
     exists = git(root, "ls-remote", "--exit-code", "--heads", "origin", ref, check=False)
     if exists.returncode != 2:
         raise ValueError("Review branch already exists or remote could not be verified")
@@ -70,4 +76,8 @@ def publish(root=ROOT, env=None):
 
 
 if __name__ == "__main__":
-    publish()
+    if os.environ.get("PROFILE_STATS_VERIFY_ONLY") == "1":
+        verify_generated_changes()
+        print("PASS: generated worktree allowlist")
+    else:
+        publish()

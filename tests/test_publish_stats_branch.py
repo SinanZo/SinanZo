@@ -7,7 +7,7 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(ROOT / "scripts"))
-from publish_stats_branch import CARDS, publish
+from publish_stats_branch import CARDS, publish, verify_generated_changes
 
 
 class PublishStatsTests(unittest.TestCase):
@@ -52,6 +52,20 @@ class PublishStatsTests(unittest.TestCase):
         self.assertEqual(remote_head, self.git("rev-parse", "HEAD"))
         changed = self.git("diff", "--name-only", self.baseline.decode(), "HEAD").decode().splitlines()
         self.assertEqual(set(changed), set(CARDS))
+
+    def test_read_only_allowlist_accepts_only_snapshot_changes(self):
+        self.assertEqual(verify_generated_changes(self.root), set())
+        self.change()
+        self.assertEqual(len(verify_generated_changes(self.root)), 3)
+        (self.root / "unexpected.txt").write_text("fixture", encoding="utf-8")
+        with self.assertRaises(ValueError):
+            verify_generated_changes(self.root)
+
+    def test_read_only_allowlist_rejects_staged_changes(self):
+        self.change()
+        self.git("add", "--", CARDS[0])
+        with self.assertRaises(ValueError):
+            verify_generated_changes(self.root)
 
     def test_no_changes_no_branch(self):
         self.assertIsNone(publish(self.root, self.env))

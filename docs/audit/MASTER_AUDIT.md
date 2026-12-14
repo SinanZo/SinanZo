@@ -89,3 +89,8 @@ Bidi HTML Audit P15 [PR #11](https://github.com/SinanZo/bidi-html-audit/pull/11)
 ## P18 — Security and confidentiality revalidation (2026-12-14)
 
 P18 scoped security revalidation: profile production and candidate, plus read-only review of the previously approved public utility. No other project rights inferred. Current production protection inactive; restricted settings and full history/provenance assurance remain owner gates. Source hygiene strengthened on candidate only.
+
+
+## P19 — CI/CD and statistics closure (2026-12-14)
+
+P19 reviewed the four candidate workflows, generation, publication, validation, visual gate and existing regression tests. Actual ruleset active, protected main, strict validate check, legacy refresh disabled manually; independent approval still zero. Added common generated-worktree allowlist gate to artifact and publication paths. No main execution or publication.

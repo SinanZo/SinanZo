@@ -74,6 +74,12 @@ class WorkflowPolicyTests(unittest.TestCase):
             self.assertIn("run: python3 -m unittest discover -s tests -v", job)
         self.assertNotIn("continue-on-error:", source)
 
+    def test_read_only_artifacts_require_generated_allowlist(self):
+        for filename in ("update-profile.yml", "release-verification.yml"):
+            source = (ROOT / ".github/workflows" / filename).read_text()
+            self.assertIn("PROFILE_STATS_VERIFY_ONLY=1 python3 scripts/publish_stats_branch.py", source)
+            self.assertLess(source.index("PROFILE_STATS_VERIFY_ONLY=1"), source.index("uses: actions/upload-artifact@"))
+
     def test_refresh_inputs_and_serial_execution(self):
         source = (ROOT / ".github/workflows/update-profile.yml").read_text()
         self.assertIn("branches: [main]", source)

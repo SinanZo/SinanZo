@@ -5,6 +5,9 @@ on:
   workflow_dispatch:
 permissions:
   contents: read
+concurrency:
+  group: candidate-refresh-${{ github.ref }}
+  cancel-in-progress: true
 jobs:
   refresh-trial:
     if: github.ref == 'refs/heads/release/v4.0-p17-reviewed-candidate'
@@ -24,6 +27,7 @@ jobs:
           python3 scripts/validate_profile.py
           python3 -O scripts/validate_profile.py
           python3 -m unittest discover -s tests -v
+          PROFILE_STATS_VERIFY_ONLY=1 python3 scripts/publish_stats_branch.py
           git diff --stat
       - name: Upload reviewed-candidate snapshot evidence
         uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9

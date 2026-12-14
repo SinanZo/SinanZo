@@ -218,3 +218,8 @@ P17-V02 (candidate evidence gap): visual workflow path filter omitted docs/audit
 ## P18 — Security and confidentiality revalidation (2026-12-14)
 
 R10 remains OPEN. Effective protection and restricted security/provenance evidence remain incomplete. Candidate tracked-file hygiene strengthened; no claim of a completed content or history scan. No sensitive findings or raw evidence published.
+
+
+## P19 — CI/CD and statistics closure (2026-12-14)
+
+P19-A01: read-only generation could upload artifacts after unrelated worktree changes; previous allowlist existed only in manual publication. Shared fail-closed worktree gate now applied to both paths. R09 remains OPEN pending authorized release and hosted main/review-branch evidence.
