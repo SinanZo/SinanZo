@@ -12,7 +12,7 @@ PAGES = ("README.md", "CONTRIBUTING.md", "SECURITY.md", "SUPPORT.md",
          "docs/PROFILE_GUIDELINES.md", "docs/ENGINEERING_PORTFOLIO.md",
          "docs/portfolio/case-studies/PROFILE_AUTOMATION.md",
          "docs/portfolio/case-studies/ACCESSIBLE_SVG.md",
-         "docs/portfolio/REFERENCE_PROJECTS.md", "docs/CI_CD.md")
+         "docs/portfolio/REFERENCE_PROJECTS.md", "docs/CI_CD.md", "docs/STATISTICS.md")
 COMMANDS = ("python3 scripts/validate_profile.py",
             "python3 -m unittest discover -s tests -v")
 

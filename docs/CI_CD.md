@@ -21,3 +21,5 @@ Weekly [Dependabot](../.github/dependabot.yml) configuration limits action versi
 ## Evidence and release boundary
 
 The historical default branch refresh uses direct main publication and remains unchanged. The candidate transition must be separately authorized and revalidated before enabling effective branch protection. Quality CI on this draft is not proof that the revised scheduled or manual refresh works on hosted main. See [publication boundaries](DEPLOYMENT.md) and [testing](TESTING.md). Verify actual run IDs and conclusions for the exact revision, confirm required checks are enforced, then separately approve any hosted protected-refresh trial. For failed publication, inspect whether a review branch was created before retrying. Do not force-push, disable required checks, or dispatch production-linked workflows without approval.
+
+P12 adds optimized-mode validation to quality CI and includes statistics test changes in main refresh paths. See [statistics reliability](STATISTICS.md). The candidate hosted refresh remains unexecuted.

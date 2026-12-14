@@ -98,9 +98,9 @@ Areas of technical focus; individual project experience is documented through ap
 
 <a href="https://github.com/SinanZo?tab=repositories"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/activity/public-stats.svg"><source media="(prefers-color-scheme: light)" srcset="./assets/activity/public-stats-light.svg"><img src="./assets/activity/public-stats.svg" alt="Dated public repository inventory and top reported primary languages, excluding private repositories and forks" width="100%"></picture></a>
 
-*The card shows a dated public repository inventory and the top reported primary languages, not contribution totals, lines of code or proficiency. The native GitHub graph is the authoritative contribution display. Proposed weekly updates are subject to reviewed publication.*
+*The card shows a dated public repository inventory and the top reported primary languages, not contribution totals, lines of code or proficiency. The profile repository is counted separately from other repositories (including empty or archived ones); languages are primary-language labels per repository, not code volume. The native GitHub graph is the authoritative contribution display. Proposed weekly updates are subject to reviewed publication.*
 
-[Explore public repositories](https://github.com/SinanZo?tab=repositories) · [Profile maintenance](./docs/PROFILE_GUIDELINES.md) · [Design system](./docs/DESIGN_SYSTEM.md) · [Accessibility guidelines](./docs/ACCESSIBILITY_GUIDELINES.md)
+[Explore public repositories](https://github.com/SinanZo?tab=repositories) · [Profile maintenance](./docs/PROFILE_GUIDELINES.md) · [Statistics reliability](./docs/STATISTICS.md) · [Design system](./docs/DESIGN_SYSTEM.md) · [Accessibility guidelines](./docs/ACCESSIBILITY_GUIDELINES.md)
 
 ## 07 — Open Source & Knowledge
 
