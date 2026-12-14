@@ -135,3 +135,12 @@ Existing rights, metadata, link and release blockers remain; no unapproved proje
 | VDI-03 | High | V3 | Actual GitHub viewport, zoom and assistive technology verification not established | BLOCKED |
 
 No duplicate score deductions. Existing B01 and other blockers remain.
+
+## P07 — Public repository engineering review — 2026-12-14
+| ID | Priority | Scope | Finding / acceptance requirement | Status |
+|---|---|---|---|---|
+| ERI-01 | High | Q3,D3 | Individual source audits indicate varied implementation maturity; obtain project-specific rights and showcase authorization before promotion | OPEN |
+| ERI-02 | High | Q3 | Exact-revision application testing, dependency and deployment assurance incomplete across public inventory; retain detailed findings privately | OPEN |
+| ERI-03 | Medium | G3 | Keep technical scorecards separate from the original portfolio rubric; label historical CI and unavailable execution accurately | Candidate implemented |
+
+No confidential details, sensitive paths, third-party project identifiers or raw alert records added.

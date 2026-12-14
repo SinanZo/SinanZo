@@ -125,3 +125,6 @@ No duplicate score deductions or unapproved production actions.
 
 ## P06 — Premium visual system — 2026-12-14
 P1: inspect actual GitHub candidate at mobile/tablet/desktop in both themes and check signed-out/in profile after approved release; review clipping, scaling, focus and screen-reader behavior. P1: verify approved protected hosted refresh after release; preserve token layout. No release or settings authorization in P06.
+
+## P07 — Public repository engineering review — 2026-12-14
+P0: owner-approved rights and deployment mapping for proposed projects; private review and disposition of priority engineering/security findings. P1: isolated exact-revision build/test and current dependency assurance on separately authorized project branches. P1: revalidate profile release readiness after new candidate stages. P2: select approved original public engineering demonstrations; verify rights and actual pins. Empty repositories remain unscored. Individual action register delivered privately.

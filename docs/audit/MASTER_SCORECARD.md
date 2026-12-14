@@ -224,3 +224,6 @@ Live **52/100**, candidate **74/100** (+4 E3 on independently reconciled dated c
 
 ## P06 — Premium visual system — 2026-12-14
 P05 25-control ledger retained. V1/V2 already pass; no duplicate credit. P06 revalidates source safety, theme parity and text contrast, not actual GitHub viewport usability. I4/V3 remain blocked; E3 dated nine-repository snapshot rechecked with current metadata (JS 3, TS 3, Python 2, unreported 1). Live 52/100; candidate 74/100. Original criteria unchanged.
+
+## P07 — Public repository engineering review — 2026-12-14
+P06 portfolio score retained: live 52/100, candidate 74/100. P07 technical repository scorecards use separate weighted controls and do not transfer points to the original rubric. Q3 and D3 remain unaccepted pending exact owner-approved showcase scope, rights, reproducible evidence and pins. No duplicate credit for public inventory or existing approved profile evidence.
