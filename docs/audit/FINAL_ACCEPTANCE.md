@@ -142,3 +142,6 @@ An inactive ruleset does not earn S3 credit. Local temporary Git tests are not h
 
 ## P12 — Statistics reliability — 2026-12-14
 **P12 candidate 74/100, live 52/100, subject to exact CI; final acceptance WITHHELD.** Candidate public data reconciled and reliability improvements staged; actual final CI recorded separately. Last valid pair protection is pre-write validation plus atomic per-file replacement and ordinary rollback, not a cross-file crash transaction. No production changes or new score credit.
+
+## P13 — Accessibility and visual QA — 2026-12-14
+**P13 candidate 78/100; live 52/100; final acceptance WITHHELD.** V3 candidate +4 on actual signed-out GitHub rendering of exact candidate README across all seven widths and both themes, no clipped SVG text or page horizontal overflow, native text equivalents. Live profile independently inspected, but legacy statistics image not yet replaced; no main release. I4 FAIL: public photo observed; metadata inconsistency requires owner-side correction. Authenticated profile, assistive technology, exact external destinations and post-release verification outstanding. Original rubric retained, no extra points for source/CI or gallery alone. See [P13 visual QA](../VISUAL_QA.md) and VQ01–VQ05 in evidence register. Other nonpassing controls unchanged; 22 points remain.

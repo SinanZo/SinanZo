@@ -245,3 +245,14 @@ Original 25-control ledger retained: live 52/100, candidate 74/100 subject to fi
 
 ## P13 — Accessibility and visual QA — 2026-12-14
 Retain original 25-control rubric and prior live 52/100, candidate 74/100. V1/V2 already full credit; V3/I4 remain blocked pending actual GitHub browser evidence and owner-side gates. No points for source-only checks or local preview. Revision-specific CI and browser evidence pending.
+
+### P13 verified disposition — original 25-control rubric unchanged
+
+| Control | Live status | Live points | Candidate status | Candidate points | Evidence |
+|---|---|---:|---|---:|---|
+| I4 | FAIL | 0/4 | FAIL | 0/4 | VQ04 — photo verified; geographic metadata inconsistency remains, no owner-side change |
+| V3 | FAIL | 0/4 | PASS | 4/4 | VQ01–VQ03 — actual GitHub narrow/wide both-theme author-content render, readable native equivalent, no SVG clipping or page overflow; live legacy graphic lacks equivalent |
+| V1/V2 | PASS | 8/8 | PASS | 8/8 | VQ01–VQ03 — previously full credit, no duplication |
+| D2 | BLOCKED | 0/4 | BLOCKED | 0/4 | VQ04 — two exact external destinations still unverified |
+
+Other P05 ledger controls unchanged. **Live 52/100; candidate 78/100 (+4 V3), 22 remaining.** Candidate counts: 19 PASS, 1 PARTIAL, 2 BLOCKED (Q3,D2), 3 FAIL (I4,S3,D3). V3 scope is author-owned content usability on the actual rendered GitHub candidate README; authenticated view and approved post-release live profile verification remain outstanding. Not a WCAG conformance or production release claim. I4 has an observed defect, not a missing photograph. No separate points for screenshot quantity, local gallery, existing V1/V2 or previous CI.
