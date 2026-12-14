@@ -1,0 +1,47 @@
+name: P16 independent verification
+on:
+  push:
+    branches: [audit/v40-p16-independent-verification]
+permissions:
+  contents: read
+jobs:
+  audit:
+    runs-on: ubuntu-latest
+    timeout-minutes: 8
+    steps:
+      - name: Checkout audit harness
+        uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+        with:
+          persist-credentials: false
+          path: audit
+      - name: Checkout exact live revision
+        uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+        with:
+          ref: 0cb2bce162ebb26be1c1987fe9f203e61e827386
+          persist-credentials: false
+          path: live
+      - name: Checkout exact staged revision
+        uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+        with:
+          ref: 72ec45cc2beb249d03999d4e9329e96a11a0457e
+          persist-credentials: false
+          path: candidate
+      - name: Independently check live and candidate
+        run: |
+          mkdir -p "$RUNNER_TEMP/p16"
+          python3 audit/scripts/p16_audit.py live candidate "$RUNNER_TEMP/p16"
+      - name: Read-only browser rendering and evidence
+        if: always()
+        working-directory: candidate
+        env:
+          GITHUB_SHA: 72ec45cc2beb249d03999d4e9329e96a11a0457e
+        run: |
+          node scripts/visual_qa.mjs "$RUNNER_TEMP/p16/browser"
+      - name: Upload public-safe audit measurements and screenshots
+        if: always()
+        uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9
+        with:
+          name: p16-independent-evidence
+          path: ${{ runner.temp }}/p16/
+          if-no-files-found: error
+          retention-days: 14
