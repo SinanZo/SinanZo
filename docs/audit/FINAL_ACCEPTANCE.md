@@ -124,3 +124,6 @@ An inactive ruleset does not earn S3 credit. Local temporary Git tests are not h
 
 ## P06 — Premium visual system — 2026-12-14
 **P06 live 52/100, candidate 74/100; final acceptance WITHHELD.** Source design and contrast checks do not establish actual GitHub rendering or assistive technology usability. No new score credit or production release. Original rubric retained.
+
+## P07 — Public repository engineering review — 2026-12-14
+**P07 candidate 74/100, live 52/100; final acceptance WITHHELD.** Individual technical scores are not portfolio acceptance. Bounded source and historical CI review completed; fresh builds, full dependency/history scanning, actual deployment mappings and rights remain incomplete. No external project modification authorized or performed. Original 25-control rubric retained; prior stack preserved.

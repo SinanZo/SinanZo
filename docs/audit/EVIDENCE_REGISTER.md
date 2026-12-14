@@ -136,3 +136,13 @@ Sources and exact field values in [executive profile specification](../portfolio
 | VD02 | Direct public metadata | Nine eligible repositories; JS 3, TS 3, Python 2, unreported 1; dated card preserved. | Not a hosted refresh. |
 | VD03 | Candidate checks | Safe XML, complete theme geometry/text, explicit text contrast, conservative source bounds, size budget, README references and long-label fixture. | Actual font/viewport behavior not inferred. Final CI recorded on PR. |
 | VD04 | Owner/browser gate | Accessibility guidelines define six viewport/theme cases and visitor review. | Actual GitHub rendering pending. |
+
+## P07 — Public repository engineering review — 2026-12-14
+| ID | Evidence class | Observation | Limitation |
+|---|---|---|---|
+| EN01 | Direct public metadata | Nine owned public non-fork repositories; eight nonempty complete default-branch trees, 2,780 blobs, one empty repository | Account ownership does not certify IP rights |
+| EN02 | Direct selected source | Actual code, architecture, manifests, configuration and workflow source inspected across nonempty inventory | Bounded samples, not exhaustive content/history scan |
+| EN03 | Actual historical execution | Revision-matched CI job logs and separate PR-run evidence reviewed; separate revision outcomes not attributed to main | No fresh external project builds launched; local clone blocked by DNS |
+| EN04 | Private audit deliverable | Eight technical scorecards with explicit applicability/unknown treatment, empty-repository assessment and consolidated prioritized backlog | Detailed findings excluded from public governance; no new portfolio credit |
+| EN05 | Profile candidate | Previous P06 60-test suite and validator reviewed; new audit-only branch subject to actual CI | No production deployment or new rights certification |
+
