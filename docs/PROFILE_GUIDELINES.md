@@ -59,3 +59,7 @@ Current candidate uses five theme pairs and a standard-library Python pipeline. 
 ## P11 — CI/CD maintenance
 
 Follow [CI/CD assurance](CI_CD.md). The validate check name and all push/PR triggers are preserved; superseded quality runs are cancelled within the same event/ref group. Refresh remains serialized and the full regression suite now validates generated output before artifact or review-branch publication. No hosted refresh or production release is authorized by these changes.
+
+## P12 — Statistics reliability
+
+Follow [statistics reliability](STATISTICS.md). Use one UTC snapshot, preserve the last reviewed pair on failure and never infer activity totals. The legacy live workflow remains unchanged until approved controlled release.

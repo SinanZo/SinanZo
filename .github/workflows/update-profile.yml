@@ -15,6 +15,8 @@ on:
       - 'scripts/publish_stats_branch.py'
       - 'scripts/security_checks.py'
       - 'scripts/validate_profile.py'
+      - 'tests/test_public_stats.py'
+      - 'tests/test_profile_content.py'
       - 'assets/design-tokens.json'
       - '.github/workflows/update-profile.yml'
 

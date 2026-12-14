@@ -22,3 +22,5 @@ The online generator requests public repository metadata without a personal acce
 Offline validation and fixture tests do not require network access. The publication job has job-scoped write access, not a branch-scoped token. Its source guards and temporary Git tests do not prove effective hosted branch protection.
 
 See [setup](SETUP.md), [testing](TESTING.md), [deployment boundaries](DEPLOYMENT.md) and the existing [engineering case study](ENGINEERING_PORTFOLIO.md). Actual GitHub rendering, current external links, account security and publication rights are separate evidence gates.
+
+P12 additionally validates eligible repository identity (ID/name), distinguishes profile from other repositories, bounds transient retries, and stages/validates both cards before replacement. See [statistics reliability](STATISTICS.md) for limitations.

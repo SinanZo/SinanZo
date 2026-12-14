@@ -140,3 +140,6 @@ P1: obtain exact project-specific ownership, attribution and disclosure authoriz
 
 ## P11 — CI/CD and GitHub Actions assurance — 2026-12-14
 P0: revalidate the complete release stack, replace legacy direct-main refresh through approved release, then verify effective protection and separately authorized hosted refresh. P1: review matching CI and required validate check for exact revision; review bounded Dependabot action updates after release. P2: review exact runtime/toolchain pinning if reproducibility scope expands; no new paid services. Additional project CI changes require repository-specific authority.
+
+## P12 — Statistics reliability — 2026-12-14
+P0: controlled release transition before protection activation and separate approved hosted trial. P1: revalidate inventory and pair before publication; stop on API/rate-limit/schema failures. P1: investigate failure/restore reviewed pair if rollback or process termination leaves a mismatch. Preserve private data and no new services.

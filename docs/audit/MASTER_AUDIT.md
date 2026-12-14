@@ -68,3 +68,6 @@ P10 refreshed nine public repository records and checked inspected main revision
 
 ## P11 — CI/CD and GitHub Actions assurance — 2026-12-14
 P11 inspected both authorized profile workflows on main and candidate, Dependabot, publication helper, existing tests, official action commit identities and historical execution. Candidate adds exact-event checkout/Python checks, syntax compilation, scoped quality concurrency, post-generation full regression checks, refresh input paths and generic failure summaries. No workflow removed, new action dependency or external deployment added. Prior eighteen PRs preserved; no hosted refresh dispatch or settings change. Other project workflow reference inspected read-only; rights scope unchanged.
+
+## P12 — Statistics reliability — 2026-12-14
+P12 refactors statistics retrieval, filtering, summary, rendering, pair validation and staged writes. Verified 9 public non-fork records (1 profile, 8 other); JS 3, TS 3, Python 2, 1 unreported. Both cards dated 2026-12-14 UTC from verified connector aggregates. Added bounded transient retries/rate-limit handling, duplicate rejection, explicit validator errors, optimized-mode check and rollback tests. No hosted dispatch, main or settings change.
