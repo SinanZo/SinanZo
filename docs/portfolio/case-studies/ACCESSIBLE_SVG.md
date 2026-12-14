@@ -49,3 +49,7 @@ The measured values describe repository files, not compressed transfer size, liv
 ## Public source and attribution
 
 [Repository](https://github.com/SinanZo/SinanZo) · [Design system](../../DESIGN_SYSTEM.md) · [Accessibility guidelines](../../ACCESSIBILITY_GUIDELINES.md) · [Design tests](../../../tests/test_design_system.py). The case concerns this approved portfolio's maintained design system, not a claim of sole authorship or a grant of rights beyond the existing repository state.
+
+## Related engineering evidence
+
+Return to the [engineering portfolio index](../../ENGINEERING_PORTFOLIO.md) or [SinanZo profile](../../../README.md). Both case studies document the same approved profile repository, not commercial deployment or rights to other projects.

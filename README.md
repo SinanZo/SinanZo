@@ -6,9 +6,9 @@
   </picture>
 </div>
 
-# Sinan Zuaiter | Executive Engineering Portfolio
+# Sinan Zuaiter (SinanZo) | Executive Engineering Portfolio
 
-**Founder & CEO of Jawareer · Technology entrepreneur · Full-stack engineering, AI, SaaS & digital transformation**
+**Founder & CEO of Jawareer · Technology entrepreneur in Jordan · Full-stack engineering, AI automation & SaaS development**
 
 [Identity](#01--executive-identity) · [Ventures](#02--featured-products--ventures) · [Case studies](#03--engineering-case-studies) · [Capabilities](#04--core-capabilities)
 
@@ -16,9 +16,9 @@
 
 ## 01 — Executive Identity
 
-I'm **Sinan Zuaiter**, Founder & CEO of **Jawareer — IT & Marketing Solutions**. I bring together software engineering, digital product development, AI-enabled automation and business strategy.
+I'm **Sinan Zuaiter**, Founder & CEO of **Jawareer — IT & Marketing Solutions**, based in Amman, Jordan. My work brings full-stack software engineering together with AI-enabled automation, digital transformation and business strategy for MENA and international markets.
 
-Based in Amman, Jordan, with a focus on MENA and international markets. My entrepreneurial journey began in 2016. I prioritize maintainable products, bilingual experiences and measurable engineering evidence.
+My entrepreneurial journey began in 2016. I focus on maintainable SaaS development and Arabic and English digital products, including accessible RTL/LTR experiences. This portfolio links my professional identity to reproducible engineering evidence, rather than unverified commercial outcomes.
 
 [Visit Jawareer](https://jawareer.info) · [Connect on LinkedIn](https://www.linkedin.com/in/sinan-zuaiter/) · [Explore the engineering portfolio](./docs/ENGINEERING_PORTFOLIO.md)
 
@@ -30,7 +30,7 @@ Based in Amman, Jordan, with a focus on MENA and international markets. My entre
 
 Jawareer (جوارير) focuses on software development, digital marketing, automation and digital transformation. Its public services and marketplace websites provide entry points to these offerings.
 
-[Services website](https://jawareer.info) · [Marketplace](https://jawareer.com)
+[Jawareer IT and marketing services](https://jawareer.info) · [Jawareer marketplace](https://jawareer.com)
 
 ### SooqTafahom — Digital marketplace initiative
 
@@ -38,7 +38,7 @@ Jawareer (جوارير) focuses on software development, digital marketing, auto
 
 A digital marketplace initiative focused on connecting business opportunities through technology. This describes the product direction, not verified launch readiness, adoption, revenue or commercial outcomes.
 
-[Visit the initiative](https://sooqtafahom.com)
+[SooqTafahom marketplace initiative](https://sooqtafahom.com)
 
 ## 03 — Engineering Case Studies
 
@@ -52,7 +52,7 @@ A digital marketplace initiative focused on connecting business opportunities th
 
 **Evidence:** source code, reproducible tests and revision-specific CI are available in this repository.
 
-- [Case study and architecture](./docs/ENGINEERING_PORTFOLIO.md)
+- [Public profile automation architecture and engineering evidence](./docs/ENGINEERING_PORTFOLIO.md)
 - [Statistics generator](./scripts/update_public_stats.py) · [Profile validator](./scripts/validate_profile.py)
 - [Offline regression tests](./tests/test_public_stats.py) · [GitHub Actions history](https://github.com/SinanZo/SinanZo/actions)
 
