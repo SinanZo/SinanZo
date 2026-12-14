@@ -110,6 +110,8 @@ This profile repository documents its automation, validation and maintenance app
 
 [Profile repository](https://github.com/SinanZo/SinanZo) · [Contribution guidelines](./CONTRIBUTING.md) · [Security policy](./SECURITY.md) · [Support](./SUPPORT.md) · [Candidate changelog](./CHANGELOG.md)
 
+**Engineering resource:** [Bidi HTML Audit](https://github.com/SinanZo/bidi-html-audit) — an existing MIT-licensed offline HTML language/direction metadata utility with [Arabic documentation](https://github.com/SinanZo/bidi-html-audit/blob/main/README.ar.md), [published package](https://pypi.org/project/bidi-html-audit/) and [CI evidence](https://github.com/SinanZo/bidi-html-audit/actions). It is a static heuristic, not an accessibility certification. The P15 byte-limit and bilingual example improvements remain in a reviewed-development draft, not a new published version.
+
 [Disclosure policy](./docs/portfolio/DISCLOSURE_POLICY.md) · [Sanitized case-study template](./docs/portfolio/SANITIZED_CASE_STUDY_TEMPLATE.md)
 
 ## 08 — Collaboration & Contact

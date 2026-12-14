@@ -53,3 +53,7 @@ The measured values describe repository files, not compressed transfer size, liv
 ## Related engineering evidence
 
 Return to the [engineering portfolio index](../../ENGINEERING_PORTFOLIO.md) or [SinanZo profile](../../../README.md). Both case studies document the same approved profile repository, not commercial deployment or rights to other projects.
+
+## Subsequent actual browser evidence
+
+The [P13 visual QA report](../../VISUAL_QA.md) supersedes the earlier pending browser note: signed-out GitHub and candidate README observed at seven widths in both themes. P16 independently reran the profile matrix ([run](https://github.com/SinanZo/SinanZo/actions/runs/49299426119)). Historical asset byte figures above remain revision-specific. Authenticated, assistive-technology and post-release verification remain open.

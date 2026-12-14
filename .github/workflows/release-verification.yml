@@ -1,0 +1,40 @@
+name: V4 release candidate read-only refresh
+on:
+  push:
+    branches: [release/v4.0-p17-reviewed-candidate]
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  refresh-trial:
+    if: github.ref == 'refs/heads/release/v4.0-p17-reviewed-candidate'
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+        with:
+          ref: ${{ github.sha }}
+          persist-credentials: false
+      - name: Verify revision and execute real public API refresh
+        run: |
+          test "$(git rev-parse HEAD)" = "$GITHUB_SHA"
+          python3 scripts/update_public_stats.py
+      - name: Validate all generated outputs
+        run: |
+          python3 scripts/validate_profile.py
+          python3 -O scripts/validate_profile.py
+          python3 -m unittest discover -s tests -v
+          git diff --stat
+      - name: Upload reviewed-candidate snapshot evidence
+        uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9
+        with:
+          name: v4-candidate-refresh
+          path: |
+            assets/activity/public-stats.svg
+            assets/activity/public-stats-light.svg
+            assets/activity/public-stats.md
+          if-no-files-found: error
+          retention-days: 14
+      - name: Report failure
+        if: failure()
+        run: printf '%s\n' 'Read-only refresh trial failed. Do not publish.' >> "$GITHUB_STEP_SUMMARY"

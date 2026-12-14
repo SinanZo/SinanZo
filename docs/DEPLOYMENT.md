@@ -13,3 +13,7 @@ After authorized release, independently inspect the actual default-branch revisi
 This public guide intentionally omits operational credentials, private endpoints, internal infrastructure and account-specific administrative details. See [maintenance guidance](PROFILE_GUIDELINES.md) and [security policy](../SECURITY.md). No deployment or settings changes are authorized by this guide.
 
 See [CI/CD assurance](CI_CD.md) for event-revision checks, post-generation regression gates and review-branch failure handling. The hosted refresh remains unexecuted on this candidate.
+
+## P17 consolidated review route
+
+Use the consolidated V4.0 release candidate against main, preserving the historical drafts. Its ancestry selects P12 PR #20; do not merge competing PR #21 or independently merge the earlier stacked drafts afterward. The P16 audit harness remains on a separate audit branch. Suspend the legacy production refresh through GitHub Actions before the transition; verify effective main protection and owner approval, rerun CI against the intended base, review the complete combined diff and publish via an authorized PR. Never temporarily disable protection to merge. If the legacy workflow cannot be suspended or rules cannot be enforced, stop. A candidate read-only trial is not a protected hosted main publication trial.

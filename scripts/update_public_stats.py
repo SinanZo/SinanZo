@@ -74,6 +74,8 @@ def request_page(page, deadline, opener=None, sleeper=None, clock=None, wall=Non
                     raise StatsError("Unexpected public API redirect")
                 raw = response.read(MAX_RESPONSE_BYTES + 1)
                 headers = getattr(response, "headers", {})
+            if clock() >= deadline:
+                raise StatsError("Public API time budget exhausted")
             if len(raw) > MAX_RESPONSE_BYTES:
                 raise StatsError("Public API response exceeds size limit")
             try:
@@ -112,6 +114,7 @@ def public_records(records):
             raise StatsError("Invalid repository record")
         owner = record.get("owner")
         if (record.get("private") is not False or record.get("fork") is not False
+                or record.get("visibility", "public") != "public"
                 or not isinstance(owner, dict) or not isinstance(owner.get("login"), str)
                 or owner["login"].casefold() != OWNER.casefold()):
             continue
@@ -254,7 +257,7 @@ def text_snapshot(card):
 
 
 def publish_cards(directory, cards, replace=None, names=NAMES):
-    """Stage both; atomic rename per file, roll back ordinary second-write failure."""
+    """Stage all outputs; atomic rename per file with ordinary failure rollback."""
     replace = replace or os.replace
     directory.mkdir(parents=True, exist_ok=True)
     targets = [directory / name for name in names]
@@ -282,7 +285,7 @@ def publish_cards(directory, cards, replace=None, names=NAMES):
                     else:
                         replace(staging / f"old-{i}", targets[i])
             except OSError:
-                raise StatsError("Statistics rollback failed; restore reviewed pair before publication") from None
+                raise StatsError("Statistics rollback failed; restore reviewed snapshot before publication") from None
             raise StatsError("Statistics write failed; previous files restored") from None
 
 
@@ -310,7 +313,7 @@ def main():
     except (OSError, ValueError, TypeError, KeyError) as error:
         print(f"ERROR: statistics generation failed ({type(error).__name__}); inspect reviewed files", file=sys.stderr)
         return 1
-    print(f"PASS: {summary['total']} public repositories; both cards validated")
+    print(f"PASS: {summary['total']} public repositories; three snapshot outputs validated")
     return 0
 
 

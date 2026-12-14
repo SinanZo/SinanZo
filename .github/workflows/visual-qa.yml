@@ -1,7 +1,7 @@
-name: P13 visual evidence
+name: Public profile visual evidence
 on:
   push:
-    branches: [feature/v40-p13-accessibility-visual-qa]
+    branches: [feature/v40-p13-accessibility-visual-qa, release/v4.0-p17-reviewed-candidate, main]
     paths:
       - 'README.md'
       - 'assets/**'

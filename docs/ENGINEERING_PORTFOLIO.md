@@ -65,3 +65,7 @@ For maintainers: the [acceptance criteria](audit/ACCEPTANCE_CRITERIA.md) define 
 See [protected refresh maintenance](PROFILE_GUIDELINES.md#v41--protected-refresh-maintenance) for the proposed publication sequence and its limits.
 
 See the maintained [architecture](ARCHITECTURE.md), [setup](SETUP.md), [testing](TESTING.md) and [publication boundaries](DEPLOYMENT.md) for current candidate instructions. Git is required for the temporary local repository tests; no actual GitHub write credential is required.
+
+## Existing reusable engineering resource
+
+[Bidi HTML Audit](https://github.com/SinanZo/bidi-html-audit) is an existing separately MIT-licensed utility. See its [license](https://github.com/SinanZo/bidi-html-audit/blob/main/LICENSE), [tests and documentation](https://github.com/SinanZo/bidi-html-audit) and [P15 draft maintenance change](https://github.com/SinanZo/bidi-html-audit/pull/11). Its source checks are heuristic, not full browser accessibility verification. The link is a resource reference, not additional rights clearance, pin approval, a released P15 version or a claim of community adoption.

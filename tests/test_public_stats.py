@@ -117,6 +117,16 @@ class PublicStatsTests(unittest.TestCase):
             stats.refresh(self.root, opener=Mock(return_value=response({"error": "rate limit"})))
         self.assertFalse(self.directory.exists())
 
+    def test_nonpublic_visibility_is_excluded(self):
+        records = stats.public_records([repository("Python"), {**repository("SECRET"), "visibility": "internal"}])
+        self.assertEqual(stats.summarize(records)["total"], 1)
+        self.assertNotIn("SECRET", str(records))
+
+    def test_response_that_exhausts_deadline_is_rejected(self):
+        clock = iter((0, 151))
+        with self.assertRaisesRegex(stats.StatsError, "time budget exhausted"):
+            stats.request_page(1, 150, opener=Mock(return_value=response([])), clock=lambda: next(clock))
+
     def test_profile_and_other_repository_counts(self):
         records = stats.public_records([repository("Python", name="sINANzO"), repository(None)])
         s = stats.summarize(records)
