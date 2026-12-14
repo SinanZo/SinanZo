@@ -5,7 +5,7 @@ These instructions apply to the reviewed candidate checkout. The default branch 
 ## Prerequisites
 
 - Python 3.10 or later, available as `python3` in the commands below.
-- Git, with local commit identity configured for the temporary-repository integration tests (the tests set their own fixture identity).
+- Git with support for `git init -b` (the temporary-repository integration tests configure their own local fixture identity; no preconfigured personal Git identity is needed to run them).
 - A normal shell and a writable local checkout.
 
 Clone the public repository if you do not already have it:

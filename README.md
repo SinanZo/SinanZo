@@ -102,7 +102,7 @@ Areas of technical focus; individual project experience is documented through ap
 
 ## 07 — Open Source & Knowledge
 
-This profile repository documents its automation, validation and maintenance approach. Contributions should follow the repository guidance; publication rights and licensing must be confirmed before reuse or promotion of other work.
+This profile repository documents its automation, validation and maintenance approach. Contributions should follow the repository guidance; publication rights and licensing must be confirmed before reuse or promotion of other work. No standalone open-source license is currently present in this repository; these documents do not grant redistribution rights.
 
 [Profile repository](https://github.com/SinanZo/SinanZo) · [Contribution guidelines](./CONTRIBUTING.md) · [Security policy](./SECURITY.md) · [Support](./SUPPORT.md) · [Candidate changelog](./CHANGELOG.md)
 
