@@ -13,7 +13,7 @@ This repository maintains a bilingual professional profile and its public-statis
 
 1. Discuss substantial changes with the maintainer first and identify the correct base branch. Work on a separate branch; do not overwrite existing work.
 2. Keep each change focused, explain its user or engineering benefit, and add regression coverage where appropriate.
-3. Use Python 3.10 or later and run the offline checks from the repository root:
+3. Use Python 3.10 or later and Git (see [setup](docs/SETUP.md)) and run the offline checks from the repository root:
 
    ```bash
    python3 scripts/validate_profile.py
@@ -42,3 +42,5 @@ See [engineering evidence](docs/ENGINEERING_PORTFOLIO.md) and [maintenance guide
 - [ ] Actual released revision and any relevant profile rendering checked.
 
 The portfolio-wide release gates remain defined by [the original acceptance criteria](docs/audit/ACCEPTANCE_CRITERIA.md). This guide does not modify those criteria or authorize production release.
+
+See also [testing](docs/TESTING.md), [support](SUPPORT.md) and [publication boundaries](docs/DEPLOYMENT.md). No license is granted by these instructions.

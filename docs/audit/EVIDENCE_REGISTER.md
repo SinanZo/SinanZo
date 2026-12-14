@@ -155,3 +155,12 @@ Sources and exact field values in [executive profile specification](../portfolio
 | MD04 | Source review and P07 | Source-based purposes, maturity and license metadata reviewed; additional project proposals held outside public governance | No new showcase or rights clearance |
 | MD05 | Candidate documentation | Exact primary metadata target and read-back instructions recorded | Owner save and independent verification pending |
 
+## P09 — Professional repository documentation — 2026-12-14
+| ID | Evidence class | Observation | Limit |
+|---|---|---|---|
+| DC01 | Direct candidate source | README, policies, generator, validator, publication helper, design tokens, workflows and regression sources inspected | Candidate not production |
+| DC02 | Documentation | Six new guides/root documents, existing material preserved, commands matched against actual quality workflow | No application build or runtime package installation applicable |
+| DC03 | Offline checks | Maintained-page local Markdown links and anchors, negative fixtures, command contract and guide references; existing source-validator fixture extended | External URLs, HTML rendering and full Markdown grammar not certified; final CI recorded on PR |
+| DC04 | Prior engineering baseline | P07 profile documentation control 2.5/5 on live; candidate documentation-only comparison 5/5 if tests pass | Other controls not rescored; no score transferred to portfolio rubric |
+| DC05 | Authorization boundary | Additional projects remain subject to exact rights and showcase approval; Bidi auditor existing docs and package metadata inspected read-only | No additional repository modification or new license |
+

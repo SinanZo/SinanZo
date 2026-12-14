@@ -51,3 +51,7 @@
 ## P06 — Visual system
 
 - Maintain the [design system](DESIGN_SYSTEM.md), [accessibility guidelines](ACCESSIBILITY_GUIDELINES.md) and local design tokens. Five pairs share palette, typography and semantic content. The stats generator reads tokens; keep both variants in sync and retain the existing protected publication boundary. Verify actual GitHub rendering independently.
+
+## P09 — Developer documentation
+
+Current candidate uses five theme pairs and a standard-library Python pipeline. Follow [setup](SETUP.md), [architecture](ARCHITECTURE.md), [testing](TESTING.md) and [publication boundaries](DEPLOYMENT.md). The historical sections above are retained as phase records; current configuration is defined by actual source and workflows. No runtime environment file or application build is required. See [candidate changelog](../CHANGELOG.md) for user-facing changes.

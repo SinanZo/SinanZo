@@ -17,3 +17,5 @@ Use GitHub private vulnerability reporting if it is available for this repositor
 - Do not change permissions, branch protection, production integrations or external systems without the appropriate approval. Verify deployment mappings and revision-specific checks before a production-linked merge.
 
 See [maintenance guidance](docs/PROFILE_GUIDELINES.md) and [engineering evidence](docs/ENGINEERING_PORTFOLIO.md).
+
+See [support boundaries](SUPPORT.md) and [publication guidance](docs/DEPLOYMENT.md). No new public contact details or credentials are required for local validation.

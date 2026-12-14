@@ -153,3 +153,10 @@ No confidential details, sensitive paths, third-party project identifiers or raw
 | MDI-03 | Medium | D3,V3 | Custom repository social preview and actual pins not exposed by connector | BLOCKED |
 
 Project-specific review and before/proposed values delivered separately. No third-party sensitive findings published.
+
+## P09 — Professional repository documentation — 2026-12-14
+| ID | Priority | Finding | Acceptance | Status |
+|---|---|---|---|---|
+| DOCI-01 | Medium | Developer documentation distributed across prior guides | Clear setup, architecture, testing, support and candidate publication boundaries; local references and commands checked | Candidate implemented |
+| DOCI-02 | High | Other project documentation updates require approved scope and ownership review | Exact rights-cleared project list and source-verified instructions | BLOCKED |
+| DOCI-03 | Medium | Actual production installation/rendering and external destinations not proven by offline docs tests | Revision-matched execution and approved live verification | OPEN |

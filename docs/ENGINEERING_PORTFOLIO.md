@@ -56,3 +56,5 @@ Selection gates: documented purpose and architecture, reproducible setup and che
 For maintainers: the [acceptance criteria](audit/ACCEPTANCE_CRITERIA.md) define the separate portfolio-wide acceptance requirements.
 
 See [protected refresh maintenance](PROFILE_GUIDELINES.md#v41--protected-refresh-maintenance) for the proposed publication sequence and its limits.
+
+See the maintained [architecture](ARCHITECTURE.md), [setup](SETUP.md), [testing](TESTING.md) and [publication boundaries](DEPLOYMENT.md) for current candidate instructions. Git is required for the temporary local repository tests; no actual GitHub write credential is required.

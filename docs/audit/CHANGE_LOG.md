@@ -57,3 +57,6 @@ P07 sanitized audit governance appended to eight mutable master documents. Exist
 
 ## P08 — Repository metadata and discoverability — 2026-12-14
 P08 appended eight mutable master governance documents and added a public-safe primary metadata specification. Earlier fifteen draft PRs preserved. No live metadata or social previews modified, no external project changes, no production or hosting mutation. Original criteria unchanged.
+
+## P09 — Professional repository documentation — 2026-12-14
+P09 created six new public-safe documentation pages, revised README and four existing guidance documents, added four documentation regression checks, extended existing fixture and appended eight mutable governance documents. Prior sixteen drafts preserved; original acceptance criteria unchanged. No functional scripts, workflows, settings, licenses, hosting, production or other repositories changed.

@@ -230,3 +230,6 @@ P06 portfolio score retained: live 52/100, candidate 74/100. P07 technical repos
 
 ## P08 — Repository metadata and discoverability — 2026-12-14
 Original P05 ledger retained, live 52/100, candidate 74/100. D1 remains PARTIAL 2/4 (description present, homepage and curated topics absent). D2 BLOCKED 0/4 (all profile external destinations not yet verified). D3 FAIL 0/4 (owner-approved showcase metadata and actual pins not verified). Proposed metadata and existing independently configured topics do not earn new points. No change to original scoring rubric.
+
+## P09 — Professional repository documentation — 2026-12-14
+Original portfolio ledger retained: live 52/100, candidate 74/100. No extra portfolio points for documentation already covered by accepted controls; Q3/D3 rights and selection gates remain open. P07 individual profile main technical score remains 55.3/100 (52.5/95). Documentation control was 2.5/5 on main; staged candidate meets the documentation-specific 5/5 target subject to final tests. Holding all other P07 control values fixed produces a documentation-only comparison of 55/95 = 57.9/100, not a full candidate technical rescore or a live score change. Other project technical scores not reassessed.
