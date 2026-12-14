@@ -239,3 +239,8 @@ Original 25-control ledger retained: live 52/100, candidate 74/100. Existing E4/
 
 ## P11 — CI/CD and GitHub Actions assurance — 2026-12-14
 Original 25-control ledger retained: live 52/100, candidate 74/100. S1/Q1/Q2 candidate evidence strengthened without duplicate credit; Q1 historical baseline refresh remains distinct from unexecuted revised hosted refresh. S3 remains FAIL (ruleset disabled), S4 prior scoped deployment mapping retained. P07 technical scores are historical and unchanged; P11 provides a scoped CI control assessment, not full per-project rescoring. No extra points for unexecuted workflows.
+
+## P12 — Statistics reliability — 2026-12-14
+Prior verified live 52/100 and candidate 74/100; original 25-control rubric unchanged. E1/E2/E3/Q2 already receive full credit; no duplicate points. P12 CI acceptance pending. S3 remains FAIL pending effective main protection. Candidate inventory reconciled to nine public non-forks, eight projects and one profile. No live publication.
+
+Implementation revision e3032da00a97864fbd458a3f118236e0373707bf: push and PR CI logs both report 79 tests OK and validator success (see P12 evidence register). No additional rubric points; existing evidence controls were already full. Final evidence-only revision requires its own CI check. No claim of main protection or hosted refresh acceptance.

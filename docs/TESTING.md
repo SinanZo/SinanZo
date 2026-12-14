@@ -22,3 +22,5 @@ Use the exact commit and its [workflow history](https://github.com/SinanZo/Sinan
 Actual visitor rendering in both themes, mobile/tablet/desktop usability, public external destinations and hosted publication under effective protection are separate manual acceptance steps. Follow the [accessibility guidelines](ACCESSIBILITY_GUIDELINES.md) and [security policy](../SECURITY.md). The optional online generator is not an offline test or release authorization.
 
 The P11 quality workflow also checks exact checkout revision, Python version and syntax compilation; the full suite runs on generated output in the proposed refresh workflow. See [CI/CD assurance](CI_CD.md).
+
+P12: see [Statistics reliability](STATISTICS_RELIABILITY.md) for schema, retry, pagination, UTC, rendering and rollback coverage.

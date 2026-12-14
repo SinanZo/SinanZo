@@ -98,7 +98,7 @@ Areas of technical focus; individual project experience is documented through ap
 
 <a href="https://github.com/SinanZo?tab=repositories"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/activity/public-stats.svg"><source media="(prefers-color-scheme: light)" srcset="./assets/activity/public-stats-light.svg"><img src="./assets/activity/public-stats.svg" alt="Dated public repository inventory and top reported primary languages, excluding private repositories and forks" width="100%"></picture></a>
 
-*The card shows a dated public repository inventory and the top reported primary languages, not contribution totals, lines of code or proficiency. The native GitHub graph is the authoritative contribution display. Proposed weekly updates are subject to reviewed publication.*
+*The card shows a dated public repository inventory (profile repository distinguished from projects) and the top reported primary languages across all included repositories, not contribution totals, lines of code or proficiency. The native GitHub graph is the authoritative contribution display. Proposed weekly updates are subject to reviewed publication.*
 
 [Explore public repositories](https://github.com/SinanZo?tab=repositories) · [Profile maintenance](./docs/PROFILE_GUIDELINES.md) · [Design system](./docs/DESIGN_SYSTEM.md) · [Accessibility guidelines](./docs/ACCESSIBILITY_GUIDELINES.md)
 
