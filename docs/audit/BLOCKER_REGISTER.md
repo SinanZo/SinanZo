@@ -183,3 +183,8 @@ R09: prior candidate refresh failure remediated and verified on R01; R02 source 
 ## P19-R03 — 2026-12-15
 
 Prior candidate R02 quality, browser and refresh checks passed. R03 tests the artifact handoff independently without write permission. Exact-revision checks, independent review and approved main publication/trial remain required. Account metadata, applicable security evidence and rights decisions require owner-side access. No production points awarded.
+
+
+## P18-R01 — 2026-12-15
+
+Restricted scanning, account controls, independent review and rights remain owner-side gates. P18-R01 covers only indexed UTF-8 content of this profile repository; no full-history or external assurance.

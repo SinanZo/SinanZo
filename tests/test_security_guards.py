@@ -3,11 +3,12 @@ import subprocess
 import tempfile
 import sys
 import unittest
+from unittest.mock import patch
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(ROOT / "scripts"))
-from security_checks import sensitive_filename, tracked_sensitive_count, tracked_symlink_count, validate_static_svg
+from security_checks import sensitive_filename, tracked_sensitive_count, tracked_symlink_count, validate_static_svg, scan_tracked_snapshot
 
 
 def svg(body):
@@ -75,6 +76,58 @@ class SecurityGuardTests(unittest.TestCase):
             blob = git("hash-object", "-w", "--stdin", data=b"synthetic-target").strip().decode()
             git("update-index", "--add", "--cacheinfo", f"120000,{blob},fixture-link")
             self.assertEqual(tracked_symlink_count(directory), 1)
+
+    def test_tracked_snapshot_scans_index_without_logging_values(self):
+        with tempfile.TemporaryDirectory() as directory:
+            root = Path(directory)
+            def git(*args):
+                return subprocess.run(["git", *args], cwd=root, capture_output=True,
+                                      check=True, timeout=15)
+            git("init", "-q")
+            (root / "safe.md").write_text("ordinary text", encoding="utf-8")
+            git("add", "safe.md")
+            self.assertEqual(scan_tracked_snapshot(root), (1, 0))
+            (root / "untracked.txt").write_text("ghp_" + "x" * 36, encoding="utf-8")
+            self.assertEqual(scan_tracked_snapshot(root), (1, 0))
+            (root / "safe.md").write_text("ghp_" + "x" * 36, encoding="utf-8")
+            self.assertEqual(scan_tracked_snapshot(root), (1, 0))
+            git("add", "safe.md")
+            self.assertEqual(scan_tracked_snapshot(root), (1, 1))
+            (root / "safe.md").write_text("-----BEGIN " + "PRIVATE KEY-----", encoding="utf-8")
+            git("add", "safe.md")
+            self.assertEqual(scan_tracked_snapshot(root), (1, 1))
+
+    def test_tracked_snapshot_rejects_binary_and_size_overflow(self):
+        with tempfile.TemporaryDirectory() as directory:
+            root = Path(directory)
+            def git(*args):
+                return subprocess.run(["git", *args], cwd=root, capture_output=True,
+                                      check=True, timeout=15)
+            git("init", "-q")
+            (root / "data").write_bytes(b"a" * 8)
+            git("add", "data")
+            with patch("security_checks.MAX_TRACKED_BLOB_BYTES", 7):
+                with self.assertRaisesRegex(ValueError, "content-size budget"):
+                    scan_tracked_snapshot(root)
+            (root / "data").write_bytes(b"a\x00b")
+            git("add", "data")
+            with self.assertRaisesRegex(ValueError, "Unsupported tracked blob"):
+                scan_tracked_snapshot(root)
+
+    def test_tracked_snapshot_rejects_symlinks(self):
+        with tempfile.TemporaryDirectory() as directory:
+            root = Path(directory)
+            subprocess.run(["git", "init", "-q"], cwd=root, check=True)
+            (root / "link").symlink_to("target")
+            subprocess.run(["git", "add", "link"], cwd=root, check=True)
+            with self.assertRaisesRegex(ValueError, "Unsupported tracked index"):
+                scan_tracked_snapshot(root)
+
+    def test_quality_enforces_snapshot_security_gate(self):
+        source = (ROOT / ".github/workflows/profile-quality.yml").read_text()
+        self.assertIn("run: python3 scripts/security_checks.py", source)
+        self.assertLess(source.index("Run tracked snapshot security gate"),
+                        source.index("Run offline regression suite"))
 
     def test_refresh_is_main_only_and_pins_checkout(self):
         quality = (ROOT / ".github/workflows/profile-quality.yml").read_text()

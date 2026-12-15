@@ -102,3 +102,8 @@ P19-R01: implement scoped read-only API authentication, reject redirects, retain
 ## P19-R02 — 2026-12-15
 
 P19-R02: move manual publication generation into read-only job; import same-run artifact using exact ID, validate all three files, add offline regressions. No main or external changes.
+
+
+## P18-R01 — 2026-12-15
+
+P18-R01: add required tracked-index content and mode gate, redacted failures, bounded UTF-8 scan and synthetic regressions. Preserve production and external settings.

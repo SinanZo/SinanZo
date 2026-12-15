@@ -177,3 +177,8 @@ NO-GO remains. Prior refresh failed safely; candidate mitigation implemented, ex
 ## P19-R02 — 2026-12-15
 
 NO-GO remains: R01 hosted candidate passed; R02 source hardening pending exact CI. Main unchanged, production 45/100; independent approval and remaining gates required.
+
+
+## P18-R01 — 2026-12-15
+
+NO-GO remains pending independent review, rights/security gates and separately approved publication. Prior R03 candidate all checks passed. P18-R01 bounded source security gate pending exact CI; not a full security clearance.

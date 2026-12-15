@@ -195,3 +195,8 @@ R09: validate authenticated read-only generation, retained snapshot on long rate
 ## P19-R02 — 2026-12-15
 
 R09: verify R02 exact revision checks and authorized main read-only and manual review-branch trial; do not bypass or publish automatically.
+
+
+## P18-R01 — 2026-12-15
+
+R10: verify exact-revision tracked snapshot gate and fixture tests; review platform scanning, account settings, rights and history privately. Maintain active protection and disabled legacy workflow.

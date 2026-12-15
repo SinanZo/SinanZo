@@ -28,6 +28,8 @@ jobs:
         run: python3 scripts/validate_profile.py
       - name: Verify validator with assertions disabled
         run: python3 -O scripts/validate_profile.py
+      - name: Run tracked snapshot security gate
+        run: python3 scripts/security_checks.py
       - name: Run offline regression suite
         run: python3 -m unittest discover -s tests -v
       - name: Record quality failure

@@ -306,3 +306,8 @@ C09 remains 3/8; production 45/100; no staged credit. Read-only rate-limit mitig
 ## P19-R02 — 2026-12-15
 
 C09 remains 3/8 production, 45/100 total; previous candidate read-only hosted refresh passed; R02 fresh CI and main operation remain pending.
+
+
+## P18-R01 — 2026-12-15
+
+C10 remains 3/12; C09 remains 3/8; production baseline 45/100. R03 read-only hosted roundtrip and browser evidence passed. P18-R01 candidate gate requires exact-revision verification; no production points awarded.

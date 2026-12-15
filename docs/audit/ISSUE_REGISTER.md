@@ -233,3 +233,8 @@ R09: latest prior trial 49417901209 failed at API retry budget. Scoped read-only
 ## P19-R02 — 2026-12-15
 
 R09: R01 rate-limit mitigation verified on hosted read-only candidate. R02 removes the second anonymous retrieval in explicit publish mode and validates same-run artifact import; production trial remains open.
+
+
+## P18-R01 — 2026-12-15
+
+P18-R01: add required, bounded indexed-text scan for selected high-confidence credential indicators, file modes and content budgets. Redacted aggregate status only; history, platform alerts and other repositories remain unverified.

@@ -260,3 +260,8 @@ P19-R01 exact SHA 6d53fc7a61c2c59f9e5db27eb910df303f563b2f: hosted refresh run 4
 ## P19-R03 — 2026-12-15
 
 R02 candidate `4395ecb0b76c66fb37056ad76719077c8678655d` passed hosted refresh 49489864346 (9 repositories, 114 tests, three outputs and allowlist; artifact 16855945320), push quality 49489864260, PR quality 49489872428 and visual evidence 49489864228. R03 adds actual same-run artifact download/import verification in a separate read-only job. New revision results pending. Both Jawareer public websites retrieved successfully; direct LinkedIn and SooqTafahom access remains unverified. No score or production change.
+
+
+## P18-R01 — 2026-12-15
+
+P19-R03 exact revision 3aefc6c992b5a635ca81c13a0bacd8a914f6acf0: push 49490755706, PR 49490764339, browser 49490755454 and both read-only refresh/roundtrip jobs in 49490755453 passed; 115 tests. P18-R01 adds bounded tracked-blob gate; exact-revision CI pending.
