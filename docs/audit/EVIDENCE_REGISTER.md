@@ -255,3 +255,8 @@ P19-R01: prior run 49417901209/job 152110263382 reported rate-limit wait exceeds
 ## P19-R02 — 2026-12-15
 
 P19-R01 exact SHA 6d53fc7a61c2c59f9e5db27eb910df303f563b2f: hosted refresh run 49489642521/job 152352858053 succeeded; 112 tests passed, three-output artifact 16853869740 uploaded, allowlist passed; quality runs 49489642436 and 49489648401 succeeded. P19-R02 source change requires fresh exact-revision validation. Download-artifact v7 upstream signed commit 37930b1c2abaa49bbe596cd826c3c89aef350131 verified Node 24.
+
+
+## P19-R03 — 2026-12-15
+
+R02 candidate `4395ecb0b76c66fb37056ad76719077c8678655d` passed hosted refresh 49489864346 (9 repositories, 114 tests, three outputs and allowlist; artifact 16855945320), push quality 49489864260, PR quality 49489872428 and visual evidence 49489864228. R03 adds actual same-run artifact download/import verification in a separate read-only job. New revision results pending. Both Jawareer public websites retrieved successfully; direct LinkedIn and SooqTafahom access remains unverified. No score or production change.

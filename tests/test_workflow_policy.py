@@ -96,6 +96,21 @@ class WorkflowPolicyTests(unittest.TestCase):
         self.assertIn("artifact_id: ${{ steps.snapshot.outputs.artifact-id }}", refresh)
         self.assertLess(publish.index("Download validated snapshot"), publish.index("Import verified snapshot"))
 
+    def test_candidate_artifact_roundtrip_is_read_only(self):
+        source = (ROOT / ".github/workflows/release-verification.yml").read_text()
+        trial, roundtrip = source.split("\n  artifact-roundtrip:\n", 1)
+        self.assertIn("id: snapshot", trial)
+        self.assertIn("artifact_id: ${{ steps.snapshot.outputs.artifact-id }}", trial)
+        self.assertIn("needs: refresh-trial", roundtrip)
+        self.assertIn("artifact-ids: ${{ needs.refresh-trial.outputs.artifact_id }}", roundtrip)
+        self.assertIn("persist-credentials: false", roundtrip)
+        self.assertIn("--import-snapshot", roundtrip)
+        self.assertIn("cmp ", roundtrip)
+        self.assertIn("PROFILE_STATS_VERIFY_ONLY=1", roundtrip)
+        self.assertNotRegex(source, r"(?m)^\s+\w+:\s+write\s*$")
+        self.assertNotIn("PROFILE_STATS_API_TOKEN:", roundtrip)
+        self.assertNotIn("git push", roundtrip)
+
     def test_refresh_inputs_and_serial_execution(self):
         source = (ROOT / ".github/workflows/update-profile.yml").read_text()
         self.assertIn("branches: [main]", source)
