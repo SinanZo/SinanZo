@@ -1,16 +1,27 @@
 name: Refresh public profile statistics
 on:
   workflow_dispatch:
+    inputs:
+      publish_branch:
+        description: Create a review branch (owner opens the PR)
+        type: boolean
+        default: false
   schedule:
     - cron: '17 5 * * 1'
   push:
     branches: [main]
     paths:
       - 'scripts/update_public_stats.py'
+      - 'scripts/publish_stats_branch.py'
+      - 'scripts/security_checks.py'
+      - 'scripts/validate_profile.py'
+      - 'tests/test_public_stats.py'
+      - 'tests/test_profile_content.py'
+      - 'assets/design-tokens.json'
       - '.github/workflows/update-profile.yml'
 
 permissions:
-  contents: write
+  contents: read
 
 concurrency:
   group: public-profile-statistics
@@ -18,25 +29,83 @@ concurrency:
 
 jobs:
   refresh:
+    if: github.ref == 'refs/heads/main'
+    outputs:
+      artifact_id: ${{ steps.snapshot.outputs.artifact-id }}
     runs-on: ubuntu-latest
     timeout-minutes: 5
     steps:
       - name: Check out profile repository
-        uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+        uses: actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803
         with:
-          ref: main
-      - name: Test statistics generator offline
-        run: python3 -m unittest discover -s tests -v
+          ref: ${{ github.sha }}
+          persist-credentials: false
+      - name: Verify checkout and Python version
+        run: |
+          test "$(git rev-parse HEAD)" = "$GITHUB_SHA"
+          python3 --version
+          python3 -c 'import sys; sys.exit(0 if sys.version_info >= (3, 10) else "Python 3.10+ required")'
       - name: Generate public statistics
+        env:
+          PROFILE_STATS_API_TOKEN: ${{ github.token }}
         run: python3 scripts/update_public_stats.py
       - name: Validate generated assets
         run: python3 scripts/validate_profile.py
-      - name: Commit refreshed card
+      - name: Run offline regression suite on generated assets
+        run: python3 -m unittest discover -s tests -v
+      - name: Verify generated worktree allowlist
+        run: PROFILE_STATS_VERIFY_ONLY=1 python3 scripts/publish_stats_branch.py
+      - name: Upload proposed statistics cards
+        id: snapshot
+        uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
+        with:
+          name: public-profile-statistics
+          path: |
+            assets/activity/public-stats.svg
+            assets/activity/public-stats-light.svg
+            assets/activity/public-stats.md
+          if-no-files-found: error
+          retention-days: 14
+      - name: Record generation failure
+        if: failure()
+        run: printf '%s\n' 'Generation failed. No validated artifact is guaranteed; inspect failed steps.' >> "$GITHUB_STEP_SUMMARY"
+  publish:
+    needs: refresh
+    if: github.ref == 'refs/heads/main' && github.event_name == 'workflow_dispatch' && inputs.publish_branch
+    permissions:
+      contents: write
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - name: Check out profile repository
+        uses: actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803
+        with:
+          ref: main
+          persist-credentials: true
+      - name: Verify checkout and Python version
         run: |
-          git config user.name "github-actions[bot]"
-          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add assets/activity/public-stats.svg assets/activity/public-stats-light.svg
-          if ! git diff --cached --quiet; then
-            git commit -m "chore: refresh public profile statistics"
-            git push origin HEAD:main
-          fi
+          test "$(git rev-parse HEAD)" = "$GITHUB_SHA"
+          python3 --version
+          python3 -c 'import sys; sys.exit(0 if sys.version_info >= (3, 10) else "Python 3.10+ required")'
+      - name: Require validated artifact identity
+        env:
+          SNAPSHOT_ID: ${{ needs.refresh.outputs.artifact_id }}
+        run: |
+          case "$SNAPSHOT_ID" in ''|*[!0-9]*) exit 1;; esac
+      - name: Download validated snapshot
+        uses: actions/download-artifact@37930b1c2abaa49bbe596cd826c3c89aef350131
+        with:
+          artifact-ids: ${{ needs.refresh.outputs.artifact_id }}
+          merge-multiple: true
+          path: ${{ runner.temp }}/profile-stats-reviewed
+      - name: Import verified snapshot
+        run: python3 scripts/publish_stats_branch.py --import-snapshot "$RUNNER_TEMP/profile-stats-reviewed"
+      - name: Validate generated assets
+        run: python3 scripts/validate_profile.py
+      - name: Run offline regression suite on generated assets
+        run: python3 -m unittest discover -s tests -v
+      - name: Publish proposed review branch
+        run: python3 scripts/publish_stats_branch.py
+      - name: Record publication failure
+        if: failure()
+        run: printf '%s\n' 'Publication job failed. Check whether the review branch exists before retrying.' >> "$GITHUB_STEP_SUMMARY"

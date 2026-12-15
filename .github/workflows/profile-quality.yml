@@ -5,16 +5,33 @@ on:
   workflow_dispatch:
 permissions:
   contents: read
+concurrency:
+  group: ${{ github.workflow }}-${{ github.event_name }}-${{ github.ref }}
+  cancel-in-progress: true
 jobs:
   validate:
     runs-on: ubuntu-latest
     timeout-minutes: 5
     steps:
       - name: Check out profile
-        uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+        uses: actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803
         with:
           persist-credentials: false
+      - name: Verify checkout and Python version
+        run: |
+          test "$(git rev-parse HEAD)" = "$GITHUB_SHA"
+          python3 --version
+          python3 -c 'import sys; sys.exit(0 if sys.version_info >= (3, 10) else "Python 3.10+ required")'
+      - name: Check Python syntax
+        run: python3 -m compileall -q scripts tests
       - name: Validate local references and SVG assets
         run: python3 scripts/validate_profile.py
-      - name: Test statistics generator offline
+      - name: Verify validator with assertions disabled
+        run: python3 -O scripts/validate_profile.py
+      - name: Run tracked snapshot security gate
+        run: python3 scripts/security_checks.py
+      - name: Run offline regression suite
         run: python3 -m unittest discover -s tests -v
+      - name: Record quality failure
+        if: failure()
+        run: printf '%s\n' 'Quality checks failed. Review the failed step; do not publish.' >> "$GITHUB_STEP_SUMMARY"
