@@ -17,6 +17,7 @@ from unittest.mock import patch
 ROOT = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(ROOT / "scripts"))
 import update_public_stats as stats
+from publish_stats_branch import import_snapshot
 
 IDS = itertools.count(1)
 STAMP = datetime(2026, 12, 14, 6, 58, tzinfo=timezone.utc)
@@ -182,6 +183,38 @@ class PublicStatsTests(unittest.TestCase):
                           token="synthetic-test-token", sleeper=Mock())
         self.assertNotIn("synthetic-test-token", str(err.exception))
         self.assertEqual(before, [(self.directory / n).read_bytes() for n in stats.SNAPSHOT_NAMES])
+
+    def test_import_same_run_snapshot_validates_and_copies_all_three(self):
+        self.generate([[repository()]])
+        source = self.directory
+        destination = self.root / "checkout"
+        (destination / "assets/activity").mkdir(parents=True)
+        shutil.copyfile(self.root / "assets/design-tokens.json", destination / "assets/design-tokens.json")
+        with patch("publish_stats_branch.verify_generated_changes", return_value=set()):
+            import_snapshot(source, destination)
+            for name in stats.SNAPSHOT_NAMES:
+                self.assertEqual((source / name).read_bytes(),
+                                 (destination / "assets/activity" / name).read_bytes())
+            before = [(destination / "assets/activity" / n).read_bytes() for n in stats.SNAPSHOT_NAMES]
+            (source / "public-stats.md").write_text("mismatch", encoding="utf-8")
+            with self.assertRaisesRegex(ValueError, "text equivalent mismatch"):
+                import_snapshot(source, destination)
+            self.assertEqual(before, [(destination / "assets/activity" / n).read_bytes()
+                                      for n in stats.SNAPSHOT_NAMES])
+            (source / "unexpected.txt").write_text("fixture", encoding="utf-8")
+            with self.assertRaisesRegex(ValueError, "Unexpected or missing"):
+                import_snapshot(source, destination)
+
+    def test_import_rejects_symlink_and_unexpected_worktree(self):
+        self.generate([[repository()]])
+        source = self.directory
+        link = self.root / "link"
+        link.symlink_to(source, target_is_directory=True)
+        with self.assertRaisesRegex(ValueError, "Invalid snapshot artifact directory"):
+            import_snapshot(link, self.root)
+        with patch("publish_stats_branch.verify_generated_changes", return_value={b" M fixture"}):
+            with self.assertRaisesRegex(ValueError, "unchanged tracked outputs"):
+                import_snapshot(source, self.root)
 
     def test_rate_limit_wait_and_long_reset(self):
         opener = Mock(side_effect=[http(429, {"Retry-After": "5"}), response([])])

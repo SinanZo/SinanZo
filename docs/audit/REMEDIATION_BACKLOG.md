@@ -190,3 +190,8 @@ R09: legacy refresh suspension and active strict production ruleset verified; re
 ## P19-R01 — 2026-12-15
 
 R09: validate authenticated read-only generation, retained snapshot on long rate limit, redirect refusal and compatible pinned checkout; explicit publication remains a separately authorized trial.
+
+
+## P19-R02 — 2026-12-15
+
+R09: verify R02 exact revision checks and authorized main read-only and manual review-branch trial; do not bypass or publish automatically.

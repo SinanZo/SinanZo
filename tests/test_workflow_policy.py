@@ -58,16 +58,19 @@ class WorkflowPolicyTests(unittest.TestCase):
         self.assertIn("permissions:\n      contents: write", publish)
         self.assertIn("ref: main\n          persist-credentials: true", publish)
         self.assertIn("github.event_name == 'workflow_dispatch' && inputs.publish_branch", publish)
-        for job in (refresh, publish):
+        for job, step in ((refresh, "Generate public statistics"), (publish, "Import verified snapshot")):
             self.assertIn('test "$(git rev-parse HEAD)" = "$GITHUB_SHA"', job)
-            self.assertLess(job.index("Verify checkout and Python version"), job.index("Generate public statistics"))
+            self.assertLess(job.index("Verify checkout and Python version"), job.index(step))
+        self.assertIn("needs: refresh", publish)
+        self.assertIn("artifact-ids: ${{ needs.refresh.outputs.artifact_id }}", publish)
+        self.assertNotIn("scripts/update_public_stats.py", publish)
 
     def test_generated_output_checked_before_artifact_or_write(self):
         source = (ROOT / ".github/workflows/update-profile.yml").read_text()
         refresh, publish = source.split("\n  publish:\n", 1)
-        for job, destination in ((refresh, "Upload proposed statistics cards"),
-                                 (publish, "Publish proposed review branch")):
-            ordered = ("Generate public statistics", "Validate generated assets",
+        for job, generation, destination in ((refresh, "Generate public statistics", "Upload proposed statistics cards"),
+                                             (publish, "Import verified snapshot", "Publish proposed review branch")):
+            ordered = (generation, "Validate generated assets",
                        "Run offline regression suite on generated assets", destination)
             positions = [job.index(name) for name in ordered]
             self.assertEqual(positions, sorted(positions))
@@ -89,6 +92,9 @@ class WorkflowPolicyTests(unittest.TestCase):
             self.assertIn("PROFILE_STATS_API_TOKEN: ${{ github.token }}", source)
             self.assertIn("contents: read", source)
         self.assertNotIn("PROFILE_STATS_API_TOKEN:", publish)
+        self.assertIn("id: snapshot", refresh)
+        self.assertIn("artifact_id: ${{ steps.snapshot.outputs.artifact-id }}", refresh)
+        self.assertLess(publish.index("Download validated snapshot"), publish.index("Import verified snapshot"))
 
     def test_refresh_inputs_and_serial_execution(self):
         source = (ROOT / ".github/workflows/update-profile.yml").read_text()

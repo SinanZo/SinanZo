@@ -172,3 +172,8 @@ P19 NO-GO: production 45/100, C09 3/8 and R09 OPEN. Protection activation and le
 ## P19-R01 — 2026-12-15
 
 NO-GO remains. Prior refresh failed safely; candidate mitigation implemented, exact hosted checks and independent review pending. Production 45/100.
+
+
+## P19-R02 — 2026-12-15
+
+NO-GO remains: R01 hosted candidate passed; R02 source hardening pending exact CI. Main unchanged, production 45/100; independent approval and remaining gates required.

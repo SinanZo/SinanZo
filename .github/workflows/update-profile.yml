@@ -29,7 +29,9 @@ concurrency:
 
 jobs:
   refresh:
-    if: github.ref == 'refs/heads/main' && (github.event_name != 'workflow_dispatch' || !inputs.publish_branch)
+    if: github.ref == 'refs/heads/main'
+    outputs:
+      artifact_id: ${{ steps.snapshot.outputs.artifact-id }}
     runs-on: ubuntu-latest
     timeout-minutes: 5
     steps:
@@ -54,6 +56,7 @@ jobs:
       - name: Verify generated worktree allowlist
         run: PROFILE_STATS_VERIFY_ONLY=1 python3 scripts/publish_stats_branch.py
       - name: Upload proposed statistics cards
+        id: snapshot
         uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
         with:
           name: public-profile-statistics
@@ -67,6 +70,7 @@ jobs:
         if: failure()
         run: printf '%s\n' 'Generation failed. No validated artifact is guaranteed; inspect failed steps.' >> "$GITHUB_STEP_SUMMARY"
   publish:
+    needs: refresh
     if: github.ref == 'refs/heads/main' && github.event_name == 'workflow_dispatch' && inputs.publish_branch
     permissions:
       contents: write
@@ -83,8 +87,19 @@ jobs:
           test "$(git rev-parse HEAD)" = "$GITHUB_SHA"
           python3 --version
           python3 -c 'import sys; sys.exit(0 if sys.version_info >= (3, 10) else "Python 3.10+ required")'
-      - name: Generate public statistics
-        run: python3 scripts/update_public_stats.py
+      - name: Require validated artifact identity
+        env:
+          SNAPSHOT_ID: ${{ needs.refresh.outputs.artifact_id }}
+        run: |
+          case "$SNAPSHOT_ID" in ''|*[!0-9]*) exit 1;; esac
+      - name: Download validated snapshot
+        uses: actions/download-artifact@37930b1c2abaa49bbe596cd826c3c89aef350131
+        with:
+          artifact-ids: ${{ needs.refresh.outputs.artifact_id }}
+          merge-multiple: true
+          path: ${{ runner.temp }}/profile-stats-reviewed
+      - name: Import verified snapshot
+        run: python3 scripts/publish_stats_branch.py --import-snapshot "$RUNNER_TEMP/profile-stats-reviewed"
       - name: Validate generated assets
         run: python3 scripts/validate_profile.py
       - name: Run offline regression suite on generated assets

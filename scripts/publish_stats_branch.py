@@ -1,5 +1,7 @@
 """Publish only a generated-card review branch during explicit manual refresh."""
+import json
 import os
+import sys
 import re
 import subprocess
 from pathlib import Path
@@ -36,6 +38,32 @@ def verify_generated_changes(root=ROOT):
     if not entries.issubset(allowed):
         raise ValueError("Unexpected worktree changes; snapshot not accepted")
     return entries
+
+
+def import_snapshot(source, root=ROOT):
+    """Validate same-run artifact bytes before touching any tracked file."""
+    from update_public_stats import SNAPSHOT_NAMES, validate_cards, text_snapshot, publish_cards
+
+    source = Path(source)
+    if source.is_symlink() or not source.is_dir():
+        raise ValueError("Invalid snapshot artifact directory")
+    entries = list(source.iterdir())
+    if {p.name for p in entries} != set(SNAPSHOT_NAMES):
+        raise ValueError("Unexpected or missing snapshot artifact files")
+    if any(p.is_symlink() or not p.is_file() or p.stat().st_size > 16384 for p in entries):
+        raise ValueError("Invalid snapshot artifact file")
+    cards = tuple((source / name).read_bytes() for name in SNAPSHOT_NAMES)
+    tokens = json.loads((root / "assets/design-tokens.json").read_text(encoding="utf-8"))
+    validate_cards(cards[:2], tokens)
+    if text_snapshot(cards[0]) != cards[2]:
+        raise ValueError("Snapshot text equivalent mismatch")
+    directory = root / "assets/activity"
+    if directory.is_symlink() or not directory.resolve().is_relative_to(root.resolve()):
+        raise ValueError("Invalid snapshot destination")
+    if verify_generated_changes(root):
+        raise ValueError("Snapshot import requires unchanged tracked outputs")
+    publish_cards(directory, cards, names=SNAPSHOT_NAMES)
+    verify_generated_changes(root)
 
 
 def publish(root=ROOT, env=None):
@@ -76,7 +104,12 @@ def publish(root=ROOT, env=None):
 
 
 if __name__ == "__main__":
-    if os.environ.get("PROFILE_STATS_VERIFY_ONLY") == "1":
+    if len(sys.argv) == 3 and sys.argv[1] == "--import-snapshot":
+        import_snapshot(Path(sys.argv[2]))
+        print("PASS: validated same-run snapshot imported")
+    elif len(sys.argv) != 1:
+        raise SystemExit("Invalid publication helper arguments")
+    elif os.environ.get("PROFILE_STATS_VERIFY_ONLY") == "1":
         verify_generated_changes()
         print("PASS: generated worktree allowlist")
     else:

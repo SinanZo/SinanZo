@@ -97,3 +97,8 @@ P19: shared generated-file worktree allowlist, read-only artifact gating, regres
 ## P19-R01 — 2026-12-15
 
 P19-R01: implement scoped read-only API authentication, reject redirects, retain bounded retry and snapshot safeguards, migrate checkout to verified Node 24 pin, add regressions. No production modification.
+
+
+## P19-R02 — 2026-12-15
+
+P19-R02: move manual publication generation into read-only job; import same-run artifact using exact ID, validate all three files, add offline regressions. No main or external changes.

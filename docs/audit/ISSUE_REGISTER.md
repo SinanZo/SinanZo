@@ -228,3 +228,8 @@ P19-A01: read-only generation could upload artifacts after unrelated worktree ch
 ## P19-R01 — 2026-12-15
 
 R09: latest prior trial 49417901209 failed at API retry budget. Scoped read-only authentication, redirect refusal and regression tests implemented on candidate; exact-revision CI pending. R10 remains open.
+
+
+## P19-R02 — 2026-12-15
+
+R09: R01 rate-limit mitigation verified on hosted read-only candidate. R02 removes the second anonymous retrieval in explicit publish mode and validates same-run artifact import; production trial remains open.

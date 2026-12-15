@@ -301,3 +301,8 @@ Exact candidate 566a8604ccc2202f954cb2e50050453f93840f42 hosted browser gate pas
 ## P19-R01 — 2026-12-15
 
 C09 remains 3/8; production 45/100; no staged credit. Read-only rate-limit mitigation and updated checkout runtime require exact-revision hosted validation.
+
+
+## P19-R02 — 2026-12-15
+
+C09 remains 3/8 production, 45/100 total; previous candidate read-only hosted refresh passed; R02 fresh CI and main operation remain pending.

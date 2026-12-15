@@ -250,3 +250,8 @@ VQ06: independently retrieved exact candidate 566a8604ccc2202f954cb2e50050453f93
 ## P19-R01 — 2026-12-15
 
 P19-R01: prior run 49417901209/job 152110263382 reported rate-limit wait exceeds retry budget; previous quality and visual runs passed. Upstream checkout v6 SHA d23441a48e516b6c34aea4fa41551a30e30af803 verified signed and action runtime node24. New revision CI pending; no hosted success claimed.
+
+
+## P19-R02 — 2026-12-15
+
+P19-R01 exact SHA 6d53fc7a61c2c59f9e5db27eb910df303f563b2f: hosted refresh run 49489642521/job 152352858053 succeeded; 112 tests passed, three-output artifact 16853869740 uploaded, allowlist passed; quality runs 49489642436 and 49489648401 succeeded. P19-R02 source change requires fresh exact-revision validation. Download-artifact v7 upstream signed commit 37930b1c2abaa49bbe596cd826c3c89aef350131 verified Node 24.
