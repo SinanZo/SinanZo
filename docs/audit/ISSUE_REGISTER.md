@@ -223,3 +223,8 @@ R10 remains OPEN. Effective protection and restricted security/provenance eviden
 ## P19 — CI/CD and statistics closure (2026-12-14)
 
 P19-A01: read-only generation could upload artifacts after unrelated worktree changes; previous allowlist existed only in manual publication. Shared fail-closed worktree gate now applied to both paths. R09 remains OPEN pending authorized release and hosted main/review-branch evidence.
+
+
+## P19-R01 — 2026-12-15
+
+R09: latest prior trial 49417901209 failed at API retry budget. Scoped read-only authentication, redirect refusal and regression tests implemented on candidate; exact-revision CI pending. R10 remains open.

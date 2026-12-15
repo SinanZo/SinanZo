@@ -5,7 +5,7 @@ from email.utils import parsedate_to_datetime
 from html import escape
 from pathlib import Path
 from urllib.error import HTTPError, URLError
-from urllib.request import Request, urlopen
+from urllib.request import Request, HTTPRedirectHandler, build_opener
 import json
 import os
 import re
@@ -54,8 +54,15 @@ def retry_delay(headers, attempt, now):
     return delay
 
 
-def request_page(page, deadline, opener=None, sleeper=None, clock=None, wall=None):
-    opener = opener or urlopen
+class NoRedirect(HTTPRedirectHandler):
+    """Never forward credentials or follow unexpected API redirects."""
+
+    def redirect_request(self, req, fp, code, msg, headers, newurl):
+        return None
+
+
+def request_page(page, deadline, opener=None, sleeper=None, clock=None, wall=None, *, token=None):
+    opener = opener or build_opener(NoRedirect()).open
     sleeper = sleeper or time.sleep
     clock = clock or time.monotonic
     wall = wall or time.time
@@ -64,6 +71,9 @@ def request_page(page, deadline, opener=None, sleeper=None, clock=None, wall=Non
     request = Request(url, headers={"Accept": "application/vnd.github+json",
                                     "User-Agent": "SinanZo-public-profile",
                                     "X-GitHub-Api-Version": "2022-11-28"})
+    if token:
+        # Non-redirectable header; fixed HTTPS public-user endpoint only.
+        request.add_unredirected_header("Authorization", "Bearer " + token)
     for attempt in range(1, MAX_ATTEMPTS + 1):
         remaining = deadline - clock()
         if remaining <= 0:
@@ -137,13 +147,13 @@ def public_records(records):
     return result
 
 
-def fetch_repositories(opener=None, sleeper=None, clock=None, wall=None):
+def fetch_repositories(opener=None, sleeper=None, clock=None, wall=None, *, token=None):
     clock = clock or time.monotonic
     wall = wall or time.time
     deadline = clock() + TOTAL_SECONDS
     records = []
     for page in range(1, MAX_PAGES + 1):
-        batch, headers = request_page(page, deadline, opener, sleeper, clock, wall)
+        batch, headers = request_page(page, deadline, opener, sleeper, clock, wall, token=token)
         records.extend(batch)
         has_next = bool(re.search(r'rel\s*=\s*"next"', headers.get("Link", "")))
         if len(batch) < PAGE_SIZE and not has_next:
@@ -289,9 +299,9 @@ def publish_cards(directory, cards, replace=None, names=NAMES):
             raise StatsError("Statistics write failed; previous files restored") from None
 
 
-def refresh(root=ROOT, *, records=None, timestamp=None, opener=None, sleeper=None, replace=None):
+def refresh(root=ROOT, *, records=None, timestamp=None, opener=None, sleeper=None, replace=None, token=None):
     if records is None:
-        records = fetch_repositories(opener=opener, sleeper=sleeper)
+        records = fetch_repositories(opener=opener, sleeper=sleeper, token=token)
     summary = summarize(records)
     timestamp = timestamp or datetime.now(timezone.utc)
     tokens = json.loads((root / "assets/design-tokens.json").read_text(encoding="utf-8"))
@@ -306,7 +316,7 @@ def refresh(root=ROOT, *, records=None, timestamp=None, opener=None, sleeper=Non
 
 def main():
     try:
-        summary = refresh()
+        summary = refresh(token=os.environ.get("PROFILE_STATS_API_TOKEN"))
     except StatsError as error:
         print(f"ERROR: {error}", file=sys.stderr)
         return 1

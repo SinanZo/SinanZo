@@ -185,3 +185,8 @@ R10: owner verifies effective default branch rules, restricted security settings
 ## P19 — CI/CD and statistics closure (2026-12-14)
 
 R09: legacy refresh suspension and active strict production ruleset verified; retain both. Independent approval and remaining security gates must be resolved before explicit release authorization. Then verify read-only hosted main refresh and separately approved legitimate review-branch trial; no direct main writes. Candidate allowlist tests pending exact revision CI.
+
+
+## P19-R01 — 2026-12-15
+
+R09: validate authenticated read-only generation, retained snapshot on long rate limit, redirect refusal and compatible pinned checkout; explicit publication remains a separately authorized trial.

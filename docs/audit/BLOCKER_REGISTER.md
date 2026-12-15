@@ -168,3 +168,8 @@ R10 owner action: review the existing production ruleset, require appropriate in
 ## P19 — CI/CD and statistics closure (2026-12-14)
 
 Prior inactive ruleset and active legacy workflow observations superseded by current read-back: ruleset active, strict status checks true, main protected, legacy workflow disabled manually. Required approving reviews remains zero; owner must resolve independent review and outstanding security evidence. No release or main trial authorized.
+
+
+## P19-R01 — 2026-12-15
+
+R09 remains open until exact hosted refresh passes and authorized post-release operation verified. Independent review, security and disclosure gates remain outstanding.

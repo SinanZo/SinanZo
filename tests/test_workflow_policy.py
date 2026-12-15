@@ -80,6 +80,16 @@ class WorkflowPolicyTests(unittest.TestCase):
             self.assertIn("PROFILE_STATS_VERIFY_ONLY=1 python3 scripts/publish_stats_branch.py", source)
             self.assertLess(source.index("PROFILE_STATS_VERIFY_ONLY=1"), source.index("uses: actions/upload-artifact@"))
 
+    def test_api_token_scoped_to_read_only_generation(self):
+        main = (ROOT / ".github/workflows/update-profile.yml").read_text()
+        refresh, publish = main.split("\n  publish:\n", 1)
+        trial = (ROOT / ".github/workflows/release-verification.yml").read_text()
+        for source in (refresh, trial):
+            self.assertEqual(source.count("PROFILE_STATS_API_TOKEN:"), 1)
+            self.assertIn("PROFILE_STATS_API_TOKEN: ${{ github.token }}", source)
+            self.assertIn("contents: read", source)
+        self.assertNotIn("PROFILE_STATS_API_TOKEN:", publish)
+
     def test_refresh_inputs_and_serial_execution(self):
         source = (ROOT / ".github/workflows/update-profile.yml").read_text()
         self.assertIn("branches: [main]", source)

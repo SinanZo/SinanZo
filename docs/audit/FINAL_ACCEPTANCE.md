@@ -167,3 +167,8 @@ P18 disposition NO-GO. Production 45/100; C10 3/12, R10 OPEN. Candidate source h
 ## P19 — CI/CD and statistics closure (2026-12-14)
 
 P19 NO-GO: production 45/100, C09 3/8 and R09 OPEN. Protection activation and legacy suspension verified; independent review and release authorization still missing. Candidate tests and read-only checks must pass at the new exact revision; no production publication.
+
+
+## P19-R01 — 2026-12-15
+
+NO-GO remains. Prior refresh failed safely; candidate mitigation implemented, exact hosted checks and independent review pending. Production 45/100.

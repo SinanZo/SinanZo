@@ -157,6 +157,32 @@ class PublicStatsTests(unittest.TestCase):
         self.assertEqual(len(stats.fetch_repositories(opener=opener, sleeper=sleeper)), 1)
         self.assertEqual([c.args[0] for c in sleeper.call_args_list], [2, 4])
 
+    def test_optional_token_stays_on_fixed_public_endpoint(self):
+        token = "synthetic-test-token"
+        opener = Mock(return_value=response([repository()]))
+        self.assertEqual(len(stats.fetch_repositories(opener=opener, token=token)), 1)
+        req = opener.call_args.args[0]
+        self.assertEqual(req.full_url.split("?")[0], "https://api.github.com/users/SinanZo/repos")
+        self.assertEqual(req.unredirected_hdrs["Authorization"], "Bearer " + token)
+        self.assertNotIn("Authorization", req.headers)
+
+    def test_redirects_are_rejected_without_following(self):
+        self.assertIsNone(stats.NoRedirect().redirect_request(
+            None, None, 302, "", {}, "https://example.invalid/"))
+        opener = Mock(side_effect=http(302, {"Location": "https://example.invalid/"}))
+        with self.assertRaisesRegex(stats.StatsError, "HTTP 302"):
+            stats.fetch_repositories(opener=opener, token="synthetic-test-token")
+        self.assertEqual(opener.call_count, 1)
+
+    def test_authenticated_rate_limit_retains_all_snapshot_outputs(self):
+        self.generate([[repository()]])
+        before = [(self.directory / n).read_bytes() for n in stats.SNAPSHOT_NAMES]
+        with self.assertRaises(stats.StatsError) as err:
+            stats.refresh(self.root, opener=Mock(side_effect=http(429, {"Retry-After": "3600"})),
+                          token="synthetic-test-token", sleeper=Mock())
+        self.assertNotIn("synthetic-test-token", str(err.exception))
+        self.assertEqual(before, [(self.directory / n).read_bytes() for n in stats.SNAPSHOT_NAMES])
+
     def test_rate_limit_wait_and_long_reset(self):
         opener = Mock(side_effect=[http(429, {"Retry-After": "5"}), response([])])
         sleeper = Mock()

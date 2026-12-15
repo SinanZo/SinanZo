@@ -34,7 +34,7 @@ jobs:
     timeout-minutes: 5
     steps:
       - name: Check out profile repository
-        uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+        uses: actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803
         with:
           ref: ${{ github.sha }}
           persist-credentials: false
@@ -44,6 +44,8 @@ jobs:
           python3 --version
           python3 -c 'import sys; sys.exit(0 if sys.version_info >= (3, 10) else "Python 3.10+ required")'
       - name: Generate public statistics
+        env:
+          PROFILE_STATS_API_TOKEN: ${{ github.token }}
         run: python3 scripts/update_public_stats.py
       - name: Validate generated assets
         run: python3 scripts/validate_profile.py
@@ -72,7 +74,7 @@ jobs:
     timeout-minutes: 5
     steps:
       - name: Check out profile repository
-        uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+        uses: actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803
         with:
           ref: main
           persist-credentials: true

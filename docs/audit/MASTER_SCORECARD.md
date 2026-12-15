@@ -296,3 +296,8 @@ C09 remains 3/8 production and R09 OPEN; C10 remains 3/12 pending complete manda
 ## P13 revalidation — 2026-12-15
 
 Exact candidate 566a8604ccc2202f954cb2e50050453f93840f42 hosted browser gate passed (VQ06). C02 remains 8/10 and C04 remains 5/8 on production; R02/R04 remain open pending approved release and actual released-profile verification, broader keyboard/AT testing. Production 45/100, 55 outstanding. No staged-only credit or WCAG certification.
+
+
+## P19-R01 — 2026-12-15
+
+C09 remains 3/8; production 45/100; no staged credit. Read-only rate-limit mitigation and updated checkout runtime require exact-revision hosted validation.

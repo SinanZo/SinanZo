@@ -92,3 +92,8 @@ P18: extended offline tracked-file hygiene and regression tests; reconciled secu
 ## P19 — CI/CD and statistics closure (2026-12-14)
 
 P19: shared generated-file worktree allowlist, read-only artifact gating, regression tests and bounded candidate refresh concurrency. Existing action pins retained; no dependency upgrade claimed. Production settings changes observed, not performed by this phase.
+
+
+## P19-R01 — 2026-12-15
+
+P19-R01: implement scoped read-only API authentication, reject redirects, retain bounded retry and snapshot safeguards, migrate checkout to verified Node 24 pin, add regressions. No production modification.
